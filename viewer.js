@@ -1,6 +1,17 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id),canvas=$('canvas'),status=$('status'),catalog=window.VV_CATALOG;
-const gl=canvas.getContext('webgl',{antialias:true,alpha:true});if(!gl){status.textContent='WebGL ontbreekt';return;}
+let gl=null;try{gl=canvas.getContext('webgl',{antialias:true,alpha:true})}catch{}
+if(!gl){
+  canvas.hidden=true;$('fallback').hidden=false;$('views').hidden=true;$('rotate').hidden=true;$('reset').hidden=true;document.querySelector('.tip').hidden=true;
+  let selected=null,armed=false;
+  for(const f of [...new Set(catalog.map(x=>x.faction))]){const opt=document.createElement('option');opt.value=opt.textContent=f;$('faction').append(opt)}
+  function show(m,keep=false){if(!keep)armed=false;selected=m;const asset=armed&&m.armed?m.armed:m;$('modelTitle').textContent=m.name+' · '+m.code;$('armed').hidden=!m.armed;$('armed').textContent=armed?'Wapen verbergen':'Wapen tonen';$('armed').setAttribute('aria-pressed',String(armed));$('fallback').src='previews/'+asset.id+'-preview.png';$('image').src=m.ref;$('glb').href=asset.glb;$('blend').href=asset.blend;status.textContent='Blender-render · WebGL niet beschikbaar';$('info').textContent=m.faction+' · '+m.type+' · Reserveweergave';list()}
+  function list(){const l=$('models');l.replaceChildren();for(const m of catalog.filter(m=>$('faction').value==='all'||m.faction===$('faction').value)){const b=document.createElement('button');b.textContent=m.name;b.classList.toggle('selected',selected?.id===m.id);const s=document.createElement('small');s.textContent=m.code+' · '+m.type;b.append(s);b.onclick=()=>show(m);l.append(b)}}
+  $('faction').onchange=()=>{list();if(selected&&$('faction').value!=='all'&&selected.faction!==$('faction').value)show(catalog.find(m=>m.faction===$('faction').value))};
+  $('armed').onclick=()=>{if(selected?.armed){armed=!armed;show(selected,true)}};
+  $('showRef').onclick=()=>{const open=$('ref').classList.toggle('open');$('showRef').setAttribute('aria-pressed',String(open));$('showRef').textContent=open?'Referentie verbergen':'Referentie tonen'};
+  show(catalog[0]);return;
+}
 const vs=`attribute vec3 p;attribute vec3 n;attribute vec3 c;uniform vec3 center,right,up,outward;uniform float distance,aspect,ortho;varying vec3 color;varying vec3 normal;void main(){vec3 v=p*.001-center;float z=distance-dot(outward,v);float w=mix(z,distance,ortho);gl_Position=vec4(dot(right,v)*2.1/aspect,dot(up,v)*2.1,mix(1.002*z-.02,(z-distance)*.02*w,ortho),w);color=c;normal=n;}`;
 const fs=`precision mediump float;varying vec3 color;varying vec3 normal;void main(){vec3 N=normalize(normal);float key=max(dot(N,normalize(vec3(-.6,-.7,1.0))),0.0);float fill=max(dot(N,normalize(vec3(.8,.4,.6))),0.0);float side=max(dot(N,vec3(0.,0.,1.)),0.0);gl_FragColor=vec4(color*(.48+.38*key+.18*fill+.08*side),1.);}`;
 function shader(type,source){const s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
