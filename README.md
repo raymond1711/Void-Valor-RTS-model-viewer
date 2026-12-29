@@ -12,3 +12,6 @@ GitHub Pages: upload the extracted folder contents to the repository root, then 
 
 ## v0.2 — Infantry and energy props
 Three infantry characters (Shock Trooper and male/female Frontline Enforcer) have separately exported unarmed A-pose and static armed variants. The viewer can switch automatically using the weapon toggle. The two fictional energy props also have independent model entries. All are editable concept meshes, not skinned or animated production characters. Run `blender -b --python source/build_infantry.py` to regenerate the new assets.
+
+## v0.3 — Model revisions and vehicle rendering
+Shorter infantry heads, revised female and male face/body silhouettes, more restrained energy-prop surfaces and a longer, slimmer plasma cannon. Both armed and unarmed exports were rebuilt. The viewer now supports a 100 m far clipping plane so large vehicles remain visible even at maximum zoom-out. The vehicle meshes are unchanged.

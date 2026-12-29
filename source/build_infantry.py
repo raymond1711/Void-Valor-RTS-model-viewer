@@ -4,7 +4,7 @@ from math import sin,cos,pi
 # Share the vehicle geometry/export utilities; do not rebuild vehicles.
 exec(open(os.path.join(os.path.dirname(__file__),'build_models.py')).read().split("for name,fn in [('vanguard-apc'")[0])
 def palette(heavy):
-    global suit,plate,trim,skin,hair,scarf,leather,glow
+    global suit,plate,trim,skin,hair,scarf,leather,glow,propmetal,propedge,lip
     suit=material('Combat fabric',(.055,.038,.025) if heavy else (.025,.028,.030),0,.92)
     plate=material('Worn armor',(.19,.125,.085) if heavy else (.105,.115,.125),.45,.58)
     trim=material('Edge reinforcement',(.28,.18,.11) if heavy else (.16,.17,.18),.45)
@@ -13,7 +13,10 @@ def palette(heavy):
     scarf=material('Rust red scarf',(.33,.041,.018),0,.88)
     leather=material('Utility leather',(.13,.075,.039),0,.86)
     glow=material('Orange energy', (1,.23,.012),.08,.28)
-    p=glow.node_tree.nodes.get('Principled BSDF');p.inputs['Emission Color'].default_value=(1,.18,.005,1);p.inputs['Emission Strength'].default_value=2.2
+    p=glow.node_tree.nodes.get('Principled BSDF');p.inputs['Emission Color'].default_value=(1,.18,.005,1);p.inputs['Emission Strength'].default_value=1.2
+    propmetal=material('Charcoal machined alloy',(.070,.076,.079),.68,.37)
+    propedge=material('Dark bronze steel',(.13,.105,.079),.63,.40)
+    lip=material('Natural lip tone',(.29,.095,.073),0,.76)
 def ell(n,p,sc,m,rot=None):
     bpy.ops.mesh.primitive_uv_sphere_add(segments=16,ring_count=10,location=p);o=bpy.context.object;o.scale=sc
     bpy.ops.object.transform_apply(location=False,rotation=False,scale=True)
@@ -71,7 +74,7 @@ def belt(z,width,depth,heavy):
             box('Pouch flap',(x-.04,y,z+.025),(.022,.067,.052),plate,.005)
             box('Pouch clasp',(x-.054,y,z+.005),(.008,.015,.022),trim,.003)
         box('Rear utility case',(depth*.68,s*width*.73,z),(.093,.084,.10),leather if heavy else plate,.011)
-def head(heavy,female=False):
+def head_geometry(heavy,female=False):
     taper('Neck',(0,0,1.53),(0,0,1.68),[(0,.068,.075),(1,.061,.064)],skin if heavy else suit)
     if not heavy:
         torso('Helmet shell',[(1.61,.0,.096,.091),(1.65,.006,.12,.105),(1.74,.005,.127,.105),(1.82,.012,.112,.099),(1.88,.022,.063,.071),(1.89,.025,.02,.025)],plate)
@@ -88,17 +91,17 @@ def head(heavy,female=False):
         for s in [-1,1]:line('Helmet panel seam',(-.06,s*.075,1.85),(.08,s*.07,1.80),.003,trim)
         return
     # sculpted stylized head with shaped jaw, cheekbones, brow and eyes.
-    w=.073 if female else .085
-    face=torso('Head',[(1.614,-.006,.043,w*.50),(1.634,-.018,.068,w*.74),(1.674,-.006,.084,w*.93),(1.718,.003,.092,w),(1.754,.013,.087,w*.96),(1.792,.022,.072,w*.84),(1.817,.025,.040,w*.54),(1.824,.025,.013,w*.2)],skin)
+    w=.082 if female else .087
+    face=torso('Head',[(1.614,-.014,.042,w*(.38 if female else .56)),(1.634,-.018,.067,w*(.63 if female else .83)),(1.674,-.006,.083,w*.91),(1.702,-.002,.088,w),(1.729,.003,.088,w*.96),(1.754,.012,.087,w*.96),(1.792,.022,.072,w*.84),(1.817,.025,.040,w*.54),(1.824,.025,.013,w*.2)],skin)
     for s in [-1,1]:
         ell('Ear',(0,s*w,1.707),(.023,.018,.036),skin)
         
-        ell('Eye socket',(-.078,s*w*.49,1.727),(.006,.021,.006),leather)
-        ell('Eye',(-.083,s*w*.49,1.727),(.003,.015,.004),white)
-        ell('Iris',(-.085,s*w*.48,1.727),(.002,.005,.004),dark)
-        line('Eyebrow',(-.084,s*w*.20,1.742),(-.071,s*w*.77,1.746),.0035,hair)
-    bridge=ell('Nose bridge',(-.085,0,1.711),(.014,.013,.024),skin)
-    nose=ell('Nose tip',(-.096,0,1.691),(.014,.016,.010),skin)
+        ell('Eye socket',(-.078,s*w*.49,1.727),(.006,.021,.007 if female else .0055),leather)
+        ell('Eye',(-.083,s*w*.49,1.727),(.003,.015,.005 if female else .0035),white)
+        ell('Iris',(-.085,s*w*.48,1.727),(.002,.006,.005 if female else .004),dark)
+        line('Eyebrow',(-.084,s*w*.20,1.742),(-.071,s*w*.77,1.746+(0.005 if female else 0)),.0025 if female else .0045,hair)
+    bridge=ell('Nose bridge',(-.085,0,1.711),(.011 if female else .015,.011 if female else .014,.022),skin)
+    nose=ell('Nose tip',(-.096,0,1.691),(.012 if female else .015,.014 if female else .017,.010),skin)
     # Fuse the nose into the stylized face instead of leaving intersecting spheres.
     bpy.ops.object.select_all(action='DESELECT')
     for o in (face,bridge,nose):o.select_set(True)
@@ -108,68 +111,115 @@ def head(heavy,female=False):
     bpy.ops.object.modifier_apply(modifier=mod.name)
     mod=face.modifiers.new('Smooth sculpt','SMOOTH');mod.factor=.75;mod.iterations=4
     bpy.ops.object.modifier_apply(modifier=mod.name)
-    ell('Upper lip',(-.079,0,1.662),(.004,.021,.003),leather);ell('Lower lip',(-.079,0,1.656),(.004,.020,.004),skin)
-    ell('Hair cap',(.027,0,1.78),(.087,w*1.04,.063),hair)
+    ell('Upper lip',(-.081,0,1.662),(.005,.023 if female else .020,.004),lip)
+    ell('Lower lip',(-.080,0,1.655),(.005,.021,.005 if female else .0035),lip if female else skin)
+    if not female:
+        # faint jaw stubble expressed as dark material in a small chin patch
+        stubble=material('Short dark stubble',(.18,.087,.045),0,.91)
+        ell('Chin stubble',(-.059,0,1.637),(.012,.036,.012),stubble)
+    ell('Hair cap',(.027,0,1.78),(.092,w*1.04,.064),hair)
+    if female:
+        # parted swept hair and temple locks, leaving face unobscured
+        for side in (-1,1):
+            taper('Swept temple lock',(-.035,side*.063,1.79),(.021,side*.082,1.689),[(0,.023,.023),(.3,.025,.020),(.66,.016,.014),(1,.006,.006)],hair,10)
+        for i in range(5):
+            taper('Swept fringe',(-.055,-.052+i*.018,1.79),(.045,-.066+i*.024,1.822),[(0,.011,.014),(.45,.019,.016),(1,.009,.009)],hair,10)
+
     # swept strands and tied braid
     for s in [-1,1]:
         for i in range(6):
             y=s*(.012+i*.011);z=1.827-i*.003
             line('Hair lock',(-.032,y,z),(.086,y*.80,1.785-i*.005),.007,hair)
-    count=6 if female else 3
+    count=8 if female else 3
     for i in range(count):
-        z=1.775-i*.036;x=.11+.016*min(i,3)
-        for s in [-1,1]:ell('Braided hair',(x,s*.012,z),(.033,.023,.032),hair,(s*.35,0,0))
+        z=1.775-i*(.038 if female else .036);x=.11+.016*min(i,3)
+        for s in [-1,1]:ell('Braided hair',(x,s*.012,z),(.035 if female else .030,.026 if female else .022,.031),hair,(s*.35,0,0))
     for j in range(2):
         ell('Hair tie',(.132+j*.014,0,1.755-j*(.12 if female else .045)),(.033,.029,.009),dark)
     torso('Folded red scarf',[(1.49,-.007,.102,.107),(1.52,-.012,.107,.116),(1.56,0,.112,.105),(1.59,0,.079,.081),(1.62,0,.067,.072)],scarf)
     for i in range(3):line('Scarf fold',(-.105,-.068,1.52+i*.021),(-.112,.065,1.54+i*.021),.008,scarf)
+def head(heavy,female=False):
+    before=set(bpy.data.objects)
+    head_geometry(heavy,female)
+    bpy.context.view_layer.update()
+    pivot=Vector((0,0,1.632 if heavy else 1.61))
+    scale=Matrix.Diagonal((1.06,1.075 if female else 1.045,.81 if heavy else .84,1))
+    transform=Matrix.Translation(pivot)@scale@Matrix.Translation(-pivot)
+    for o in set(bpy.data.objects)-before:
+        if o.name.startswith(('Neck','Folded red scarf','Scarf fold')):continue
+        o.matrix_world=transform@o.matrix_world
+def prop_shell(n,rings,m):
+    # purely exterior sculpted silhouette of fictional energy hardware
+    # ring: long-axis x, half-width y, half-height z, center-height
+    verts=[]
+    for x,w,h,z in rings:
+        c=min(w,h)*.32
+        verts.extend([(x,-w+c,z-h),(x,w-c,z-h),(x,w,z-h+c),(x,w,z+h-c),(x,w-c,z+h),(x,-w+c,z+h),(x,-w,z+h-c),(x,-w,z-h+c)])
+    faces=[tuple(range(7,-1,-1))]
+    for j in range(len(rings)-1):
+        for i in range(8):faces.append((j*8+i,j*8+(i+1)%8,(j+1)*8+(i+1)%8,(j+1)*8+i))
+    faces.append(tuple(range((len(rings)-1)*8,len(rings)*8)))
+    return mesh(n,verts,faces,m,.003)
 def weapon(heavy):
-    # Clearly fictional exterior energy prop, no working mechanism.
+    # Fictional exterior video game energy props; no internal or functional design.
     if not heavy:
-        box('Energy blaster main armor',(0,0,0),(.52,.145,.16),plate,.025)
-        box('Top armor',(-.10,0,.078),(.30,.155,.05),trim,.014)
-        box('Forward energy emitter',(-.293,0,0),(.075,.12,.11),dark,.016)
-        box('Amber emitter',(-.336,0,0),(.018,.083,.073),glow,.008)
+        prop_shell('Angled alloy body',[(-.42,.051,.056,0),(-.34,.066,.070,0),(-.10,.070,.080,0),(.15,.066,.075,.006),(.24,.055,.058,.005)],propmetal)
+        prop_shell('Forward emitter shroud',[(-.50,.036,.037,0),(-.47,.05,.043,0),(-.34,.051,.047,0)],propedge)
+        box('Recessed orange emitter',(-.504,0,0),(.008,.047,.044),glow,.003)
+        prop_shell('Upper angular cover',[(-.34,.052,.022,.07),(-.20,.062,.032,.079),(.15,.052,.020,.073)],propedge)
+        prop_shell('Rear stock silhouette',[(.20,.049,.045,.009),(.31,.038,.045,.008),(.42,.046,.078,.0),(.45,.044,.072,0)],propmetal)
+        box('Rear protective finish',(.454,0,0),(.024,.088,.145),rubber,.008)
         for s in [-1,1]:
-            box('Glowing side panel',(-.09,s*.077,0),(.24,.018,.034),glow,.007)
-            box('Orange faction plate',(.13,s*.08,.025),(.10,.012,.06),orange,.008)
-        box('Rear armor',(.27,0,.008),(.15,.116,.14),trim,.024)
-        box('Grip',(.09,0,-.106),(.07,.08,.13),dark,.018,(0,-.28,0))
-        box('Support hold',(-.18,0,-.075),(.115,.12,.052),dark,.01)
-        box('Raised optic shell',(.06,0,.115),(.075,.068,.05),plate,.012)
+            box('Thin bronze exterior plate',(-.065,s*.070,.018),(.22,.012,.070),propedge,.007)
+            box('Thin orange indicator',(-.16,s*.079,.023),(.097,.006,.009),orange,.002)
+            for x in [-.29,-.245,-.20]:box('Indented visual armor groove',(x,s*.069,-.012),(.009,.006,.061),dark,.001)
+            for x in [-.14,.015,.12]:cyl('Decorative surface fastener',(x,s*.079,.044),.006,.006,steel,'Y',10,.001)
+        box('Rear grip',(.09,0,-.106),(.055,.067,.135),dark,.009,(0,-.25,0))
+        box('Forward support hold',(-.20,0,-.075),(.125,.093,.044),rubber,.007)
+        box('Low profile visual optics',(.023,0,.117),(.094,.052,.031),propmetal,.006)
+        box('Optic indicator',(-.024,0,.117),(.008,.025,.016),glass,.003)
     else:
-        box('Heavy plasma casing',(.06,0,.0),(.55,.22,.21),plate,.03)
-        cyl('External circular emitter shell',(-.25,0,0),.17,.32,trim,'X',24,.018)
-        cyl('Plasma ring',(-.426,0,0),.154,.035,orange,'X',32,.007)
-        cyl('Fictional luminous disc',(-.451,0,0),.115,.015,glow,'X',32,.004)
+        prop_shell('Heavy alloy energy housing',[(-.35,.087,.092,0),(-.15,.095,.102,0),(.10,.092,.096,0),(.29,.072,.077,.0)],propmetal)
+        # elongated slender visual emitter housing; no real internals
+        cyl('External energy housing',(-.41,0,0),.115,.42,propmetal,'X',32,.007)
+        cyl('Forward steel collar',(-.61,0,0),.109,.064,propedge,'X',32,.005)
+        cyl('Recessed orange energy surface',(-.646,0,0),.081,.008,glow,'X',32,.003)
+        cyl('Narrow exterior collar',(-.29,0,0),.119,.046,propedge,'X',32,.004)
         for j in range(6):
-            a=j*pi/3;box('Emitter armor',(-.34,.16*cos(a),.16*sin(a)),(.22,.063,.07),plate,.012,(a,0,0))
+            a=j*pi/3;box('Angular outer casing rib',(-.45,.108*cos(a),.108*sin(a)),(.22,.031,.028),propedge,.004,(a,0,0))
         for s in [-1,1]:
-            box('Heavy side orange accent',(.025,s*.116,.015),(.15,.015,.065),orange,.009)
-            box('Energy glow plate',(.17,s*.116,.02),(.12,.014,.025),glow,.005)
-        box('Rear heavy armor',(.38,0,0),(.19,.14,.17),trim,.025)
-        box('Rear hold',(.20,0,-.125),(.085,.085,.15),dark,.015,(0,-.22,0))
-        box('Support hold',(-.13,0,-.145),(.145,.12,.058),dark,.015)
-        box('Top carry loop',(.04,0,.145),(.22,.065,.037),trim,.01)
-        for x in [-.05,.13]:box('Loop mount',(x,0,.115),(.035,.07,.07),dark,.008)
+            box('Armor face panel',(.015,s*.095,.018),(.25,.012,.090),propedge,.007)
+            box('Subtle orange marker',(-.02,s*.103,.035),(.084,.006,.012),orange,.002)
+            for i in range(4):box('Decorative surface groove',(.045+i*.033,s*.104,-.024),(.010,.004,.046),dark,.001)
+            for x in [-.09,.12]:cyl('Exterior bolt',(x,s*.103,.068),.007,.009,steel,'Y',10,.001)
+        prop_shell('Tapered rear housing',[(.26,.072,.071,0),(.40,.062,.062,0),(.48,.049,.065,.01)],propedge)
+        box('Rear hold',(.20,0,-.125),(.068,.073,.15),rubber,.009,(0,-.22,0))
+        box('Forward support hold',(-.18,0,-.12),(.155,.095,.048),rubber,.007)
+        box('Low profile carry loop',(.04,0,.131),(.20,.052,.023),propmetal,.005)
+        for x in [-.045,.125]:box('Loop exterior mount',(x,0,.110),(.026,.052,.044),propedge,.005)
 def soldier(heavy=False,female=False,armed=False):
-    shoulder=.205 if female else .235
-    hip=.151 if female else .145
-    torso('Combat undersuit',[(.88,0,.105,hip),(.98,0,.117,hip+.025),(1.10,0,.095,.135),(1.23,0,.11,.163),(1.42,0,.128,shoulder-.018),(1.50,0,.105,shoulder-.035),(1.55,0,.073,.083)],suit)
-    torso('Armored torso',[(1.08,-.012,.110,.132),(1.18,-.005,.13,.159),(1.30,-.015,.145,.186),(1.43,-.01,.143,shoulder-.025),(1.49,0,.108,shoulder-.06)],plate)
-    panel('Breastplate',[(-.17,1.43),(-.13,1.49),(.13,1.49),(.17,1.43),(.145,1.29),(0,1.25),(-.145,1.29)],-.149,.034,plate)
+    shoulder=.194 if female else .235
+    hip=.177 if female else .145
+    torso('Combat undersuit',[(.88,0,.105,hip),(.98,0,.117,hip+.014),(1.10,0,.091,.111 if female else .135),(1.23,0,.105,.142 if female else .163),(1.42,0,.128,shoulder-.018),(1.50,0,.105,shoulder-.035),(1.55,0,.073,.083)],suit)
+    torso('Armored torso',[(1.08,-.012,.106,.114 if female else .132),(1.18,-.005,.118,.128 if female else .159),(1.30,-.02,.148 if female else .145,.164 if female else .186),(1.40,-.018,.152 if female else .143,shoulder-.025),(1.49,0,.108,shoulder-.06)],plate)
+    panel('Breastplate',[(-.145 if female else -.17,1.43),(-.106 if female else -.13,1.49),(.106 if female else .13,1.49),(.145 if female else .17,1.43),(.111 if female else .145,1.29),(0,1.25),(-.111 if female else -.145,1.29)],-.158 if female else -.149,.034,plate)
+    if female:
+        for sign in (-1,1):
+            # sculpted exterior segmented armor follows the curved torso
+            ell('Contoured armored chest',(-.13,sign*.066,1.375),(.043,.080,.072),plate)
+            line('Curved chest armor seam',(-.167,sign*.112,1.35),(-.15,sign*.091,1.29),.005,trim)
     panel('Back plate',[(-.13,1.47),(.13,1.47),(.16,1.39),(.12,1.24),(-.12,1.24),(-.16,1.39)],.11,.035,plate)
     vmark(-.185,0,1.40,.037);vmark(.149,0,1.36,.037)
     for i in range(3):
-        z=1.20-i*.043;box('Abdominal armor',(-.128,0,z),(.055,.20-i*.022,.035),plate,.009)
+        z=1.20-i*.043;box('Abdominal armor',(-.128 if not female else -.112,0,z),(.055,(.17 if female else .20)-i*.018,.035),plate,.009)
     for s in [-1,1]:
         line('Chest harness',(-.14,s*.15,1.48),(-.135,s*.095,1.25),.014,leather if heavy else trim)
         box('Harness clasp',(-.168,s*.122,1.41),(.024,.043,.039),trim,.005)
-    belt(1.05,hip+.023,.122,heavy)
-    if heavy:belt(1.13,.14,.12,heavy)
+    belt(1.025 if female else 1.05,hip+.013,.122,heavy)
+    if heavy:belt(1.13,.116 if female else .14,.115,heavy)
     # legs and boots
     for s in [-1,1]:
-        h=(0,s*.094,.94);k=(-.008,s*.13,.54);ank=(.012,s*.158,.16)
+        h=(0,s*(.110 if female else .094),.94);k=(-.008,s*.13,.54);ank=(.012,s*.158,.16)
         taper('Thigh',h,k,[(0,.095,.093),(.22,.102,.093),(.52,.091,.087),(.82,.069,.07),(1,.063,.061)],suit)
         ell('Knee joint',k,(.07,.066,.073),suit)
         taper('Lower leg',k,ank,[(0,.061,.061),(.28,.076,.073),(.60,.065,.061),(1,.048,.045)],suit)
@@ -192,7 +242,7 @@ def soldier(heavy=False,female=False,armed=False):
     if armed:
         rot=Matrix.Rotation(-.75,4,'Z');location=Vector((-.34,0,1.28))
         grip=rot@Vector((.20 if heavy else .09,0,-.125 if heavy else -.106))+location
-        support=rot@Vector((-.13 if heavy else -.18,0,-.145 if heavy else -.075))+location
+        support=rot@Vector((-.18 if heavy else -.20,0,-.12 if heavy else -.075))+location
     for s in [-1,1]:
         sh=Vector((0,s*shoulder,1.46))
         if armed:
@@ -215,7 +265,7 @@ def soldier(heavy=False,female=False,armed=False):
         a=elbow.lerp(wrist,.14);b=elbow.lerp(wrist,.94)
         taper('Forearm gauntlet',a,b,[(0,.058,.056),(.2,.061,.061),(.8,.046,.048),(1,.041,.042)],plate,10,False)
         limb_box('Gauntlet face plate',a,b,.065,.035,trim,-.047)
-        ell('Gloved hand',hand,(.039,.034,.052),dark)
+        ell('Gloved hand',hand,(.034 if female else .039,.030 if female else .034,.047 if female else .052),dark)
         if not armed:
             for i in range(4):
                 p=hand+Vector((-.022,(i-1.5)*.014,-.032));ell('Finger',p+Vector((-.004,0,-.023)),(.012,.009,.032),skin if heavy else dark)
@@ -227,6 +277,7 @@ def soldier(heavy=False,female=False,armed=False):
         bpy.context.view_layer.update()
         for o in set(bpy.data.objects)-before:o.matrix_world=Matrix.Translation(location)@rot@o.matrix_world
 def run():
+    bpy.context.preferences.filepaths.save_version=0
     for name,h,f in [('vanguard-shock-trooper',False,False),('vanguard-enforcer-female',True,True),('vanguard-enforcer-male',True,False)]:
         for armed in (False,True):
             reset();palette(h);soldier(h,f,armed);export(name+('-armed' if armed else ''))
