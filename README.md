@@ -9,3 +9,6 @@ The two meshes were built in Blender 4.3.2 from the four-view concepts by proced
 - catalog.js: model registry. Add an entry with its faction, name, reference, downloads and display mesh for each new asset.
 Run the generator with Blender in background mode: blender -b --python source/build_models.py. It rebuilds both models.
 GitHub Pages: upload the extracted folder contents to the repository root, then in Settings > Pages select Deploy from a branch, main, / (root).
+
+## v0.2 — Infantry and energy props
+Three infantry characters (Shock Trooper and male/female Frontline Enforcer) have separately exported unarmed A-pose and static armed variants. The viewer can switch automatically using the weapon toggle. The two fictional energy props also have independent model entries. All are editable concept meshes, not skinned or animated production characters. Run `blender -b --python source/build_infantry.py` to regenerate the new assets.
