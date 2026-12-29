@@ -1,0 +1,11 @@
+# Void & Valor — Modelviewer v0.1
+Open index.html in your browser (extract the entire folder first). No internet or third-party JavaScript is required. WebGL is required.
+The two meshes were built in Blender 4.3.2 from the four-view concepts by procedural geometric modeling. They are first-pass game assets, not automatic exact reconstructions or final optimized assets. The colors are materials, not photorealistic textures.
+- models/*.blend: editable source models
+- models/*.glb: exports for Godot and compatible 3D programs
+- models/*.js: compressed (quantized) display meshes for the web viewer
+- references/: concept sheets
+- source/build_models.py: Blender generation script
+- catalog.js: model registry. Add an entry with its faction, name, reference, downloads and display mesh for each new asset.
+Run the generator with Blender in background mode: blender -b --python source/build_models.py. It rebuilds both models.
+GitHub Pages: upload the extracted folder contents to the repository root, then in Settings > Pages select Deploy from a branch, main, / (root).
