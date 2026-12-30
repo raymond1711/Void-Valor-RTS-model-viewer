@@ -156,7 +156,7 @@ def skyguard():
             (-1.89,.207,.158,2.97),(-2.055,.231,.177,2.97),
             (-2.14,.213,.162,2.97),(-2.14,.141,.098,2.97),
             (-2.113,.125,.086,2.97)]
-  vertices=[(x,s*.83+u*w,z+v*h) for x,w,h,z in sections for u,v in profile]
+  vertices=[(x,s*.59+u*w,z+v*h) for x,w,h,z in sections for u,v in profile]
   faces=[tuple(range(7,-1,-1))]
   material_ids=[7]
   for j in range(len(sections)-1):

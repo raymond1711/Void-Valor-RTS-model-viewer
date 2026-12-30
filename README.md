@@ -76,3 +76,6 @@ Skyguard: langere, zwaardere fictieve emitterlopen (uitsluitend visuele geometri
 
 ### v0.8.2
 Skyguard: replaced the complete paired fictional emitter exterior with continuous flattened octagonal meshes, integrated tapered shoulder and face, and a root-to-tip silhouette approximately two thirds the former length. Existing turret and wheel animation retained.
+
+### v0.8.3
+Skyguard: moved both octagonal emitters inward symmetrically, embedding their wide roots further into the turret silhouette. Profile, length, colors and all animations retained.

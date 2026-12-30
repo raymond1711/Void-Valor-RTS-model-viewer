@@ -295,7 +295,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-skyguard.blend",
     "mesh": "models/vanguard-skyguard.js",
     "name": "Skyguard",
-    "code": "Vanguard · v0.8.2",
+    "code": "Vanguard · v0.8.3",
     "faction": "Vanguard",
     "type": "Luchtafweer",
     "ref": "references/vanguard-skyguard.png",
