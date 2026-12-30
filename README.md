@@ -30,3 +30,13 @@ The armor now continues around the rear shoulders, flanks, lumbar region, forear
 De originele modellen blijven behouden. De afzonderlijke *refined* Enforcers gebruiken dezelfde rig met 17 botten en Idle, Run, Bend als de vernieuwde Shock Trooper. Man en vrouw hebben elk een versie met en zonder de afzonderlijk verwijderbare fictieve plasmacannon. De APC en tank behouden hun oorspronkelijke afmetingen en hebben geschilderde materiaalatlassen en overlappende bepantsering. In de GLB heet de afzonderlijke draaibare koepelnode `TurretYaw`, met lokaal draaipunt en demonstratieanimatie `TurretTurn`. De viewer ondersteunt een afzonderlijke koepelhoek, automatisch draaien en reset. De reserveweergave toont een render met koepel op 90 graden als WebGL ontbreekt. Oud/nieuw kan worden vergeleken; de originele voertuigen en Enforcers hebben in de reserveweergave alleen een standaardrender.
 
 Bouwscripts: `source/build_enforcer_refined.py` en `source/build_vehicles_refined.py`. Alle assets zijn procedureel opgebouwd in Blender, zonder betaalde credits. De assets zijn conceptmodellen; definitieve optimalisatie voor grote aantallen eenheden moet in de game worden gemeten.
+
+## v0.6.0 – Velocity Scout, Field Medic en Vanguard-palet
+
+- Nieuwe lichte Velocity Scout (vrouw) met compacte afzonderlijke sidearm, uitrusting aan/uit en gewrichtstest.
+- Nieuwe Field Medic met herkenbare medische rugzak, ivoorkleurige medische panelen, cyaan visor en apart behandelapparaat.
+- Beide hebben de 17-bots rig, Idle/Run/Bend en een uitrustingsspecifieke demonstratieanimatie (Ready/Treat).
+- Shock Trooper: bestaande helm, mesh, rig en achterpantser behouden; warmer bruin/oranje palet. Update van de bestaande vernieuwde variant, origineel blijft beschikbaar.
+- Referentiebladen in references/, Blender-bronbestanden en GLB-downloads in models/. Bron: source/build_support_units.py.
+
+Alle modellen zijn procedureel vervaardigde 3D-conceptassets. Definitieve visuele en RTS-prestatietoets in de game blijft nodig.

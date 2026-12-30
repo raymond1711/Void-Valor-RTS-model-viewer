@@ -80,7 +80,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-shock-trooper-refined",
     "name": "Vanguard Shock Trooper — vernieuwd",
-    "code": "Infantry · v0.4.1",
+    "code": "Infantry · v0.6",
     "faction": "Vanguard",
     "type": "Infanterie",
     "ref": "references/vanguard-shock-trooper.png",
@@ -188,6 +188,58 @@ window.VV_CATALOG=[
     "runtimeScale": 0.87
   },
   {
+    "id": "vanguard-velocity-scout",
+    "glb": "models/vanguard-velocity-scout.glb",
+    "blend": "models/vanguard-velocity-scout.blend",
+    "mesh": "models/vanguard-velocity-scout.js",
+    "name": "Vanguard Velocity Scout",
+    "code": "Scout · v0.6",
+    "faction": "Vanguard",
+    "type": "Infanterie",
+    "ref": "references/vanguard-velocity-scout.png",
+    "textured": true,
+    "armed": {
+      "id": "vanguard-velocity-scout-armed",
+      "glb": "models/vanguard-velocity-scout-armed.glb",
+      "blend": "models/vanguard-velocity-scout-armed.blend",
+      "mesh": "models/vanguard-velocity-scout-armed.js"
+    },
+    "bend": {
+      "id": "vanguard-velocity-scout-bend",
+      "mesh": "models/vanguard-velocity-scout-bend.js"
+    },
+    "fallbackViews": true,
+    "rts": true,
+    "runtimeScale": 0.87,
+    "equipmentLabel": "Wapen"
+  },
+  {
+    "id": "vanguard-field-medic",
+    "glb": "models/vanguard-field-medic.glb",
+    "blend": "models/vanguard-field-medic.blend",
+    "mesh": "models/vanguard-field-medic.js",
+    "name": "Vanguard Field Medic",
+    "code": "Medic · v0.6",
+    "faction": "Vanguard",
+    "type": "Infanterie",
+    "ref": "references/vanguard-field-medic.png",
+    "textured": true,
+    "armed": {
+      "id": "vanguard-field-medic-armed",
+      "glb": "models/vanguard-field-medic-armed.glb",
+      "blend": "models/vanguard-field-medic-armed.blend",
+      "mesh": "models/vanguard-field-medic-armed.js"
+    },
+    "bend": {
+      "id": "vanguard-field-medic-bend",
+      "mesh": "models/vanguard-field-medic-bend.js"
+    },
+    "fallbackViews": true,
+    "rts": true,
+    "runtimeScale": 0.87,
+    "equipmentLabel": "Medische tool"
+  },
+  {
     "id": "vanguard-energy-blaster",
     "name": "Shock Trooper energiewapen",
     "code": "Energy Blaster",
@@ -208,5 +260,29 @@ window.VV_CATALOG=[
     "glb": "models/vanguard-plasma-cannon.glb",
     "blend": "models/vanguard-plasma-cannon.blend",
     "mesh": "models/vanguard-plasma-cannon.js"
+  },
+  {
+    "id": "vanguard-scout-sidearm",
+    "glb": "models/vanguard-scout-sidearm.glb",
+    "blend": "models/vanguard-scout-sidearm.blend",
+    "mesh": "models/vanguard-scout-sidearm.js",
+    "name": "Velocity Scout energiepistool",
+    "code": "Scout Sidearm",
+    "faction": "Vanguard",
+    "type": "Wapen",
+    "ref": "references/vanguard-velocity-scout.png",
+    "textured": true
+  },
+  {
+    "id": "vanguard-medical-tool",
+    "glb": "models/vanguard-medical-tool.glb",
+    "blend": "models/vanguard-medical-tool.blend",
+    "mesh": "models/vanguard-medical-tool.js",
+    "name": "Field Medic behandelapparaat",
+    "code": "Medical Tool",
+    "faction": "Vanguard",
+    "type": "Uitrusting",
+    "ref": "references/vanguard-field-medic.png",
+    "textured": true
   }
 ];
