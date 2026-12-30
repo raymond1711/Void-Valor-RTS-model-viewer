@@ -69,3 +69,7 @@ Negen nieuwe eerste conceptmodellen, elk als bewerkbare Blender-scène en GLB:
 - Atlas Dropship (twee rotoren, achterklep), Forward Command Center en Mobile Command Center (wielen, schotel, achterklep).
 
 De WebGL-viewer beweegt de onderdelen via dezelfde pivots als de GLB-clips. De statische reserveweergave toont Blender-renders. Animaties zijn demonstratieclips; gameplay, resource-overdracht, IK en definitieve material/LOD-optimalisatie horen bij de Godot-integratie.
+
+
+### v0.8.1
+Skyguard: langere, zwaardere fictieve emitterlopen (uitsluitend visuele geometrie). Atlas Dropship en beide Command Centers: echte achteropeningen met opnieuw bemeten laadkleppen; de eindhoek wordt per model berekend op basis van de laagste punten van de wielen en de rampgeometrie. Dezelfde eindhoek wordt gebruikt in de Blender- en GLB-animatie en in de viewer; reserveweergave toont de volledig geopende stand.

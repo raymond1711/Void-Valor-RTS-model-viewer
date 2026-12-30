@@ -295,7 +295,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-skyguard.blend",
     "mesh": "models/vanguard-skyguard.js",
     "name": "Skyguard",
-    "code": "Vanguard · v0.8.0",
+    "code": "Vanguard · v0.8.1",
     "faction": "Vanguard",
     "type": "Luchtafweer",
     "ref": "references/vanguard-skyguard.png",
@@ -354,7 +354,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-atlas-dropship.blend",
     "mesh": "models/vanguard-atlas-dropship.js",
     "name": "Atlas Dropship",
-    "code": "Vanguard · v0.8.0",
+    "code": "Vanguard · v0.8.1",
     "faction": "Vanguard",
     "type": "Luchttransport",
     "ref": "references/vanguard-atlas-dropship.png",
@@ -362,7 +362,8 @@ window.VV_CATALOG=[
     "fallbackViews": true,
     "rts": true,
     "runtimeScale": 1,
-    "articulation": true
+    "articulation": true,
+    "rampPreview": true
   },
   {
     "id": "vanguard-forward-command-center",
@@ -370,7 +371,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-forward-command-center.blend",
     "mesh": "models/vanguard-forward-command-center.js",
     "name": "Forward Command Center",
-    "code": "Vanguard · v0.8.0",
+    "code": "Vanguard · v0.8.1",
     "faction": "Vanguard",
     "type": "Mobiele commandopost",
     "ref": "references/vanguard-forward-command-center.png",
@@ -378,7 +379,8 @@ window.VV_CATALOG=[
     "fallbackViews": true,
     "rts": true,
     "runtimeScale": 1,
-    "articulation": true
+    "articulation": true,
+    "rampPreview": true
   },
   {
     "id": "vanguard-mobile-command-center",
@@ -386,7 +388,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-mobile-command-center.blend",
     "mesh": "models/vanguard-mobile-command-center.js",
     "name": "Mobile Command Center",
-    "code": "Vanguard · v0.8.0",
+    "code": "Vanguard · v0.8.1",
     "faction": "Vanguard",
     "type": "Mobiele hoofdbasis",
     "ref": "references/vanguard-mobile-command-center.png",
@@ -394,7 +396,8 @@ window.VV_CATALOG=[
     "fallbackViews": true,
     "rts": true,
     "runtimeScale": 1,
-    "articulation": true
+    "articulation": true,
+    "rampPreview": true
   },
   {
     "id": "vanguard-engineer-repair-tool",

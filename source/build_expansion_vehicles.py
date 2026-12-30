@@ -94,11 +94,19 @@ def dish(x,z,r):
  moving(old,'DishYaw',p,(0,0,1),'DishScan',.7)
 def aerial(x,y,z,h=.8):
  C('Antenna seat',(x,y,z),.085,.14,7);line('Whip aerial',(x,y,z+.08),(x,y,z+h),.018,2);C('Aerial cap',(x,y,z+h),.033,.06,4)
+def rear_open_shell(n,rs,k=1,b=.04):
+ # Same angular shell, with an open aft face for a real visible access opening.
+ vs=sum([ring(*r) for r in rs],[])
+ faces=[tuple(range(7,-1,-1))]+[(j*8+i,j*8+(i+1)%8,(j+1)*8+(i+1)%8,(j+1)*8+i) for j in range(len(rs)-1) for i in range(8)]
+ o=mesh(n,vs,faces,M[k],b);fix_normals(o)
+ so=o.modifiers.new('Armored shell thickness','SOLIDIFY');so.thickness=.045;so.offset=-1
+ return o,vs
 def ramp(x,w,z,h,clip='RampOpen'):
  old=mark();B('Rear access ramp',(x,0,z+h/2),(.14,w,h),5,.035)
  for s in (-1,1):B('Ramp orange edge',(x+.079,s*w*.42,z+h/2),(.014,.064,h*.84),4,.005)
- for k in range(5):B('Ramp rib',(x+.077,0,z+h*(k+1)/6),(.025,w*.88,.06),2,.005)
- moving(old,'RearRamp',(x,0,z),(0,1,0),clip,0,'hinge',pi*.45)
+ for k in range(5):B('Ramp rib',(x-.077,0,z+h*(k+1)/6),(.025,w*.88,.06),2,.005)
+ # Final stop is calibrated once merged, from the actual mesh and wheel contact plane.
+ moving(old,'RearRamp',(x,0,z),(0,1,0),clip,0,'hinge',pi*.75)
 def truck(big):
  n=5 if big else 3;length=9.6 if big else 5.9;w=1.36 if big else 1.02;r=.68 if big else .54;z=r+.38
  xs=list(np.linspace(-length*.35,length*.36,n))
@@ -106,15 +114,21 @@ def truck(big):
  B('Chassis',(-.02,0,z),(length*.95,w*1.8,.44),7,.06)
  cab(-length*.35,w*.90,z+.17,z+1.85 if big else z+1.48,length*.29)
  f=-length*.16;end=length*.48;mid=(f+end)/2;roof=z+(2.18 if big else 1.65);height=roof-(z+.11)
- shell('Armored communication shelter',[(f,w*.90,z+.12,roof-.18),(f+.24,w,z+.10,roof),(end-.20,w,z+.10,roof),(end,w*.88,z+.12,roof-.12)],1,.055)
+ rear_open_shell('Armored communication shelter',[(f,w*.90,z+.12,roof-.18),(f+.24,w,z+.10,roof),(end-.20,w,z+.10,roof),(end,w*.88,z+.12,roof-.12)],1,.055)
  for s in (-1,1):
   for x in np.linspace(f+.30,end-.30,5 if big else 3):
    sidepanel(float(x),s*w,roof-.95,.77 if big else .55,.66,s)
   B('Orange identification belt',(mid,s*(w+.055),roof-.78),(end-f-.2,.028,.22),4,.012);delta(mid,s*(w+.077),roof-.52,s,.35 if big else .25)
   vent(end-.43,s*(w+.045),roof-.38,s,.42,.28)
   for x in xs:B('Mudguard',(x,s*w,z+.02),(r*1.74,.64,.20),5,.055)
- B('Rear door frame',(end+.03,0,roof-.78),(.10,w*1.58,1.35),7,.045)
- ramp(end+.11,w*1.30,z+.28,roof-z-.65)
+ # Frame with an unobstructed center and a recessed cargo compartment.
+ floor=z+.12;doorw=w*1.30;doorh=roof-floor-.14
+ B('Cargo floor',(end-.67,0,floor-.07),(1.40,doorw,.14),7,.025)
+ B('Recessed cargo bulkhead',(end-1.27,0,floor+doorh/2),(.10,doorw,doorh),7,.03)
+ for sign in (-1,1):
+  B('Rear door pillar',(end+.035,sign*(doorw/2+.065),floor+doorh/2),(.16,.13,doorh),7,.025)
+ B('Rear door header',(end+.035,0,floor+doorh+.055),(.16,doorw+.26,.12),7,.022)
+ ramp(end+.13,doorw,floor,doorh)
  for s in (-1,1):B('Rear marker',(end+.08,s*w*.72,z+.38),(.05,.18,.11),13,.012)
  B('Roof service hatch',(f+.50,0,roof+.035),(.74,.78,.10),5,.055)
  for x in np.linspace(f+.3,end-.25,4 if big else 2):aerial(float(x),w*.63,roof,.88 if big else .65)
@@ -133,7 +147,11 @@ def skyguard():
  shell('Angular anti-air tower',[(-1.15,.66,2.16,2.84),(-.78,.96,2.13,3.04),(.98,.94,2.15,3.01),(1.32,.68,2.22,2.85)],1,.045)
  for s in (-1,1):
   B('Fictional twin emitter shroud',(-.99,s*.83,2.95),(1.38,.38,.35),7,.070,(0,.16,0));B('Orange emitter trim',(-1.13,s*.83,3.13),(.67,.29,.055),4,.012,(0,.16,0))
-  B('Stylized light strip',(-1.67,s*.83,2.96),(.032,.21,.095),6,.01)
+  # Elongated, heavier fictional emitter barrels; purely exterior art geometry.
+  C('Long heavy emitter barrel',(-2.01,s*.83,2.98),.185,1.73,2,'X',24,.023)
+  C('Armored barrel root',(-1.48,s*.83,2.98),.245,.49,5,'X',24,.030)
+  C('Angular emitter front collar',(-2.85,s*.83,2.98),.235,.31,7,'X',24,.025)
+  C('Recessed amber emitter face',(-3.018,s*.83,2.98),.145,.025,6,'X',24,.005)
  B('Radar mast',(.47,0,3.16),(.20,.20,.43),5,.025);B('Radar panel',(.47,0,3.48),(.18,.62,.48),7,.035,(0,-.22,0));B('Sensor inset',(.36,0,3.48),(.035,.49,.35),12,.01,(0,-.22,0))
  moving(old,'TurretYaw',(.25,0,2.1),(0,0,1),'TurretTurn',.65)
 def artillery():
@@ -213,8 +231,14 @@ def drone():
  B('Container front status',(-.52,0,.24),(.02,.56,.11),4,.012)
  moving(old,'CargoContainer',(0,0,.24),(0,0,1),'CargoRelease',0,'slide',-.48)
 def dropship():
- rs=[(-5.4,.46,1.12,1.72),(-4.85,.88,.92,2.18),(-3.75,1.22,.82,3.08),(-2.62,1.50,.78,3.65),(-1.50,1.61,.80,3.78),(2.32,1.58,.82,3.65),(3.60,1.27,1.13,3.12),(4.92,.66,1.93,2.91)]
- shell('Armored troop transport airframe',rs,1,.060);windshield(rs,(1,2))
+ rs=[(-5.4,.46,1.12,1.72),(-4.85,.88,.92,2.18),(-3.75,1.22,.82,3.08),(-2.62,1.50,.78,3.65),(-1.50,1.61,.80,3.78),(2.32,1.58,.82,3.65),(3.60,1.27,1.13,3.12)]
+ rear_open_shell('Armored troop transport airframe',rs,1,.060);windshield(rs,(1,2))
+ # Raised tail support preserves the tail silhouette while clearing the deployment path.
+ shell('Raised tail boom',[(3.55,.62,3.00,3.28),(4.10,.53,2.79,3.05),(4.92,.40,2.58,2.91)],1,.045)
+ B('Troop bay floor',(2.92,0,1.12),(1.45,1.84,.12),7,.025)
+ B('Recessed troop bay bulkhead',(2.2,0,2.02),(.12,1.94,1.82),7,.035)
+ for sign in (-1,1):B('Ramp side frame',(3.61,sign*.969,2.04),(.13,.14,1.84),5,.024)
+ B('Ramp upper frame',(3.61,0,2.985),(.13,2.05,.14),5,.025)
  for s in (-1,1):
   for x in (-1.9,-.75,.4,1.55,2.65):sidepanel(x,s*1.58,2.16,.83,.66,s)
   stripe_panel(1.53,s*1.63,2.67,s,1.1,.42);delta(.25,s*1.64,2.64,s,.34)
@@ -234,7 +258,7 @@ def dropship():
   line('Landing strut',(1.64,s*1.02,1.02),(1.85,s*1.45,.42),.095,2);C('Landing wheel',(1.85,s*1.45,.42),.38,.28,3,'Y',28,.04);C('Wheel rim',(1.85,s*1.61,.42),.22,.08,2,'Y',20)
  prism('Tall tail fin',[(3.45,-.08,2.60),(4.58,-.08,4.18),(5.10,-.08,4.18),(4.9,-.08,2.57)],(0,.16,0),1,.04)
  line('Front gear',(-3.86,0,1.0),(-4.0,0,.33),.095,2);C('Front wheel',(-4.0,0,.33),.31,.29,3,'Y',28,.035)
- ramp(3.66,1.78,1.17,1.53)
+ ramp(3.70,1.78,1.18,1.84)
 shoes=[]
 if role=='mobile-command-center':truck(True)
 elif role=='forward-command-center':truck(False)
@@ -249,7 +273,24 @@ allmoving={o for g in motion for o in g['parts']}|set(shoes)
 body=merge(sorted([o for o in bpy.data.objects if o.type=='MESH' and o not in allmoving],key=lambda o:o.name),'Airframe')
 for g in motion:g['obj']=merge(g.pop('parts'),g['name'],g['pivot'])
 shoe=merge(shoes,'TrackTemplate') if shoes else None
-bpy.context.view_layer.update();buf=bytearray()
+bpy.context.view_layer.update()
+# Calibrate the fully open stop from the real merged ramp vertices and landing contact.
+# The same angle is used for Blender, GLB and the viewer.
+ground=min((o.matrix_world@v.co).z for o in [body]+[g['obj'] for g in motion if g['clip']!='RampOpen'] for v in o.data.vertices)
+for g in motion:
+ if g['clip']!='RampOpen':continue
+ obj=g['obj'];pivot=Vector(g['pivot']);vs=[obj.matrix_world@v.co-pivot for v in obj.data.vertices]
+ def toe(angle):return min(pivot.z-v.x*sin(angle)+v.z*cos(angle) for v in vs)
+ lo,hi=pi/2,pi-.01
+ assert toe(lo)>ground and toe(hi)<ground,(name,ground,toe(hi))
+ for i in range(50):
+  mid=(lo+hi)/2
+  if toe(mid)>ground:lo=mid
+  else:hi=mid
+ g['travel']=(lo+hi)/2
+ print('RAMP CONTACT',name,'ground',ground,'toe',toe(g['travel']),'angle',math.degrees(g['travel']),flush=True)
+ assert abs(toe(g['travel'])-ground)<.00001
+buf=bytearray()
 def pack(obj):
  start=len(buf)//16;me=obj.data;me.calc_loop_triangles();uv=me.uv_layers.active.data;tr=obj.matrix_world
  for t in me.loop_triangles:
@@ -342,4 +383,10 @@ for loc,power in [((-8,-10,14),3600),((4,9,10),2700),((8,-8,13),2600)]:
 bpy.ops.object.camera_add();cam=bpy.context.object;cam.data.type='ORTHO';scene.camera=cam
 for v,ang in [('preview',(-9,-12,7)),('front',(-14,0,.0)),('rear',(14,0,0)),('side',(0,-14,0)),('top',(0,0,14)),('rts',(-.8,0,.9))]:
  cam.location=target+Vector(ang);cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=44 if v=='rts' else scale;scene.render.filepath=os.path.join(ROOT,'previews',name+'-'+v+'.png');bpy.ops.render.render(write_still=True)
+if any(g['clip']=='RampOpen' for g in motion):
+ scene.frame_set(48)
+ cam.location=target+Vector((12,-14,6));cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=scale*1.15
+ scene.render.filepath=os.path.join(ROOT,'previews',name+'-ramp.png');bpy.ops.render.render(write_still=True)
+ scene.frame_set(0)
 print('FINISHED',name,flush=True)
+
