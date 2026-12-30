@@ -9,7 +9,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-apc-refined",
     "name": "Vanguard APC",
-    "code": "A-327 · v0.5",
+    "code": "A-327 · v0.7.1",
     "faction": "Vanguard",
     "type": "Transportvoertuig",
     "ref": "references/vanguard-apc.png",
@@ -19,13 +19,14 @@ window.VV_CATALOG=[
     "textured": true,
     "fallbackViews": true,
     "turret": true,
+    "drive": true,
     "runtimeScale": 1,
     "rts": true
   },
   {
     "id": "vanguard-tank-refined",
     "name": "Vanguard Battle Tank",
-    "code": "T-327 · v0.5",
+    "code": "T-327 · v0.7.1",
     "faction": "Vanguard",
     "type": "Zware tank",
     "ref": "references/vanguard-tank.png",
@@ -35,6 +36,7 @@ window.VV_CATALOG=[
     "textured": true,
     "fallbackViews": true,
     "turret": true,
+    "drive": true,
     "runtimeScale": 1.18,
     "rts": true
   },

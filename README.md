@@ -54,3 +54,9 @@ De viewer toont uitsluitend de meest recente versie per model. De vijf originele
 ## v0.7.0 – AH-327 Vanguard Attack Helicopter
 
 Nieuw Blender-conceptmodel gebaseerd op het goedgekeurde vieraanzichtenblad. 28.612 driehoeken, een ingesloten 1K materiaalatlas, afzonderlijke hoofd- en staartrotoren met draaipunten en de GLB-animatie RotorSpin. In WebGL kunnen beide rotoren worden gestart en gereset; in de reserveweergave is een tweede gerenderde rotorstand beschikbaar. De catalogus bevat uitsluitend de meest recente modelvarianten; oudere bestanden en deeplinks blijven behouden. Bron: source/build_helicopter.py.
+
+## v0.7.1 – Bewegende wielen en rupsbanden
+- APC: acht afzonderlijke wielassemblages (band, profiel, velg en naaf) met echte draaipunten.
+- Tank: zestien afzonderlijke wielen plus twee gesloten rupsbanen met gelijkmatig verdeelde schakels. GLB gebruikt gedeelde schakelgeometrie en een Drive-animatie; TurretTurn blijft afzonderlijk.
+- Viewer: rijden starten, stoppen en resetten, onafhankelijk van de koepel; voertuig blijft gecentreerd. De reserveweergave toont een geanimeerde WebP van Blender.
+- Godot kan bij daadwerkelijke verplaatsing de beweging afstemmen op de afgelegde afstand. Bronnen: add_vehicle_drive.py, export_drive_gltf.py, render_drive_fallback.py.
