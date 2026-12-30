@@ -146,12 +146,33 @@ def skyguard():
  old=mark()
  shell('Angular anti-air tower',[(-1.15,.66,2.16,2.84),(-.78,.96,2.13,3.04),(.98,.94,2.15,3.01),(1.32,.68,2.22,2.85)],1,.045)
  for s in (-1,1):
-  B('Fictional twin emitter shroud',(-.99,s*.83,2.95),(1.38,.38,.35),7,.070,(0,.16,0));B('Orange emitter trim',(-1.13,s*.83,3.13),(.67,.29,.055),4,.012,(0,.16,0))
-  # Elongated, heavier fictional emitter barrels; purely exterior art geometry.
-  C('Long heavy emitter barrel',(-2.01,s*.83,2.98),.185,1.73,2,'X',24,.023)
-  C('Armored barrel root',(-1.48,s*.83,2.98),.245,.49,5,'X',24,.030)
-  C('Angular emitter front collar',(-2.85,s*.83,2.98),.235,.31,7,'X',24,.025)
-  C('Recessed amber emitter face',(-3.018,s*.83,2.98),.145,.025,6,'X',24,.005)
+  # One closed sculpted exterior mesh per fictional emitter, rather than a cylinder
+  # attached to a box. A flattened chamfered octagon tapers continuously into the turret.
+  profile=[(-.70,-1),(.70,-1),(1,-.60),(1,.60),(.70,1),(-.70,1),(-1,.60),(-1,-.60)]
+  # Root-to-tip length 1.83 (previous combined silhouette 2.73): approximately two thirds.
+  sections=[(-.31,.245,.21,2.88),(-.49,.300,.245,2.90),
+            (-.81,.312,.250,2.91),(-1.04,.285,.220,2.94),
+            (-1.28,.232,.172,2.96),(-1.48,.207,.158,2.97),
+            (-1.89,.207,.158,2.97),(-2.055,.231,.177,2.97),
+            (-2.14,.213,.162,2.97),(-2.14,.141,.098,2.97),
+            (-2.113,.125,.086,2.97)]
+  vertices=[(x,s*.83+u*w,z+v*h) for x,w,h,z in sections for u,v in profile]
+  faces=[tuple(range(7,-1,-1))]
+  material_ids=[7]
+  for j in range(len(sections)-1):
+   for k in range(8):
+    faces.append((j*8+k,j*8+(k+1)%8,(j+1)*8+(k+1)%8,(j+1)*8+k))
+    # Burnt-orange inlaid shoulder spans just the upper/outer facets, no separate glued trim.
+    side_face=2 if s>0 else 6
+    material_ids.append(4 if j==2 and k in (3,4,5,side_face) else
+                        5 if j in (0,1,2,3,7) else
+                        2 if j in (4,5,6) and k in (3,4,5) else 7)
+  faces.append(tuple(range((len(sections)-1)*8,len(sections)*8)));material_ids.append(6)
+  o=mesh('Continuous octagonal oval emitter '+('L' if s<0 else 'R'),vertices,faces,M[7],.014)
+  o.data.materials.clear()
+  for m in M:o.data.materials.append(m)
+  for face,k in zip(o.data.polygons,material_ids):face.material_index=k
+  fix_normals(o)
  B('Radar mast',(.47,0,3.16),(.20,.20,.43),5,.025);B('Radar panel',(.47,0,3.48),(.18,.62,.48),7,.035,(0,-.22,0));B('Sensor inset',(.36,0,3.48),(.035,.49,.35),12,.01,(0,-.22,0))
  moving(old,'TurretYaw',(.25,0,2.1),(0,0,1),'TurretTurn',.65)
 def artillery():

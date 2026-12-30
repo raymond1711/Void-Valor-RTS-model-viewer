@@ -73,3 +73,6 @@ De WebGL-viewer beweegt de onderdelen via dezelfde pivots als de GLB-clips. De s
 
 ### v0.8.1
 Skyguard: langere, zwaardere fictieve emitterlopen (uitsluitend visuele geometrie). Atlas Dropship en beide Command Centers: echte achteropeningen met opnieuw bemeten laadkleppen; de eindhoek wordt per model berekend op basis van de laagste punten van de wielen en de rampgeometrie. Dezelfde eindhoek wordt gebruikt in de Blender- en GLB-animatie en in de viewer; reserveweergave toont de volledig geopende stand.
+
+### v0.8.2
+Skyguard: replaced the complete paired fictional emitter exterior with continuous flattened octagonal meshes, integrated tapered shoulder and face, and a root-to-tip silhouette approximately two thirds the former length. Existing turret and wheel animation retained.
