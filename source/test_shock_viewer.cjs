@@ -10,7 +10,7 @@ async function run(webgl){
   vm.runInContext(fs.readFileSync(path.join(root,'catalog.js'),'utf8'),context);
   vm.runInContext(fs.readFileSync(path.join(root,'viewer.js'),'utf8'),context);
   async function wait(){await new Promise(r=>setTimeout(r,60))}
-  await wait();assert(el('modelTitle').textContent.includes('proefmodel'));assert(!el('bend').hidden);
+  await wait();assert(el('modelTitle').textContent.includes('vernieuwd'));assert(!el('bend').hidden);
   if(webgl){assert(state.vertices>80000);assert(state.texture>1)}
   else assert(fs.existsSync(path.join(root,el('fallback').src.split('?')[0])));
   el('bend').onclick();await wait();assert(!el('bend').hidden);
@@ -19,9 +19,9 @@ async function run(webgl){
   el('armed').onclick();await wait();assert(el('bend').hidden);assert(el('glb').href.includes('refined-armed'));
   el('views').onclick({target:{dataset:{view:'rts'}}});await wait();
   if(webgl)assert(Math.abs(state.dist-1.05*44/.87)<0.001);else assert(el('fallback').src.includes('rts.png'));
-  el('compare').onclick();await wait();assert(!el('modelTitle').textContent.includes('proefmodel'));assert(el('glb').href.includes('trooper-armed.glb'));
+  el('compare').onclick();await wait();assert(!el('modelTitle').textContent.includes('vernieuwd'));assert(el('glb').href.includes('trooper-armed.glb'));
   if(!webgl)assert(el('fallback').src.includes('armed-compare-rts.png'));
-  for(const name of ['Vanguard APC','Vanguard Battle Tank','Frontline Enforcer — vrouw','Shock Trooper energiewapen']){
+  for(const name of ['Vanguard APC — origineel','Vanguard Battle Tank — origineel','Frontline Enforcer — vrouw — origineel','Shock Trooper energiewapen']){
     const b=el('models').children.find(x=>x.textContent===name);assert(b);b.onclick();await wait();assert(el('modelTitle').textContent.includes(name));
     if(webgl)assert(state.vertices>1000);else assert(fs.existsSync(path.join(root,el('fallback').src.split('?')[0])));
   }

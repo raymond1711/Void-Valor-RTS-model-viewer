@@ -24,3 +24,9 @@ This is a procedural graphical pilot, not a fully hand-sculpted or hand-painted 
 ## v0.4.1 — Shock Trooper helmet
 The crown is slightly lower and fuller, on both refined variants. The faceplate, equipment, armature and animation clips remain intact. Viewer asset version bumped to avoid stale cached geometry.
 The armor now continues around the rear shoulders, flanks, lumbar region, forearms, upper arms, thighs and calves; individual articulated plates preserve clearance at the elbows and knees.
+
+## v0.5.0 – vernieuwde Vanguard-eenheden
+
+De originele modellen blijven behouden. De afzonderlijke *refined* Enforcers gebruiken dezelfde rig met 17 botten en Idle, Run, Bend als de vernieuwde Shock Trooper. Man en vrouw hebben elk een versie met en zonder de afzonderlijk verwijderbare fictieve plasmacannon. De APC en tank behouden hun oorspronkelijke afmetingen en hebben geschilderde materiaalatlassen en overlappende bepantsering. In de GLB heet de afzonderlijke draaibare koepelnode `TurretYaw`, met lokaal draaipunt en demonstratieanimatie `TurretTurn`. De viewer ondersteunt een afzonderlijke koepelhoek, automatisch draaien en reset. De reserveweergave toont een render met koepel op 90 graden als WebGL ontbreekt. Oud/nieuw kan worden vergeleken; de originele voertuigen en Enforcers hebben in de reserveweergave alleen een standaardrender.
+
+Bouwscripts: `source/build_enforcer_refined.py` en `source/build_vehicles_refined.py`. Alle assets zijn procedureel opgebouwd in Blender, zonder betaalde credits. De assets zijn conceptmodellen; definitieve optimalisatie voor grote aantallen eenheden moet in de game worden gemeten.

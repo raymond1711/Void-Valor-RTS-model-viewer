@@ -35,7 +35,7 @@ def make_atlas():
         a,b=i%4*256,i//4*256
         c=np.clip(c,0,1); pix[b:b+256,a:a+256,:3]=c
     im=bpy.data.images.new('Vanguard surface atlas • 1024',width=N,height=N,alpha=False)
-    im.colorspace_settings.name='sRGB'; im.pixels.foreach_set(pix.ravel());im.filepath_raw='/tmp/vanguard_surface_atlas.png';im.file_format='PNG';im.save();im.pack()
+    im.colorspace_settings.name='sRGB'; im.pixels.foreach_set(pix.ravel());im.filepath_raw='/tmp/vanguard_surface_atlas_'+str(os.getpid())+'.png';im.file_format='PNG';im.save();im.pack()
     return im,pix
 def mats():
     global M,atlas,colors
