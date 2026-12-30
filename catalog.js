@@ -211,5 +211,21 @@ window.VV_CATALOG=[
     "type": "Uitrusting",
     "ref": "references/vanguard-field-medic.png",
     "textured": true
+  },
+  {
+    "id": "vanguard-attack-helicopter",
+    "name": "Vanguard Attack Helicopter",
+    "code": "AH-327 · v0.7",
+    "faction": "Vanguard",
+    "type": "Aanvalshelikopter",
+    "ref": "references/vanguard-attack-helicopter.png",
+    "glb": "models/vanguard-attack-helicopter.glb",
+    "blend": "models/vanguard-attack-helicopter.blend",
+    "mesh": "models/vanguard-attack-helicopter.js",
+    "textured": true,
+    "fallbackViews": true,
+    "rts": true,
+    "rotors": true,
+    "runtimeScale": 1
   }
 ];

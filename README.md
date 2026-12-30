@@ -50,3 +50,7 @@ Alle modellen zijn procedureel vervaardigde 3D-conceptassets. Definitieve visuel
 ## v0.6.2 – opgeruimde modelcatalogus
 
 De viewer toont uitsluitend de meest recente versie per model. De vijf originele varianten zijn niet meer opgenomen in de catalogus; oude deeplinks openen de vernieuwde variant. De oorspronkelijke bestanden blijven bewaard in de repository. De RTS-weergave en uitrustingsopties blijven beschikbaar. Registreer bij toekomstige revisies slechts één actuele variant per model in `VV_CATALOG`; gebruik `VV_MODEL_ALIASES` voor oudere model-ID's.
+
+## v0.7.0 – AH-327 Vanguard Attack Helicopter
+
+Nieuw Blender-conceptmodel gebaseerd op het goedgekeurde vieraanzichtenblad. 28.612 driehoeken, een ingesloten 1K materiaalatlas, afzonderlijke hoofd- en staartrotoren met draaipunten en de GLB-animatie RotorSpin. In WebGL kunnen beide rotoren worden gestart en gereset; in de reserveweergave is een tweede gerenderde rotorstand beschikbaar. De catalogus bevat uitsluitend de meest recente modelvarianten; oudere bestanden en deeplinks blijven behouden. Bron: source/build_helicopter.py.
