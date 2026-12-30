@@ -40,3 +40,9 @@ Bouwscripts: `source/build_enforcer_refined.py` en `source/build_vehicles_refine
 - Referentiebladen in references/, Blender-bronbestanden en GLB-downloads in models/. Bron: source/build_support_units.py.
 
 Alle modellen zijn procedureel vervaardigde 3D-conceptassets. Definitieve visuele en RTS-prestatietoets in de game blijft nodig.
+
+## v0.6.1 – Handgrepen en helikopterreferentie
+
+- Scout en Field Medic: gemodelleerde gesloten rechterhand, uitrusting correct uitgelijnd, Ready/Treat-pose bijgewerkt. Uitrusting blijft afzonderlijk.
+- Handgreepdetail beschikbaar bij de bewapende modellen.
+- [Vanguard AH-327 aanvalshelikopter — referentieblad](references/vanguard-attack-helicopter.png), vier aanzichten; nog geen 3D-model.

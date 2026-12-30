@@ -193,7 +193,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-velocity-scout.blend",
     "mesh": "models/vanguard-velocity-scout.js",
     "name": "Vanguard Velocity Scout",
-    "code": "Scout · v0.6",
+    "code": "Scout · v0.6.1",
     "faction": "Vanguard",
     "type": "Infanterie",
     "ref": "references/vanguard-velocity-scout.png",
@@ -202,7 +202,8 @@ window.VV_CATALOG=[
       "id": "vanguard-velocity-scout-armed",
       "glb": "models/vanguard-velocity-scout-armed.glb",
       "blend": "models/vanguard-velocity-scout-armed.blend",
-      "mesh": "models/vanguard-velocity-scout-armed.js"
+      "mesh": "models/vanguard-velocity-scout-armed.js",
+      "grip": "previews/vanguard-velocity-scout-armed-grip.png"
     },
     "bend": {
       "id": "vanguard-velocity-scout-bend",
@@ -219,7 +220,7 @@ window.VV_CATALOG=[
     "blend": "models/vanguard-field-medic.blend",
     "mesh": "models/vanguard-field-medic.js",
     "name": "Vanguard Field Medic",
-    "code": "Medic · v0.6",
+    "code": "Medic · v0.6.1",
     "faction": "Vanguard",
     "type": "Infanterie",
     "ref": "references/vanguard-field-medic.png",
@@ -228,7 +229,8 @@ window.VV_CATALOG=[
       "id": "vanguard-field-medic-armed",
       "glb": "models/vanguard-field-medic-armed.glb",
       "blend": "models/vanguard-field-medic-armed.blend",
-      "mesh": "models/vanguard-field-medic-armed.js"
+      "mesh": "models/vanguard-field-medic-armed.js",
+      "grip": "previews/vanguard-field-medic-armed-grip.png"
     },
     "bend": {
       "id": "vanguard-field-medic-bend",
