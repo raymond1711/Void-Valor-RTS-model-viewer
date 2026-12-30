@@ -15,3 +15,8 @@ Three infantry characters (Shock Trooper and male/female Frontline Enforcer) hav
 
 ## v0.3 — Model revisions and vehicle rendering
 Shorter infantry heads, revised female and male face/body silhouettes, more restrained energy-prop surfaces and a longer, slimmer plasma cannon. Both armed and unarmed exports were rebuilt. The viewer now supports a 100 m far clipping plane so large vehicles remain visible even at maximum zoom-out. The vehicle meshes are unchanged.
+
+## v0.4 — Shock Trooper graphical pilot
+The new vanguard-shock-trooper-refined entry is a separate trial; v0.3 remains intact. Both equipped and unarmed versions use one closed deformable uniform mesh, fitted armor, a 17-bone skin, a packed 1024² procedural surface atlas and Idle / Run / Bend clips. The equipped fictional energy prop is a distinct mesh. The GLB is normalized to 1.95 m and rotated to Godot's +Z forward orientation, like the existing runtime rig. Blender sources remain in viewer orientation (-X forward).
+The RTS camera preset matches the Godot v0.13.0 default orthographic height (44 m), actor scale 0.87 and pitch atan(0.90/0.80). Compare uses identical neutral lighting; the fallback views are actual Blender renders. Bend is a fixed visual inspection pose in the viewer (full animation in GLB/Blend).
+This is a procedural graphical pilot, not a fully hand-sculpted or hand-painted production asset. Geometry and draw-call LOD optimization should be evaluated in a large-unit game test before adoption; the Godot project itself and other Vanguard models are unchanged.
