@@ -1,20 +1,14 @@
+window.VV_MODEL_ALIASES={
+  "vanguard-apc": "vanguard-apc-refined",
+  "vanguard-tank": "vanguard-tank-refined",
+  "vanguard-shock-trooper": "vanguard-shock-trooper-refined",
+  "vanguard-enforcer-female": "vanguard-enforcer-female-refined",
+  "vanguard-enforcer-male": "vanguard-enforcer-male-refined"
+};
 window.VV_CATALOG=[
   {
-    "id": "vanguard-apc",
-    "name": "Vanguard APC — origineel",
-    "code": "A-327",
-    "faction": "Vanguard",
-    "type": "Transportvoertuig",
-    "ref": "references/vanguard-apc.png",
-    "glb": "models/vanguard-apc.glb",
-    "blend": "models/vanguard-apc.blend",
-    "mesh": "models/vanguard-apc.js",
-    "comparison": "vanguard-apc-refined",
-    "runtimeScale": 1
-  },
-  {
     "id": "vanguard-apc-refined",
-    "name": "Vanguard APC — vernieuwd",
+    "name": "Vanguard APC",
     "code": "A-327 · v0.5",
     "faction": "Vanguard",
     "type": "Transportvoertuig",
@@ -22,28 +16,15 @@ window.VV_CATALOG=[
     "glb": "models/vanguard-apc-refined.glb",
     "blend": "models/vanguard-apc-refined.blend",
     "mesh": "models/vanguard-apc-refined.js",
-    "comparison": "vanguard-apc",
     "textured": true,
     "fallbackViews": true,
     "turret": true,
-    "runtimeScale": 1
-  },
-  {
-    "id": "vanguard-tank",
-    "name": "Vanguard Battle Tank — origineel",
-    "code": "T-327",
-    "faction": "Vanguard",
-    "type": "Zware tank",
-    "ref": "references/vanguard-tank.png",
-    "glb": "models/vanguard-tank.glb",
-    "blend": "models/vanguard-tank.blend",
-    "mesh": "models/vanguard-tank.js",
-    "comparison": "vanguard-tank-refined",
-    "runtimeScale": 1.18
+    "runtimeScale": 1,
+    "rts": true
   },
   {
     "id": "vanguard-tank-refined",
-    "name": "Vanguard Battle Tank — vernieuwd",
+    "name": "Vanguard Battle Tank",
     "code": "T-327 · v0.5",
     "faction": "Vanguard",
     "type": "Zware tank",
@@ -51,35 +32,15 @@ window.VV_CATALOG=[
     "glb": "models/vanguard-tank-refined.glb",
     "blend": "models/vanguard-tank-refined.blend",
     "mesh": "models/vanguard-tank-refined.js",
-    "comparison": "vanguard-tank",
     "textured": true,
     "fallbackViews": true,
     "turret": true,
-    "runtimeScale": 1.18
-  },
-  {
-    "comparison": "vanguard-shock-trooper-refined",
-    "id": "vanguard-shock-trooper",
-    "name": "Vanguard Shock Trooper",
-    "code": "Infantry",
-    "faction": "Vanguard",
-    "type": "Infanterie",
-    "ref": "references/vanguard-shock-trooper.png",
-    "glb": "models/vanguard-shock-trooper.glb",
-    "blend": "models/vanguard-shock-trooper.blend",
-    "mesh": "models/vanguard-shock-trooper.js",
-    "armed": {
-      "id": "vanguard-shock-trooper-armed",
-      "glb": "models/vanguard-shock-trooper-armed.glb",
-      "blend": "models/vanguard-shock-trooper-armed.blend",
-      "mesh": "models/vanguard-shock-trooper-armed.js"
-    },
-    "fallbackViews": true,
-    "comparePrefix": true
+    "runtimeScale": 1.18,
+    "rts": true
   },
   {
     "id": "vanguard-shock-trooper-refined",
-    "name": "Vanguard Shock Trooper — vernieuwd",
+    "name": "Vanguard Shock Trooper",
     "code": "Infantry · v0.6",
     "faction": "Vanguard",
     "type": "Infanterie",
@@ -87,7 +48,6 @@ window.VV_CATALOG=[
     "glb": "models/vanguard-shock-trooper-refined.glb",
     "blend": "models/vanguard-shock-trooper-refined.blend",
     "mesh": "models/vanguard-shock-trooper-refined.js",
-    "comparison": "vanguard-shock-trooper",
     "bend": {
       "id": "vanguard-shock-trooper-refined-bend",
       "mesh": "models/vanguard-shock-trooper-refined-bend.js"
@@ -99,29 +59,12 @@ window.VV_CATALOG=[
       "mesh": "models/vanguard-shock-trooper-refined-armed.js"
     },
     "textured": true,
-    "fallbackViews": true
-  },
-  {
-    "id": "vanguard-enforcer-female",
-    "name": "Frontline Enforcer — vrouw — origineel",
-    "code": "Heavy Infantry",
-    "faction": "Vanguard",
-    "type": "Infanterie",
-    "ref": "references/vanguard-enforcer-female.png",
-    "glb": "models/vanguard-enforcer-female.glb",
-    "blend": "models/vanguard-enforcer-female.blend",
-    "mesh": "models/vanguard-enforcer-female.js",
-    "armed": {
-      "id": "vanguard-enforcer-female-armed",
-      "glb": "models/vanguard-enforcer-female-armed.glb",
-      "blend": "models/vanguard-enforcer-female-armed.blend",
-      "mesh": "models/vanguard-enforcer-female-armed.js"
-    },
-    "comparison": "vanguard-enforcer-female-refined"
+    "fallbackViews": true,
+    "rts": true
   },
   {
     "id": "vanguard-enforcer-female-refined",
-    "name": "Frontline Enforcer — vrouw — vernieuwd",
+    "name": "Frontline Enforcer — vrouw",
     "code": "Heavy Infantry · v0.5",
     "faction": "Vanguard",
     "type": "Infanterie",
@@ -135,36 +78,18 @@ window.VV_CATALOG=[
       "blend": "models/vanguard-enforcer-female-refined-armed.blend",
       "mesh": "models/vanguard-enforcer-female-refined-armed.js"
     },
-    "comparison": "vanguard-enforcer-female",
     "textured": true,
     "fallbackViews": true,
     "bend": {
       "id": "vanguard-enforcer-female-refined-bend",
       "mesh": "models/vanguard-enforcer-female-refined-bend.js"
     },
-    "runtimeScale": 0.87
-  },
-  {
-    "id": "vanguard-enforcer-male",
-    "name": "Frontline Enforcer — man — origineel",
-    "code": "Heavy Infantry",
-    "faction": "Vanguard",
-    "type": "Infanterie",
-    "ref": "references/vanguard-enforcer-male.png",
-    "glb": "models/vanguard-enforcer-male.glb",
-    "blend": "models/vanguard-enforcer-male.blend",
-    "mesh": "models/vanguard-enforcer-male.js",
-    "armed": {
-      "id": "vanguard-enforcer-male-armed",
-      "glb": "models/vanguard-enforcer-male-armed.glb",
-      "blend": "models/vanguard-enforcer-male-armed.blend",
-      "mesh": "models/vanguard-enforcer-male-armed.js"
-    },
-    "comparison": "vanguard-enforcer-male-refined"
+    "runtimeScale": 0.87,
+    "rts": true
   },
   {
     "id": "vanguard-enforcer-male-refined",
-    "name": "Frontline Enforcer — man — vernieuwd",
+    "name": "Frontline Enforcer — man",
     "code": "Heavy Infantry · v0.5",
     "faction": "Vanguard",
     "type": "Infanterie",
@@ -178,14 +103,14 @@ window.VV_CATALOG=[
       "blend": "models/vanguard-enforcer-male-refined-armed.blend",
       "mesh": "models/vanguard-enforcer-male-refined-armed.js"
     },
-    "comparison": "vanguard-enforcer-male",
     "textured": true,
     "fallbackViews": true,
     "bend": {
       "id": "vanguard-enforcer-male-refined-bend",
       "mesh": "models/vanguard-enforcer-male-refined-bend.js"
     },
-    "runtimeScale": 0.87
+    "runtimeScale": 0.87,
+    "rts": true
   },
   {
     "id": "vanguard-velocity-scout",

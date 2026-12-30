@@ -46,3 +46,7 @@ Alle modellen zijn procedureel vervaardigde 3D-conceptassets. Definitieve visuel
 - Scout en Field Medic: gemodelleerde gesloten rechterhand, uitrusting correct uitgelijnd, Ready/Treat-pose bijgewerkt. Uitrusting blijft afzonderlijk.
 - Handgreepdetail beschikbaar bij de bewapende modellen.
 - [Vanguard AH-327 aanvalshelikopter — referentieblad](references/vanguard-attack-helicopter.png), vier aanzichten; nog geen 3D-model.
+
+## v0.6.2 – opgeruimde modelcatalogus
+
+De viewer toont uitsluitend de meest recente versie per model. De vijf originele varianten zijn niet meer opgenomen in de catalogus; oude deeplinks openen de vernieuwde variant. De oorspronkelijke bestanden blijven bewaard in de repository. De RTS-weergave en uitrustingsopties blijven beschikbaar. Registreer bij toekomstige revisies slechts één actuele variant per model in `VV_CATALOG`; gebruik `VV_MODEL_ALIASES` voor oudere model-ID's.
