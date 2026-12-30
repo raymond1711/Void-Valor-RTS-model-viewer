@@ -60,3 +60,12 @@ Nieuw Blender-conceptmodel gebaseerd op het goedgekeurde vieraanzichtenblad. 28.
 - Tank: zestien afzonderlijke wielen plus twee gesloten rupsbanen met gelijkmatig verdeelde schakels. GLB gebruikt gedeelde schakelgeometrie en een Drive-animatie; TurretTurn blijft afzonderlijk.
 - Viewer: rijden starten, stoppen en resetten, onafhankelijk van de koepel; voertuig blijft gecentreerd. De reserveweergave toont een geanimeerde WebP van Blender.
 - Godot kan bij daadwerkelijke verplaatsing de beweging afstemmen op de afgelegde afstand. Bronnen: add_vehicle_drive.py, export_drive_gltf.py, render_drive_fallback.py.
+
+## Vanguard uitbreiding · v0.8.0
+Negen nieuwe eerste conceptmodellen, elk als bewerkbare Blender-scène en GLB:
+- Mobile Resource Harvester (rupsbanden, boor), Resource Transport Drone (vier rotoren, afneembare vracht).
+- Combat Engineer (rig, reparatietool), Phantom Marksman (rig, energiewapen), met losse uitrusting en uitgeruste varianten.
+- Skyguard (wielen, draaiende koepel), Thunderstrike Artillery (rupsbanden, draaiende bovenbouw).
+- Atlas Dropship (twee rotoren, achterklep), Forward Command Center en Mobile Command Center (wielen, schotel, achterklep).
+
+De WebGL-viewer beweegt de onderdelen via dezelfde pivots als de GLB-clips. De statische reserveweergave toont Blender-renders. Animaties zijn demonstratieclips; gameplay, resource-overdracht, IK en definitieve material/LOD-optimalisatie horen bij de Godot-integratie.
