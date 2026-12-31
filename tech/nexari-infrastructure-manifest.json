@@ -1,0 +1,830 @@
+{
+  "faction": "Nexari",
+  "asset_version": "0.1.0",
+  "category": "Infrastructure",
+  "research_budget_RP": 125,
+  "research_nodes": 59,
+  "status": "First rigged stationaries; dimensions, LODs, animation timings, radius, economy and gameplay effects provisional; research RP costs unchanged.",
+  "engine": "Godot 4.8",
+  "units": {
+    "nexari-disruptor-turret": {
+      "base": "models/nexari-disruptor-turret.glb",
+      "tech": "tech/nexari-disruptor-turret-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "TurretTurn",
+        "Pitch",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Idle",
+        "TurretTurn",
+        "Pitch",
+        "Fire",
+        "Overcharge"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "TU01": "Upgrade_TU01",
+        "TU04": "Upgrade_TU04",
+        "TU07": "Upgrade_TU07",
+        "UT01": "Upgrade_UT01",
+        "UT02": "Upgrade_UT02",
+        "UT03": "Upgrade_UT03",
+        "UT04": "Upgrade_UT04"
+      },
+      "triangles_base": 4098,
+      "triangles_upgraded": 6442,
+      "role": "Heavy ground defense, no shield-specific bonus",
+      "target_mask": "ground",
+      "ability": "UT05 Disruptor Overcharge",
+      "yaw_bone": "turret",
+      "weapon_bone": "heavy_projector"
+    },
+    "nexari-droid-fabricator": {
+      "base": "models/nexari-droid-fabricator.glb",
+      "tech": "tech/nexari-droid-fabricator-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "Door_Open",
+        "Door_Close"
+      ],
+      "tech_animations": [
+        "Idle",
+        "Door_Open",
+        "Door_Close"
+      ],
+      "toggle_nodes": {
+        "DF01": "Upgrade_DF01",
+        "DF03": "Upgrade_DF03",
+        "DF04": "Upgrade_DF04",
+        "DF05": "Upgrade_DF05",
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07"
+      },
+      "triangles_base": 3610,
+      "triangles_upgraded": 5414,
+      "role": "Produces Frontliner, Stratus, Reactive Sentry, Warframe, Aegis, Siege",
+      "production_recipes": {
+        "frontliner": 6,
+        "stratus": "1 + 2 Frontliners",
+        "reactive-sentry": 1,
+        "warframe": 1,
+        "aegis": "1 + 2 Reinforcement Drones (4 after AW05)",
+        "siege": 1
+      },
+      "door_clear_width_provisional": 3.5,
+      "door_clear_height_provisional": 3.14,
+      "door_travel_provisional": 1.82,
+      "exit_bone": "Exit_Socket",
+      "outside_deploy_bone": "Deploy_Zone",
+      "animation_sequence": [
+        "Door_Open",
+        "spawn packed heavy mech before crossing",
+        "unit walks out",
+        "Deploy outside exit clearance",
+        "Door_Close after cleared"
+      ],
+      "note": "DF05 second simultaneous queue, one serial doorway. Assembly automation gameplay not implemented; visuals represent control and fabrication modules."
+    },
+    "nexari-drone-hangar": {
+      "base": "models/nexari-drone-hangar.glb",
+      "tech": "tech/nexari-drone-hangar-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "Launch_Cycle",
+        "Recover_Cycle",
+        "Roof_Open",
+        "Lift_Raise",
+        "Lift_Lower",
+        "Roof_Close"
+      ],
+      "tech_animations": [
+        "Idle",
+        "Launch_Cycle",
+        "Recover_Cycle",
+        "Roof_Open",
+        "Lift_Raise",
+        "Lift_Lower",
+        "Roof_Close"
+      ],
+      "toggle_nodes": {
+        "DH01": "Upgrade_DH01",
+        "DH03": "Upgrade_DH03",
+        "DH04": "Upgrade_DH04",
+        "DH05": "Upgrade_DH05",
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07"
+      },
+      "triangles_base": 7022,
+      "triangles_upgraded": 8474,
+      "role": "Five autonomous drone types",
+      "production_recipes": {
+        "recon": 3,
+        "disruptor": 3,
+        "interceptor": 3,
+        "assault": 3,
+        "carrier": "1 + 6 subordinate combat drones (9 for new carriers after CD05)"
+      },
+      "lift_surface_provisional": [
+        5.83,
+        5.93
+      ],
+      "roof_opening_provisional": [
+        6.3,
+        6.32
+      ],
+      "lift_travel_provisional": 4.05,
+      "roof_angle_rad_provisional": 1.535,
+      "lift_spawn_bone": "Lift_Spawn",
+      "carrier_deploy_height_bone": "Carrier_Deploy_Height",
+      "animation_sequence": [
+        "Roof_Open",
+        "Lift_Raise",
+        "drone launch/fly clear above roof; carrier stays folded until above roof leaves",
+        "Carrier Deploy",
+        "Lift_Lower",
+        "Roof_Close"
+      ],
+      "godot_animation_names": {
+        "Launch_Cycle": "Launch",
+        "Recover_Cycle": "Recover"
+      },
+      "note": "DH05 parallel queues, one serial lift. Carrier wing unfold after clearing opened roof, not on platform; actual timing/units controlled by gameplay code."
+    },
+    "nexari-interceptor-turret": {
+      "base": "models/nexari-interceptor-turret.glb",
+      "tech": "tech/nexari-interceptor-turret-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "TurretTurn",
+        "Pitch",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Idle",
+        "TurretTurn",
+        "Pitch",
+        "Fire",
+        "Multi_Target"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "IT01": "Upgrade_IT01",
+        "IT02": "Upgrade_IT02",
+        "IT03": "Upgrade_IT03",
+        "IT04": "Upgrade_IT04",
+        "TU01": "Upgrade_TU01",
+        "TU04": "Upgrade_TU04",
+        "TU07": "Upgrade_TU07"
+      },
+      "triangles_base": 3342,
+      "triangles_upgraded": 5866,
+      "role": "Air defense two independently aimable emitters",
+      "target_mask": "air",
+      "ability": "IT05 Multi-Target Interception",
+      "yaw_bone": "turret",
+      "independent_weapon_bones": [
+        "emitter_-1",
+        "emitter_1"
+      ],
+      "note": "Independent runtime aim required for two distinct targets; preview clip illustrates distinct pitch."
+    },
+    "nexari-nexus-core": {
+      "base": "models/nexari-nexus-core.glb",
+      "tech": "tech/nexari-nexus-core-tech-kit.glb",
+      "animations": [
+        "Idle"
+      ],
+      "tech_animations": [
+        "Idle"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "NC01": "Upgrade_NC01",
+        "NC02": "Upgrade_NC02",
+        "NC03": "Upgrade_NC03",
+        "NC04": "Upgrade_NC04"
+      },
+      "triangles_base": 5898,
+      "triangles_upgraded": 7442,
+      "role": "Unarmed core produces no units; match starts with Aegis + 2 Reinforcement Drones",
+      "addon": "nexari-research-nexus",
+      "socket_bone": "AddOn_Socket",
+      "addon_offset_blender": [
+        4.5,
+        0,
+        0
+      ],
+      "max_addons": 1,
+      "ability": "NC05 Emergency Shield Protocol"
+    },
+    "nexari-pulse-turret": {
+      "base": "models/nexari-pulse-turret.glb",
+      "tech": "tech/nexari-pulse-turret-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "TurretTurn",
+        "Pitch",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Idle",
+        "TurretTurn",
+        "Pitch",
+        "Fire",
+        "Overdrive"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "PT01": "Upgrade_PT01",
+        "PT02": "Upgrade_PT02",
+        "PT03": "Upgrade_PT03",
+        "PT04": "Upgrade_PT04",
+        "TU01": "Upgrade_TU01",
+        "TU04": "Upgrade_TU04",
+        "TU07": "Upgrade_TU07"
+      },
+      "triangles_base": 4286,
+      "triangles_upgraded": 6978,
+      "role": "Light ground defense dual pulse guns",
+      "target_mask": "ground",
+      "ability": "PT05 Pulse Overdrive",
+      "yaw_bone": "turret",
+      "independent_weapon_bones": [
+        "weapon_-1",
+        "weapon_1"
+      ]
+    },
+    "nexari-research-nexus": {
+      "base": "models/nexari-research-nexus.glb",
+      "tech": "tech/nexari-research-nexus-tech-kit.glb",
+      "animations": [
+        "Idle"
+      ],
+      "tech_animations": [
+        "Idle"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "RN01": "Upgrade_RN01",
+        "RN02": "Upgrade_RN02",
+        "RN03": "Upgrade_RN03",
+        "RN04": "Upgrade_RN04"
+      },
+      "triangles_base": 2674,
+      "triangles_upgraded": 3642,
+      "role": "Physical Core add-on, not independently placed",
+      "connector_bone": "Core_Connector",
+      "attach_to": "nexari-nexus-core",
+      "requires_link": true,
+      "research_synchronization_RP": 3
+    },
+    "nexari-server-farm": {
+      "base": "models/nexari-server-farm.glb",
+      "tech": "tech/nexari-server-farm-tech-kit.glb",
+      "animations": [
+        "Idle"
+      ],
+      "tech_animations": [
+        "Idle"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "SF03": "Upgrade_SF03",
+        "SF04": "Upgrade_SF04",
+        "SF05": "Upgrade_SF05"
+      },
+      "triangles_base": 3282,
+      "triangles_upgraded": 12466,
+      "role": "Credit income from mining",
+      "capacity_nodes": {
+        "2": "Module_02",
+        "3": "Module_03",
+        "4": "Module_04"
+      },
+      "capacity_note": "Credit expansion, not RP research; base GLB one module, tech kit includes all four, hide nodes not purchased. Level 1/2/3/4 = 100/200/300/400% base, RP +60% additive; provisional max combined 640%."
+    },
+    "nexari-shield-beacon": {
+      "base": "models/nexari-shield-beacon.glb",
+      "tech": "tech/nexari-shield-beacon-tech-kit.glb",
+      "animations": [
+        "Idle"
+      ],
+      "tech_animations": [
+        "Idle"
+      ],
+      "toggle_nodes": {
+        "IN04": "Upgrade_IN04",
+        "IN07": "Upgrade_IN07",
+        "SB01": "Upgrade_SB01",
+        "SB02": "Upgrade_SB02",
+        "SB03": "Upgrade_SB03",
+        "SB04": "Upgrade_SB04"
+      },
+      "triangles_base": 3950,
+      "triangles_upgraded": 5946,
+      "role": "Stationary area shield; separate beacon HP and dome shield reservoir",
+      "dome_anchor": "Dome_Anchor",
+      "preview_radius_provisional": 6,
+      "preview_radius_upgraded_provisional": 6.6,
+      "ability": "SB05 Emergency Dome Recharge",
+      "note": "Dome model is visual preview only, not physically baked in GLB. Godot sphere/hemisphere shader and separate capacity/hit logic; no unit blocking or overlapping damage stacking."
+    }
+  },
+  "research": [
+    {
+      "prefix": "IN",
+      "name": "Algemene Infrastructure-upgrades",
+      "nodes": [
+        {
+          "id": "IN01",
+          "level": 1,
+          "name": "Reinforced Foundations",
+          "rp": 1,
+          "effect": "Structurele HP +10%"
+        },
+        {
+          "id": "IN02",
+          "level": 1,
+          "name": "Modular Construction",
+          "rp": 1,
+          "effect": "Bouwtijd −10%"
+        },
+        {
+          "id": "IN03",
+          "level": 1,
+          "name": "Resource Optimization",
+          "rp": 1,
+          "effect": "Bouwkosten −5%"
+        },
+        {
+          "id": "IN04",
+          "level": 2,
+          "name": "Structural Shield Capacitor",
+          "rp": 2,
+          "effect": "Schildcapaciteit +15%"
+        },
+        {
+          "id": "IN05",
+          "level": 2,
+          "name": "Automated Maintenance",
+          "rp": 2,
+          "effect": "Ontvangen structurele reparaties +15%"
+        },
+        {
+          "id": "IN06",
+          "level": 2,
+          "name": "Efficient Assembly",
+          "rp": 2,
+          "effect": "Bouwtijd −15%"
+        },
+        {
+          "id": "IN07",
+          "level": 3,
+          "name": "Integrated Infrastructure Core",
+          "rp": 4,
+          "effect": "Structurele HP en schildcapaciteit elk +15%; bouwkosten −5%"
+        }
+      ]
+    },
+    {
+      "prefix": "NC",
+      "name": "Nexus Core",
+      "nodes": [
+        {
+          "id": "NC01",
+          "level": 1,
+          "name": "Reinforced Nexus Frame",
+          "rp": 1,
+          "effect": "Structurele HP +20%"
+        },
+        {
+          "id": "NC02",
+          "level": 1,
+          "name": "Central Shield Generator",
+          "rp": 1,
+          "effect": "Schildcapaciteit +20%"
+        },
+        {
+          "id": "NC03",
+          "level": 2,
+          "name": "Construction Network",
+          "rp": 2,
+          "effect": "Bouwsnelheid Aegis Repair Walkers +15%"
+        },
+        {
+          "id": "NC04",
+          "level": 2,
+          "name": "Central Processing Array",
+          "rp": 2,
+          "effect": "Productiesnelheid aangesloten productiegebouwen +10%"
+        },
+        {
+          "id": "NC05",
+          "level": 3,
+          "name": "Emergency Shield Protocol",
+          "rp": 5,
+          "effect": "Ontgrendelt noodherstel eigen schild"
+        }
+      ]
+    },
+    {
+      "prefix": "RN",
+      "name": "Research Nexus",
+      "nodes": [
+        {
+          "id": "RN01",
+          "level": 1,
+          "name": "Reinforced Research Module",
+          "rp": 1,
+          "effect": "Structurele HP +15%"
+        },
+        {
+          "id": "RN02",
+          "level": 1,
+          "name": "Research Shield Array",
+          "rp": 1,
+          "effect": "Schildcapaciteit +15%"
+        },
+        {
+          "id": "RN03",
+          "level": 2,
+          "name": "Quantum Processing",
+          "rp": 2,
+          "effect": "Bouwtijd Research Nexus −25%"
+        },
+        {
+          "id": "RN04",
+          "level": 2,
+          "name": "Independent Power Supply",
+          "rp": 2,
+          "effect": "Schildregeneratiesnelheid +25%"
+        },
+        {
+          "id": "RN05",
+          "level": 3,
+          "name": "Research Synchronization",
+          "rp": 3,
+          "effect": "Gratis herstel eigen schild buiten gevechten met dubbele regeneratiesnelheid"
+        }
+      ]
+    },
+    {
+      "prefix": "SF",
+      "name": "Server Farm",
+      "nodes": [
+        {
+          "id": "SF01",
+          "level": 1,
+          "name": "Optimized Mining Software",
+          "rp": 1,
+          "effect": "Inkomsten +10%"
+        },
+        {
+          "id": "SF02",
+          "level": 1,
+          "name": "Efficient Server Assembly",
+          "rp": 1,
+          "effect": "Bouwkosten Server Farm −10%"
+        },
+        {
+          "id": "SF03",
+          "level": 2,
+          "name": "Advanced Cooling System",
+          "rp": 2,
+          "effect": "Inkomsten +15%"
+        },
+        {
+          "id": "SF04",
+          "level": 2,
+          "name": "Quantum Mining Processors",
+          "rp": 3,
+          "effect": "Inkomsten +15%"
+        },
+        {
+          "id": "SF05",
+          "level": 3,
+          "name": "Distributed Mining Network",
+          "rp": 6,
+          "effect": "Inkomsten +20%"
+        }
+      ]
+    },
+    {
+      "prefix": "DF",
+      "name": "Droid Fabricator",
+      "nodes": [
+        {
+          "id": "DF01",
+          "level": 1,
+          "name": "Automated Assembly Arms",
+          "rp": 1,
+          "effect": "Productietijd −10%"
+        },
+        {
+          "id": "DF02",
+          "level": 1,
+          "name": "Material Optimization",
+          "rp": 1,
+          "effect": "Productiekosten −5%"
+        },
+        {
+          "id": "DF03",
+          "level": 2,
+          "name": "Advanced Fabrication Systems",
+          "rp": 2,
+          "effect": "Productietijd −15%"
+        },
+        {
+          "id": "DF04",
+          "level": 2,
+          "name": "Reinforced Production Chamber",
+          "rp": 2,
+          "effect": "Structurele HP en schildcapaciteit +15%"
+        },
+        {
+          "id": "DF05",
+          "level": 3,
+          "name": "Parallel Assembly Line",
+          "rp": 6,
+          "effect": "Twee gelijktijdige productieopdrachten"
+        }
+      ]
+    },
+    {
+      "prefix": "DH",
+      "name": "Drone Hangar",
+      "nodes": [
+        {
+          "id": "DH01",
+          "level": 1,
+          "name": "Automated Drone Assembly",
+          "rp": 1,
+          "effect": "Productietijd −10%"
+        },
+        {
+          "id": "DH02",
+          "level": 1,
+          "name": "Component Optimization",
+          "rp": 1,
+          "effect": "Productiekosten −5%"
+        },
+        {
+          "id": "DH03",
+          "level": 2,
+          "name": "High-Speed Assembly Systems",
+          "rp": 2,
+          "effect": "Productietijd −15%"
+        },
+        {
+          "id": "DH04",
+          "level": 2,
+          "name": "Reinforced Hangar Structure",
+          "rp": 2,
+          "effect": "Structurele HP en schildcapaciteit +15%"
+        },
+        {
+          "id": "DH05",
+          "level": 3,
+          "name": "Parallel Drone Assembly",
+          "rp": 6,
+          "effect": "Twee gelijktijdige productieopdrachten"
+        }
+      ]
+    },
+    {
+      "prefix": "SB",
+      "name": "Shield Beacon",
+      "nodes": [
+        {
+          "id": "SB01",
+          "level": 1,
+          "name": "Enhanced Dome Generator",
+          "rp": 1,
+          "effect": "Dome-schildcapaciteit +15%"
+        },
+        {
+          "id": "SB02",
+          "level": 1,
+          "name": "Extended Shield Projection",
+          "rp": 1,
+          "effect": "Dome-radius +10%"
+        },
+        {
+          "id": "SB03",
+          "level": 2,
+          "name": "Advanced Energy Capacitor",
+          "rp": 2,
+          "effect": "Dome-schildcapaciteit +25%"
+        },
+        {
+          "id": "SB04",
+          "level": 2,
+          "name": "Rapid Shield Recovery",
+          "rp": 2,
+          "effect": "Dome-regeneratiesnelheid +25%"
+        },
+        {
+          "id": "SB05",
+          "level": 3,
+          "name": "Emergency Dome Recharge",
+          "rp": 5,
+          "effect": "Ontgrendelt handmatig schildherstel"
+        }
+      ]
+    },
+    {
+      "prefix": "TU",
+      "name": "Algemene Turret-upgrades",
+      "nodes": [
+        {
+          "id": "TU01",
+          "level": 1,
+          "name": "Reinforced Turret Mount",
+          "rp": 1,
+          "effect": "Structurele HP +10%"
+        },
+        {
+          "id": "TU02",
+          "level": 1,
+          "name": "Improved Targeting",
+          "rp": 1,
+          "effect": "Aanvalsbereik +10%"
+        },
+        {
+          "id": "TU03",
+          "level": 1,
+          "name": "Weapon Calibration",
+          "rp": 1,
+          "effect": "Wapenschade +10%"
+        },
+        {
+          "id": "TU04",
+          "level": 2,
+          "name": "Advanced Turret Shield",
+          "rp": 2,
+          "effect": "Schildcapaciteit +20%"
+        },
+        {
+          "id": "TU05",
+          "level": 2,
+          "name": "Rapid Target Acquisition",
+          "rp": 2,
+          "effect": "Draaisnelheid +25%"
+        },
+        {
+          "id": "TU06",
+          "level": 2,
+          "name": "Enhanced Weapon Systems",
+          "rp": 2,
+          "effect": "Aanvalssnelheid +15%"
+        },
+        {
+          "id": "TU07",
+          "level": 3,
+          "name": "Autonomous Defense Core",
+          "rp": 4,
+          "effect": "Wapenschade, aanvalsbereik en schildcapaciteit elk +10%"
+        }
+      ]
+    },
+    {
+      "prefix": "PT",
+      "name": "Pulse Turret",
+      "nodes": [
+        {
+          "id": "PT01",
+          "level": 1,
+          "name": "Enhanced Pulse Cannons",
+          "rp": 1,
+          "effect": "Wapenschade +15%"
+        },
+        {
+          "id": "PT02",
+          "level": 1,
+          "name": "Reinforced Turret Housing",
+          "rp": 1,
+          "effect": "Structurele HP +15%"
+        },
+        {
+          "id": "PT03",
+          "level": 2,
+          "name": "Rapid Pulse Mechanism",
+          "rp": 2,
+          "effect": "Aanvalssnelheid +20%"
+        },
+        {
+          "id": "PT04",
+          "level": 2,
+          "name": "Extended Targeting Array",
+          "rp": 2,
+          "effect": "Aanvalsbereik +15%"
+        },
+        {
+          "id": "PT05",
+          "level": 3,
+          "name": "Pulse Overdrive",
+          "rp": 4,
+          "effect": "Ontgrendelt tijdelijke snelvuurmodus"
+        }
+      ]
+    },
+    {
+      "prefix": "IT",
+      "name": "Interceptor Turret",
+      "nodes": [
+        {
+          "id": "IT01",
+          "level": 1,
+          "name": "Enhanced Interceptor Weapons",
+          "rp": 1,
+          "effect": "Wapenschade +15%"
+        },
+        {
+          "id": "IT02",
+          "level": 1,
+          "name": "Advanced Tracking Radar",
+          "rp": 1,
+          "effect": "Aanvalsbereik +15%"
+        },
+        {
+          "id": "IT03",
+          "level": 2,
+          "name": "Rapid Interception System",
+          "rp": 2,
+          "effect": "Aanvalssnelheid +20%"
+        },
+        {
+          "id": "IT04",
+          "level": 2,
+          "name": "Reinforced Shield Array",
+          "rp": 2,
+          "effect": "Schildcapaciteit +20%"
+        },
+        {
+          "id": "IT05",
+          "level": 3,
+          "name": "Multi-Target Interception",
+          "rp": 5,
+          "effect": "Gelijktijdige aanval op twee luchtdoelen"
+        }
+      ]
+    },
+    {
+      "prefix": "UT",
+      "name": "Disruptor Turret",
+      "nodes": [
+        {
+          "id": "UT01",
+          "level": 1,
+          "name": "Focused Energy Projector",
+          "rp": 1,
+          "effect": "Wapenschade +15%"
+        },
+        {
+          "id": "UT02",
+          "level": 1,
+          "name": "Reinforced Energy Housing",
+          "rp": 1,
+          "effect": "Structurele HP +15%"
+        },
+        {
+          "id": "UT03",
+          "level": 2,
+          "name": "Heavy Target Calibration",
+          "rp": 2,
+          "effect": "Schade tegen zware units +25%"
+        },
+        {
+          "id": "UT04",
+          "level": 2,
+          "name": "Advanced Energy Recharge",
+          "rp": 2,
+          "effect": "Aanvalssnelheid +20%"
+        },
+        {
+          "id": "UT05",
+          "level": 3,
+          "name": "Disruptor Overcharge",
+          "rp": 4,
+          "effect": "Ontgrendelt krachtige energiestraal"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Hide Upgrade_* nodes until research unlocks; modifiers and research storage are gameplay data. Server Farm Module_02 through Module_04 are exclusively credit purchases.",
+    "Godot smoke test: all 18 GLBs imported, instantiated and every clip played for 0.25 seconds. Fabricator base/tech door travel 1.82 and exact reset; hangar base/tech roof 1.535 rad, lift zero movement during roof opening, lift travel 4.05 and exact resets; all three turret yaw animations move.",
+    "Blender BVH tests: upgraded Warframe, Aegis and Siege packed hulls translated through each factory (base and tech) at 37 poses, no obstacle intersections excluding floor/ramp/contact surfaces. Upgraded folded Carrier hull through base/tech hangar roof and lift cycle tested at 33 poses, no obstacle intersections excluding intentional lift/foundation contacts. Subdrone path scheduling and full game collision/navmesh tests remain outstanding.",
+    "Core + Research Nexus and production composite images are previews of separate assets. Never merge child unit assets into production building GLBs.",
+    "Dome shield absorption, regeneration, overlap behavior, actual income, upgrade gates, unit queue, campaign persistence, and runtime combat still need integration.",
+    "Original Nexari logo texture is embedded in GLB/BLEND; no alternative emblems."
+  ]
+}
