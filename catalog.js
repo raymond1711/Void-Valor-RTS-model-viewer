@@ -495,3 +495,53 @@ window.VV_CATALOG=[
 
 window.VV_CATALOG.push({id:"vanguard-tech-barricade",name:"Vanguard Deployable Barricade",code:"CE4 · v0.10.0",faction:"Vanguard",type:"Tech-upgrade",ref:"previews/vanguard-tech-barricade-preview.png",glb:"models/vanguard-tech-barricade.glb",blend:"models/vanguard-tech-barricade.blend",mesh:"models/vanguard-tech-barricade.js",textured:true});
 
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "nexari-frontliner",
+    "name": "Nexari Frontliner",
+    "code": "Droid · v0.1.0",
+    "faction": "Nexari",
+    "type": "Infanterie",
+    "ref": "references/nexari-frontliner-base.jpg",
+    "upgradeRef": "references/nexari-frontliner-upgrades.jpg",
+    "glb": "models/nexari-frontliner.glb",
+    "blend": "models/nexari-frontliner.blend",
+    "mesh": "models/nexari-frontliner.js",
+    "armed": {
+      "id": "nexari-frontliner-armed",
+      "glb": "models/nexari-frontliner-armed.glb",
+      "blend": "models/nexari-frontliner-armed.blend",
+      "mesh": "models/nexari-frontliner-armed.js"
+    },
+    "fallbackViews": true,
+    "rts": true,
+    "runtimeScale": 1,
+    "techManifest": "tech/nexari-droids-manifest.json",
+    "equipmentLabel": "Pulsgeweer"
+  },
+  {
+    "id": "nexari-stratus-defender",
+    "name": "Nexari Stratus Defender",
+    "code": "Droid · v0.1.0",
+    "faction": "Nexari",
+    "type": "Infanterie",
+    "ref": "references/nexari-stratus-defender-base.jpg",
+    "upgradeRef": "references/nexari-stratus-defender-upgrades.jpg",
+    "glb": "models/nexari-stratus-defender.glb",
+    "blend": "models/nexari-stratus-defender.blend",
+    "mesh": "models/nexari-stratus-defender.js",
+    "armed": {
+      "id": "nexari-stratus-defender-armed",
+      "glb": "models/nexari-stratus-defender-armed.glb",
+      "blend": "models/nexari-stratus-defender-armed.blend",
+      "mesh": "models/nexari-stratus-defender-armed.js"
+    },
+    "fallbackViews": true,
+    "rts": true,
+    "runtimeScale": 1.13,
+    "techManifest": "tech/nexari-droids-manifest.json",
+    "equipmentLabel": "Sniper"
+  }
+]);
+

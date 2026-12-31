@@ -1,0 +1,19 @@
+{
+  "faction":"Nexari", "asset_version":"0.1.0", "engine":"Godot 4.8",
+  "status":"First modelling pass; proportions and LOD targets provisional.",
+  "units":{
+    "nexari-frontliner":{
+      "base":"models/nexari-frontliner.glb","armed":"models/nexari-frontliner-armed.glb","tech":"tech/nexari-frontliner-armed-tech-kit.glb","unit_height_m_provisional":1.94,
+      "toggle_nodes":{"DT03":"Upgrade_DT03","DT05":"Upgrade_DT05","DT07":"Upgrade_DT07","FL01":"Upgrade_FL01","FL02":"Upgrade_FL02","FL03":"Upgrade_FL03","FL04":"Upgrade_FL04"},
+      "animations":["Idle","Walk","Fire"],"vfx_only":["FL05 Reactive Shield"]
+    },
+    "nexari-stratus-defender":{
+      "base":"models/nexari-stratus-defender.glb","armed":"models/nexari-stratus-defender-armed.glb","tech":"tech/nexari-stratus-defender-armed-tech-kit.glb","unit_height_m_provisional":2.21,
+      "toggle_nodes":{"DT01":"Upgrade_DT01","DT03":"Upgrade_DT03","DT05":"Upgrade_DT05","DT07":"Upgrade_DT07","SD01":"Upgrade_SD01","SD04":"Upgrade_SD04","SD05":"Upgrade_SD05"},
+      "animations":["Idle","Walk","Fire","Overcharged_Shot","Jetpack_Takeoff","Jetpack_Hover","Jetpack_Land"],
+      "requires_ability_unlock":"SD05 for jetpack; SD04 for charged shot"
+    }
+  },
+  "weapon_node":"Weapon_Prop","rig":"Nexari_Rig","decal":"Nexari_Official_Logo",
+  "notes":["Hide upgrade mesh nodes until the associated research is unlocked.","Use the existing research definitions for costs and gameplay, not model geometry.","Apply shield VFX and Overcharged Shot effects in Godot.","Test navigation, animation blending, equipped grip and 100–200 units before game release.","Viewer mesh is a vertex-colour preview; GLB and BLEND contain the original logo texture."]
+}
