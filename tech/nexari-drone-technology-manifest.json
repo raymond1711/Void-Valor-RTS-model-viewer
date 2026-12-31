@@ -1,0 +1,234 @@
+{
+  "faction": "Nexari",
+  "asset_version": "0.1.0",
+  "category": "Drone Technology",
+  "research_budget_RP": 71,
+  "research_nodes": 32,
+  "status": "First rigged models; visual refinement, scale, LODs, animation timings, factory clearance and actual combat effects provisional.",
+  "engine": "Godot 4.8",
+  "units": {
+    "nexari-assault-drone": {
+      "base": "models/nexari-assault-drone.glb",
+      "tech": "tech/nexari-assault-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire",
+        "Strafing_Run"
+      ],
+      "toggle_nodes": {
+        "AD01": "Upgrade_AD01",
+        "AD02": "Upgrade_AD02",
+        "AD03": "Upgrade_AD03",
+        "AD04": "Upgrade_AD04",
+        "DR05": "Upgrade_DR05",
+        "DR07": "Upgrade_DR07"
+      },
+      "triangles_base": 4790,
+      "triangles_upgraded": 7398,
+      "production": "3 per order",
+      "role": "Ground-only targets",
+      "ability": "AD05 Strafing Run"
+    },
+    "nexari-carrier-combat-drone": {
+      "base": "models/nexari-carrier-combat-drone.glb",
+      "tech": "tech/nexari-carrier-combat-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire",
+        "Launch",
+        "Return"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire",
+        "Launch",
+        "Return"
+      ],
+      "toggle_nodes": {
+        "CD02": "Upgrade_CD02"
+      },
+      "triangles_base": 2326,
+      "triangles_upgraded": 3166,
+      "production": "Not standalone; only Carrier-owned",
+      "research": "CD02",
+      "role": "Carrier combat subunit"
+    },
+    "nexari-carrier-drone": {
+      "base": "models/nexari-carrier-drone.glb",
+      "tech": "tech/nexari-carrier-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Deploy",
+        "Pack",
+        "Drone_Launch",
+        "Drone_Return"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Deploy",
+        "Pack",
+        "Drone_Launch",
+        "Drone_Return",
+        "Fabrication"
+      ],
+      "toggle_nodes": {
+        "CD01": "Upgrade_CD01",
+        "CD03": "Upgrade_CD03",
+        "CD04": "Upgrade_CD04",
+        "CD05": "Upgrade_CD05",
+        "DR04": "Upgrade_DR04",
+        "DR05": "Upgrade_DR05",
+        "DR07": "Upgrade_DR07"
+      },
+      "triangles_base": 7942,
+      "triangles_upgraded": 11306,
+      "docks_base": [
+        "Dock_01",
+        "Dock_02",
+        "Dock_03",
+        "Dock_04",
+        "Dock_05",
+        "Dock_06"
+      ],
+      "docks_upgraded": [
+        "Dock_01",
+        "Dock_02",
+        "Dock_03",
+        "Dock_04",
+        "Dock_05",
+        "Dock_06",
+        "Dock_07",
+        "Dock_08",
+        "Dock_09"
+      ],
+      "subdrone": "nexari-carrier-combat-drone",
+      "production": "1 carrier plus six combat drones; new upgraded carrier plus nine; existing carrier gains three empty capacity slots",
+      "weapons": "none",
+      "replacement": "manual paid queue, never automatic",
+      "wing_fold_degrees_provisional": 71.62,
+      "fold_duration_seconds_provisional": 3.0,
+      "launch_return": "Carrier animation clips represent carrier motion only; Godot controls individual subdrone path, detach/reattach and actual launch / return events.",
+      "viewer": "Dock previews of six and nine independent drone assets; nine-loaded tech preview represents newly built upgraded carrier."
+    },
+    "nexari-disruptor-drone": {
+      "base": "models/nexari-disruptor-drone.glb",
+      "tech": "tech/nexari-disruptor-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire",
+        "Disruption_Beam"
+      ],
+      "toggle_nodes": {
+        "DD01": "Upgrade_DD01",
+        "DD02": "Upgrade_DD02",
+        "DD03": "Upgrade_DD03",
+        "DD04": "Upgrade_DD04",
+        "DR05": "Upgrade_DR05",
+        "DR07": "Upgrade_DR07"
+      },
+      "triangles_base": 3710,
+      "triangles_upgraded": 5698,
+      "production": "3 per order",
+      "role": "Anti-heavy drone, no special shield damage",
+      "ability": "DD05 Disruption Beam"
+    },
+    "nexari-interceptor-drone": {
+      "base": "models/nexari-interceptor-drone.glb",
+      "tech": "tech/nexari-interceptor-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Fire",
+        "Interception_Mode"
+      ],
+      "toggle_nodes": {
+        "DR05": "Upgrade_DR05",
+        "DR07": "Upgrade_DR07",
+        "ID01": "Upgrade_ID01",
+        "ID02": "Upgrade_ID02",
+        "ID03": "Upgrade_ID03",
+        "ID04": "Upgrade_ID04"
+      },
+      "triangles_base": 2918,
+      "triangles_upgraded": 5846,
+      "production": "3 per order",
+      "role": "Air-only targets",
+      "ability": "ID05 Interception Mode"
+    },
+    "nexari-recon-drone": {
+      "base": "models/nexari-recon-drone.glb",
+      "tech": "tech/nexari-recon-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Scan"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Flight",
+        "Bank",
+        "Scan",
+        "Recon_Pulse"
+      ],
+      "toggle_nodes": {
+        "DR01": "Upgrade_DR01",
+        "DR02": "Upgrade_DR02",
+        "DR05": "Upgrade_DR05",
+        "DR07": "Upgrade_DR07",
+        "RC01": "Upgrade_RC01",
+        "RC02": "Upgrade_RC02",
+        "RC03": "Upgrade_RC03",
+        "RC04": "Upgrade_RC04"
+      },
+      "triangles_base": 6830,
+      "triangles_upgraded": 10090,
+      "production": "3 per order",
+      "role": "Unarmed scout",
+      "ability": "RC05 Recon Pulse",
+      "weapons": "none"
+    }
+  },
+  "notes": [
+    "Hide Upgrade_* nodes until research unlocks; gameplay-only upgrades use existing research definitions.",
+    "Use BoneAttachment3D on Dock_01 through Dock_09; combat drone is an independent asset, not merged into the carrier GLB. Align the subdrone landing plane to socket; deck preview local offset is (0,0,-0.16) in Blender Z-up coordinates.",
+    "Carrier starts folded during factory emergence; wait for platform/roof clearance before Deploy. No final hangar or collision test completed.",
+    "DR06 damage bonus applies to Carrier-owned combat drones only, not the Carrier; Recon receives sight benefit, not a weapon.",
+    "Recon and Carrier have no Fire animation or physical combat weapon.",
+    "Ability damage, shields, targeting, paid fabrication queue, individual subdrone launch and runtime effects must be implemented in Godot; animation clips do not implement gameplay.",
+    "Original Nexari logo texture is embedded in GLB/BLEND.",
+    "Godot smoke test: all 12 GLBs imported, instantiated and every animation clip played. Carrier base and tech checked: 6/9 dock bones, both wings rotate 1.25 rad, fixed dock positions, Pack returns exactly to starting wing rotation. No game integration/performance tests yet.",
+    "Blender BVH sampled 33 wing positions for base (6 drones) and upgraded (9 drones): zero wing/subdrone triangle intersections and zero intersections between docked drone pairs. Upgraded shield modules relocated outward to pass. Factory and complete internal mech/fuselage collision tests remain pending."
+  ]
+}
