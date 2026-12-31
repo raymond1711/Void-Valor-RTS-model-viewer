@@ -79,3 +79,8 @@ Skyguard: replaced the complete paired fictional emitter exterior with continuou
 
 ### v0.8.3
 Skyguard: moved both octagonal emitters inward symmetrically, embedding their wide roots further into the turret silhouette. Profile, length, colors and all animations retained.
+
+## Vanguard infantry recognition · v0.9.0
+Six classes, seven rigs (both Enforcer variants), each with and without equipment. Large shoulder/helmet color blocks and different outer silhouettes: Shock Trooper brown/copper; Enforcer red and broader shoulder plates; Scout vivid orange and narrow; Medic ivory/cyan; Engineer ochre and tool pack; Marksman dark umber and longer mantle. Existing weapon grip, skeleton and Bend/Ready/Treat/Repair clips retained. Separate role-specific Idle and Run gait keys were regenerated.
+
+"Vergelijk infanterie" opens the actual seven 3D meshes in one shared neutral-light scene at the viewer's 44m RTS distance, with close and gear toggles. The live lineup uses sampled atlas vertex colors for multi-material comparison, not full texture detail; individual model views retain their textures. Without WebGL, the same comparison is provided by Blender renders. GLBs imported successfully into a clean Godot project; gameplay integration and in-engine movement/playtesting remain separate.
