@@ -102,3 +102,6 @@ See [Air Vehicles manifest](tech/air-vehicles-manifest.json) for node names, att
 - Four new transformable building concept models: Mobile Tech Lab, Heli-Hub, Standard Turret, Advanced Turret. Initially built as structures by Combat Engineers, then mechanically pack into their own vehicle chassis. Each has Pack / Deploy / Drive clips, no scaling keys; deployment is staged. No separate Cargo Truck.
 - Reference sheets and transformation overview: references/vanguard-building-transformations.jpg.
 - Godot asset and mount contract: tech/infrastructure-economy-manifest.json. Gameplay cargo rules and building-specific research modules remain to be integrated/approved.
+
+## v0.14.0 — redesigned Vanguard mobile buildings
+The Heli-Hub, Mobile Tech Lab, Standard Turret and Advanced Turret replace their previous assets at identical catalog IDs. Reference art is updated. Rigid animated subassemblies share a 512px painted atlas. Deploy and Pack are 4-second reversible clips; wheel Drive and deployed turret TurretTurn are separate. No animated scale channels. Viewer mesh buffers use gzip; WebGL uses the same sampled rigid transforms as the GLB. Blender source: `source/build_buildings_v2.py`. These are RTS visual assets; Godot placement footprints, collision and gameplay logic need to be updated separately.

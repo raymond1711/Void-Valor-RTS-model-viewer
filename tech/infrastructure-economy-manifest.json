@@ -9,7 +9,7 @@
       "nodes": [
         {
           "id": "MC2_reinforcement",
-          "label": "MC2 \u00b7 Heavy Reinforcement",
+          "label": "MC2 · Heavy Reinforcement",
           "tag": "MC2",
           "mount": "hull",
           "pivot": [
@@ -20,7 +20,7 @@
         },
         {
           "id": "MC3_cargo",
-          "label": "MC3 \u00b7 Extended Cargo Bay",
+          "label": "MC3 · Extended Cargo Bay",
           "tag": "MC3",
           "mount": "hull",
           "pivot": [
@@ -31,7 +31,7 @@
         },
         {
           "id": "MC4_crew",
-          "label": "MC4 \u00b7 Expanded Crew Quarters",
+          "label": "MC4 · Expanded Crew Quarters",
           "tag": "MC4",
           "mount": "hull",
           "pivot": [
@@ -42,7 +42,7 @@
         },
         {
           "id": "MC5_service",
-          "label": "MC5 \u00b7 Mobile Repair Station",
+          "label": "MC5 · Mobile Repair Station",
           "tag": "MC5",
           "mount": "hull",
           "pivot": [
@@ -53,7 +53,7 @@
         },
         {
           "id": "MC5_worktop_L",
-          "label": "MC5 \u00b7 Fold-out service module",
+          "label": "MC5 · Fold-out service module",
           "tag": "MC5",
           "mount": "hull",
           "pivot": [
@@ -74,7 +74,7 @@
         },
         {
           "id": "MC5_worktop_R",
-          "label": "MC5 \u00b7 Fold-out service module",
+          "label": "MC5 · Fold-out service module",
           "tag": "MC5",
           "mount": "hull",
           "pivot": [
@@ -95,7 +95,7 @@
         },
         {
           "id": "IG07_nexus",
-          "label": "IG07 \u00b7 Nexus Integration",
+          "label": "IG07 · Nexus Integration",
           "tag": "IG07",
           "mount": "hull",
           "pivot": [
@@ -116,7 +116,7 @@
       "nodes": [
         {
           "id": "FC2_mobility",
-          "label": "FC2 \u00b7 Rapid Mobility (visual marker)",
+          "label": "FC2 · Rapid Mobility (visual marker)",
           "tag": "FC2",
           "mount": "hull",
           "pivot": [
@@ -127,7 +127,7 @@
         },
         {
           "id": "FC3_cargo",
-          "label": "FC3 \u00b7 Extended Cargo Bay",
+          "label": "FC3 · Extended Cargo Bay",
           "tag": "FC3",
           "mount": "hull",
           "pivot": [
@@ -138,7 +138,7 @@
         },
         {
           "id": "FC4_radar",
-          "label": "FC4 \u00b7 Advanced Radar",
+          "label": "FC4 · Advanced Radar",
           "tag": "FC4",
           "mount": "dish",
           "pivot": [
@@ -149,7 +149,7 @@
         },
         {
           "id": "FC5_service",
-          "label": "FC5 \u00b7 Forward Medical Station",
+          "label": "FC5 · Forward Medical Station",
           "tag": "FC5",
           "mount": "hull",
           "pivot": [
@@ -160,7 +160,7 @@
         },
         {
           "id": "FC5_worktop_L",
-          "label": "FC5 \u00b7 Fold-out service module",
+          "label": "FC5 · Fold-out service module",
           "tag": "FC5",
           "mount": "hull",
           "pivot": [
@@ -181,7 +181,7 @@
         },
         {
           "id": "FC5_worktop_R",
-          "label": "FC5 \u00b7 Fold-out service module",
+          "label": "FC5 · Fold-out service module",
           "tag": "FC5",
           "mount": "hull",
           "pivot": [
@@ -202,7 +202,7 @@
         },
         {
           "id": "IG07_nexus",
-          "label": "IG07 \u00b7 Nexus Integration",
+          "label": "IG07 · Nexus Integration",
           "tag": "IG07",
           "mount": "hull",
           "pivot": [
@@ -226,7 +226,7 @@
       "nodes": [
         {
           "id": "MH2_chassis",
-          "label": "MH2 \u00b7 Reinforced Chassis",
+          "label": "MH2 · Reinforced Chassis",
           "tag": "MH2",
           "mount": "hull",
           "pivot": [
@@ -237,7 +237,7 @@
         },
         {
           "id": "MH3_suspension",
-          "label": "MH3 \u00b7 All-Terrain Tracks",
+          "label": "MH3 · All-Terrain Tracks",
           "tag": "MH3",
           "mount": "hull",
           "pivot": [
@@ -248,7 +248,7 @@
         },
         {
           "id": "MH3_tread",
-          "label": "MH3 \u00b7 All-Terrain Tracks",
+          "label": "MH3 · All-Terrain Tracks",
           "tag": "MH3",
           "mount": "track",
           "pivot": [
@@ -259,7 +259,7 @@
         },
         {
           "id": "MH4_hydraulics",
-          "label": "MH4 \u00b7 Advanced Drilling System",
+          "label": "MH4 · Advanced Drilling System",
           "tag": "MH4",
           "mount": "hull",
           "pivot": [
@@ -270,7 +270,7 @@
         },
         {
           "id": "MH4_drill",
-          "label": "MH4 \u00b7 Advanced Drilling System",
+          "label": "MH4 · Advanced Drilling System",
           "tag": "MH4",
           "mount": "drill",
           "pivot": [
@@ -281,7 +281,7 @@
         },
         {
           "id": "MH5_dock",
-          "label": "MH5 \u00b7 Dual Drone Logistics",
+          "label": "MH5 · Dual Drone Logistics",
           "tag": "MH5",
           "mount": "hull",
           "pivot": [
@@ -292,7 +292,7 @@
         },
         {
           "id": "EG07_industrial",
-          "label": "EG07 \u00b7 Industrial Protocol",
+          "label": "EG07 · Industrial Protocol",
           "tag": "EG07",
           "mount": "hull",
           "pivot": [
@@ -303,7 +303,7 @@
         },
         {
           "id": "MH5_drone_preview_1",
-          "label": "MH5 \u00b7 Dual Drone Logistics",
+          "label": "MH5 · Dual Drone Logistics",
           "tag": "MH5",
           "mount": "hull",
           "pivot": [
@@ -315,7 +315,7 @@
         },
         {
           "id": "MH5_drone_preview_2",
-          "label": "MH5 \u00b7 Dual Drone Logistics",
+          "label": "MH5 · Dual Drone Logistics",
           "tag": "MH5",
           "mount": "hull",
           "pivot": [
@@ -379,7 +379,9 @@
         "Drive"
       ],
       "initial": "deployed",
-      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
+      "revision": "0.14.0",
+      "deploymentSeconds": 4
     },
     {
       "asset": "vanguard-heli-hub",
@@ -391,7 +393,9 @@
         "Drive"
       ],
       "initial": "deployed",
-      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
+      "revision": "0.14.0",
+      "deploymentSeconds": 4
     },
     {
       "asset": "vanguard-standard-turret",
@@ -400,10 +404,13 @@
       "clips": [
         "Pack",
         "Deploy",
-        "Drive"
+        "Drive",
+        "TurretTurn"
       ],
       "initial": "deployed",
-      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
+      "revision": "0.14.0",
+      "deploymentSeconds": 4
     },
     {
       "asset": "vanguard-advanced-turret",
@@ -412,10 +419,13 @@
       "clips": [
         "Pack",
         "Deploy",
-        "Drive"
+        "Drive",
+        "TurretTurn"
       ],
       "initial": "deployed",
-      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
+      "revision": "0.14.0",
+      "deploymentSeconds": 4
     }
   ]
 }
