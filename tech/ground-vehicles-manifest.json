@@ -1,0 +1,424 @@
+{
+  "version": "0.11.0",
+  "source": "Void_Valor_RTS_Vanguard_Ground_Vehicles_Tech_Tree_v1.0.docx §7",
+  "units": {
+    "vanguard-apc-refined": {
+      "kit": "tech/vanguard-apc-refined-tech-kit.glb",
+      "blend": "tech/vanguard-apc-refined-tech-kit.blend",
+      "modules": [
+        {
+          "id": "AP2_reinforced_hull",
+          "label": "AP2 · Reinforced Hull",
+          "tag": "AP2",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AP3_capacity_marker",
+          "label": "AP3 · Expanded Interior (capacity marker)",
+          "tag": "AP3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AP4_smoke_modules",
+          "label": "AP4 · Smoke Deployment",
+          "tag": "AP4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AP5_opening_L",
+          "label": "AP5 · Mobile Fire Support",
+          "tag": "AP5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AP5_shutter_L",
+          "label": "AP5 · Mobile Fire Support",
+          "tag": "AP5",
+          "mount": "hull",
+          "pivot": [
+            1.340000033378601,
+            -1.5099999904632568,
+            2.609999895095825
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "travel": 1.1,
+            "clip": "FireSupportOpen"
+          }
+        },
+        {
+          "id": "AP5_opening_R",
+          "label": "AP5 · Mobile Fire Support",
+          "tag": "AP5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AP5_shutter_R",
+          "label": "AP5 · Mobile Fire Support",
+          "tag": "AP5",
+          "mount": "hull",
+          "pivot": [
+            1.340000033378601,
+            1.5099999904632568,
+            2.609999895095825
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "travel": -1.1,
+            "clip": "FireSupportOpen"
+          }
+        },
+        {
+          "id": "VG07_titan_protocol",
+          "label": "VG07 · Titan Protocol",
+          "tag": "VG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [
+        "FireSupportOpen"
+      ],
+      "mount_nodes": {
+        "hull": "Hull • fixed",
+        "turret": "TurretYaw"
+      }
+    },
+    "vanguard-tank-refined": {
+      "kit": "tech/vanguard-tank-refined-tech-kit.glb",
+      "blend": "tech/vanguard-tank-refined-tech-kit.blend",
+      "modules": [
+        {
+          "id": "TK2_enhanced_cannon",
+          "label": "TK2 · Enhanced Cannon",
+          "tag": "TK2",
+          "mount": "turret",
+          "pivot": [
+            0.25,
+            0.0,
+            2.0899999141693115
+          ]
+        },
+        {
+          "id": "TK3_reactive_hull",
+          "label": "TK3 · Reactive Armor",
+          "tag": "TK3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "TK3_reactive_turret",
+          "label": "TK3 · Reactive Armor",
+          "tag": "TK3",
+          "mount": "turret",
+          "pivot": [
+            0.25,
+            0.0,
+            2.0899999141693115
+          ]
+        },
+        {
+          "id": "TK4_overdrive_indicator",
+          "label": "TK4 · Overdrive System",
+          "tag": "TK4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "TK5_defensive_sensors",
+          "label": "TK5 · Active Protection",
+          "tag": "TK5",
+          "mount": "turret",
+          "pivot": [
+            0.25,
+            0.0,
+            2.0899999141693115
+          ]
+        },
+        {
+          "id": "VG07_titan_protocol",
+          "label": "VG07 · Titan Protocol",
+          "tag": "VG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [],
+      "mount_nodes": {
+        "hull": "Hull • fixed",
+        "turret": "TurretYaw"
+      }
+    },
+    "vanguard-skyguard": {
+      "kit": "tech/vanguard-skyguard-tech-kit.glb",
+      "blend": "tech/vanguard-skyguard-tech-kit.blend",
+      "modules": [
+        {
+          "id": "SG4_radar_base",
+          "label": "SG4 · Air Defense Mode",
+          "tag": "SG4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "SG4_radar_panel",
+          "label": "SG4 · Air Defense Mode",
+          "tag": "SG4",
+          "mount": "hull",
+          "pivot": [
+            2.049999952316284,
+            0.0,
+            2.4000000953674316
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "travel": -1.1,
+            "clip": "RadarDeploy"
+          }
+        },
+        {
+          "id": "SG5_interception_grid",
+          "label": "SG5 · Interception Grid",
+          "tag": "SG5",
+          "mount": "turret",
+          "pivot": [
+            0.25,
+            0.0,
+            2.0999999046325684
+          ]
+        },
+        {
+          "id": "VG07_titan_protocol",
+          "label": "VG07 · Titan Protocol",
+          "tag": "VG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [
+        "RadarDeploy"
+      ],
+      "mount_nodes": {
+        "hull": "Airframe",
+        "turret": "TurretYaw"
+      }
+    },
+    "vanguard-thunderstrike-artillery": {
+      "kit": "tech/vanguard-thunderstrike-artillery-tech-kit.glb",
+      "blend": "tech/vanguard-thunderstrike-artillery-tech-kit.blend",
+      "modules": [
+        {
+          "id": "TA2_range_shroud",
+          "label": "TA2 · Extended Range",
+          "tag": "TA2",
+          "mount": "turret",
+          "pivot": [
+            0.8999999761581421,
+            0.0,
+            2.059999942779541
+          ]
+        },
+        {
+          "id": "TA3_payload_markers",
+          "label": "TA3 · High Explosive Shells",
+          "tag": "TA3",
+          "mount": "turret",
+          "pivot": [
+            0.8999999761581421,
+            0.0,
+            2.059999942779541
+          ]
+        },
+        {
+          "id": "TA4_rapid_system",
+          "label": "TA4 · Rapid Fire System",
+          "tag": "TA4",
+          "mount": "turret",
+          "pivot": [
+            0.8999999761581421,
+            0.0,
+            2.059999942779541
+          ]
+        },
+        {
+          "id": "TA5_stabilizer_housings",
+          "label": "TA5 · Thunderstorm Barrage",
+          "tag": "TA5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "TA5_support_LF",
+          "label": "TA5 · Thunderstorm Barrage",
+          "tag": "TA5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "motion": {
+            "mode": "slide",
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "travel": 0.68,
+            "clip": "BarrageDeploy"
+          }
+        },
+        {
+          "id": "TA5_support_LR",
+          "label": "TA5 · Thunderstorm Barrage",
+          "tag": "TA5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "motion": {
+            "mode": "slide",
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "travel": 0.68,
+            "clip": "BarrageDeploy"
+          }
+        },
+        {
+          "id": "TA5_support_RF",
+          "label": "TA5 · Thunderstorm Barrage",
+          "tag": "TA5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "motion": {
+            "mode": "slide",
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "travel": 0.68,
+            "clip": "BarrageDeploy"
+          }
+        },
+        {
+          "id": "TA5_support_RR",
+          "label": "TA5 · Thunderstorm Barrage",
+          "tag": "TA5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "motion": {
+            "mode": "slide",
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "travel": 0.68,
+            "clip": "BarrageDeploy"
+          }
+        },
+        {
+          "id": "VG07_titan_protocol",
+          "label": "VG07 · Titan Protocol",
+          "tag": "VG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [
+        "BarrageDeploy"
+      ],
+      "mount_nodes": {
+        "hull": "Airframe",
+        "turret": "LauncherYaw"
+      }
+    }
+  },
+  "assembly": "GLB module transforms match the original base vehicle in its neutral pose. Attach hull meshes to hull scene root preserving transform; attach turret modules to the named moving node keeping world transform at zero yaw, then inherit rotation. Hide unresearched node tags. Import module animation tracks with paths remapped. VG07 toggle per instance. Node IDs are asset identifiers, tag names are tech-tree IDs. AP3 is an exterior capacity marker (the current APC has no visible interior), not a new interior. SG2/SG3, other stat-only global upgrades need no new mesh. TA2 adds a protective shroud to existing closed launcher; not a new base weapon. Gameplay triggers, smoke VFX, firing/interception and barrage effects, range overlays, collision and actual capacity are game logic, not included."
+}

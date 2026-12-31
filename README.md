@@ -87,3 +87,7 @@ Six classes, seven rigs (both Enforcer variants), each with and without equipmen
 
 ## 0.10.0 – Vanguard Infantry Tech Tree
 Select an infantry unit and **Tech-upgrades** to toggle additional equipment, including Helix Infusion. The original model and its usual equipped/unequipped views remain available. Download matching modular GLB/BLEND kits, or inspect the separate CE4 barricade. See [tech manifest](tech/manifest.json) and [handover](tech/README.md).
+
+## 0.11.0 – Vanguard Ground Vehicles Tech Tree
+APC, Tank, Skyguard and Thunderstrike now have individual modular upgrades. Select **Tech-upgrades tonen**: all components are enabled initially. Use **Basisversie tonen** for direct A/B comparison, uncheck individual tech tags, or deploy/stow the moving radar, APC shutters and artillery supports. The same toolbar behavior applies to infantry.
+The [ground vehicle manifest](tech/ground-vehicles-manifest.json) documents node IDs and mounts. The original base models are unmodified. AP3 has an external capacity indicator because the existing APC has no modeled interior. Gameplay VFX and researched state remain the responsibility of Godot.
