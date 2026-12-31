@@ -1,0 +1,184 @@
+{
+  "faction": "Nexari",
+  "asset_version": "0.1.0",
+  "category": "Ground Robotics",
+  "research_budget_RP": 60,
+  "status": "Initial rigged models; dimensions, LODs, animation timings, factory clearance and actual combat effects provisional.",
+  "engine": "Godot 4.8",
+  "units": {
+    "nexari-aegis-repair-walker": {
+      "base": "models/nexari-aegis-repair-walker.glb",
+      "tech": "tech/nexari-aegis-repair-walker-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "Deploy",
+        "Pack",
+        "Walk",
+        "Build",
+        "Repair"
+      ],
+      "tech_animations": [
+        "Idle",
+        "Deploy",
+        "Pack",
+        "Walk",
+        "Build",
+        "Repair"
+      ],
+      "toggle_nodes": {
+        "AW01": "Upgrade_AW01",
+        "AW02": "Upgrade_AW02",
+        "AW04": "Upgrade_AW04",
+        "AW05": "Upgrade_AW05",
+        "GR01": "Upgrade_GR01",
+        "GR02": "Upgrade_GR02",
+        "GR04": "Upgrade_GR04",
+        "GR07": "Upgrade_GR07"
+      },
+      "triangles_base": 19690,
+      "triangles_upgraded": 24030,
+      "docks_base": [
+        "Dock_01",
+        "Dock_02"
+      ],
+      "docks_upgraded": [
+        "Dock_01",
+        "Dock_02",
+        "Dock_03",
+        "Dock_04"
+      ],
+      "subdrone": "nexari-reinforcement-drone",
+      "production": "1 Aegis + 2 subordinate drones; AW05 increases to four",
+      "role": "Combat engineer, no weapon"
+    },
+    "nexari-reactive-sentry": {
+      "base": "models/nexari-reactive-sentry.glb",
+      "tech": "tech/nexari-reactive-sentry-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "Drive",
+        "TurretTurn",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Idle",
+        "Drive",
+        "TurretTurn",
+        "Fire",
+        "Suppression"
+      ],
+      "toggle_nodes": {
+        "GR01": "Upgrade_GR01",
+        "GR04": "Upgrade_GR04",
+        "GR07": "Upgrade_GR07",
+        "RS01": "Upgrade_RS01",
+        "RS02": "Upgrade_RS02",
+        "RS03": "Upgrade_RS03",
+        "RS04": "Upgrade_RS04"
+      },
+      "triangles_base": 20458,
+      "triangles_upgraded": 25922,
+      "production": "1 per order",
+      "role": "Light tracked vehicle",
+      "ability": "RS05 Suppression Mode"
+    },
+    "nexari-reinforcement-drone": {
+      "base": "models/nexari-reinforcement-drone.glb",
+      "tech": "tech/nexari-reinforcement-drone-tech-kit.glb",
+      "animations": [
+        "Hover",
+        "Launch",
+        "Repair",
+        "Return"
+      ],
+      "tech_animations": [
+        "Hover",
+        "Launch",
+        "Repair",
+        "Return"
+      ],
+      "toggle_nodes": {
+        "AW03": "Upgrade_AW03"
+      },
+      "triangles_base": 3908,
+      "triangles_upgraded": 4548,
+      "production": "Not standalone; only Aegis-owned",
+      "research": "AW03"
+    },
+    "nexari-siege-walker": {
+      "base": "models/nexari-siege-walker.glb",
+      "tech": "tech/nexari-siege-walker-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "Deploy",
+        "Pack",
+        "Walk",
+        "Fire"
+      ],
+      "tech_animations": [
+        "Idle",
+        "Deploy",
+        "Pack",
+        "Walk",
+        "Fire",
+        "Barrage"
+      ],
+      "toggle_nodes": {
+        "GR02": "Upgrade_GR02",
+        "GR04": "Upgrade_GR04",
+        "GR07": "Upgrade_GR07",
+        "SW01": "Upgrade_SW01",
+        "SW02": "Upgrade_SW02",
+        "SW03": "Upgrade_SW03"
+      },
+      "triangles_base": 17454,
+      "triangles_upgraded": 20814,
+      "production": "1 per order",
+      "role": "Four-legged artillery mech, twin guns",
+      "ability": "SW05 Artillery Barrage"
+    },
+    "nexari-warframe": {
+      "base": "models/nexari-warframe.glb",
+      "tech": "tech/nexari-warframe-tech-kit.glb",
+      "animations": [
+        "Idle",
+        "Deploy",
+        "Pack",
+        "Walk",
+        "Laser_Fire",
+        "Grenade_Fire"
+      ],
+      "tech_animations": [
+        "Idle",
+        "Deploy",
+        "Pack",
+        "Walk",
+        "Laser_Fire",
+        "Grenade_Fire",
+        "Dual_Overdrive"
+      ],
+      "toggle_nodes": {
+        "GR02": "Upgrade_GR02",
+        "GR04": "Upgrade_GR04",
+        "GR07": "Upgrade_GR07",
+        "WF01": "Upgrade_WF01",
+        "WF02": "Upgrade_WF02",
+        "WF03": "Upgrade_WF03",
+        "WF04": "Upgrade_WF04"
+      },
+      "triangles_base": 13098,
+      "triangles_upgraded": 16002,
+      "production": "1 per order",
+      "role": "Heavy biped with grenade launcher and laser, no melee",
+      "ability": "WF05 Dual Weapon Overdrive"
+    }
+  },
+  "notes": [
+    "Hide Upgrade_* nodes until research unlocks; gameplay-only upgrades use existing research definitions.",
+    "Aegis Drone attachments use BoneAttachment3D on Dock_01 through Dock_04. Dedicated drones are separate assets and not independently produced.",
+    "Pack and Deploy must be gated by factory clearance; no final factory collision validation has been performed.",
+    "Do not change RP costs or intended effects based on mesh values.",
+    "The original official Nexari logo is embedded in marked GLB/BLEND meshes; no invented faction emblems.",
+    "Godot smoke test: all 10 GLB assets imported, instantiated with Skeleton3D, MeshInstance3D and AnimationPlayer; every clip played for 0.25 seconds. Actual game integration, collision, visual animation blending and performance still to test."
+  ]
+}
