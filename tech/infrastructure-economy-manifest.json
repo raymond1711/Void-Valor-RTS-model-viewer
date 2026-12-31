@@ -1,0 +1,421 @@
+{
+  "version": "0.13.0",
+  "category": "Mobile Infrastructure / Economy",
+  "assets": [
+    {
+      "asset": "vanguard-mobile-command-center",
+      "glb": "tech/vanguard-mobile-command-center-tech-kit.glb",
+      "blend": "tech/vanguard-mobile-command-center-tech-kit.blend",
+      "nodes": [
+        {
+          "id": "MC2_reinforcement",
+          "label": "MC2 \u00b7 Heavy Reinforcement",
+          "tag": "MC2",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MC3_cargo",
+          "label": "MC3 \u00b7 Extended Cargo Bay",
+          "tag": "MC3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MC4_crew",
+          "label": "MC4 \u00b7 Expanded Crew Quarters",
+          "tag": "MC4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MC5_service",
+          "label": "MC5 \u00b7 Mobile Repair Station",
+          "tag": "MC5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MC5_worktop_L",
+          "label": "MC5 \u00b7 Fold-out service module",
+          "tag": "MC5",
+          "mount": "hull",
+          "pivot": [
+            0.8500000238418579,
+            -1.75,
+            2.630000114440918
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "travel": 1.5707963267948966,
+            "clip": "ServiceDeploy"
+          }
+        },
+        {
+          "id": "MC5_worktop_R",
+          "label": "MC5 \u00b7 Fold-out service module",
+          "tag": "MC5",
+          "mount": "hull",
+          "pivot": [
+            0.8500000238418579,
+            1.75,
+            2.630000114440918
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "travel": -1.5707963267948966,
+            "clip": "ServiceDeploy"
+          }
+        },
+        {
+          "id": "IG07_nexus",
+          "label": "IG07 \u00b7 Nexus Integration",
+          "tag": "IG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [
+        "ServiceDeploy"
+      ]
+    },
+    {
+      "asset": "vanguard-forward-command-center",
+      "glb": "tech/vanguard-forward-command-center-tech-kit.glb",
+      "blend": "tech/vanguard-forward-command-center-tech-kit.blend",
+      "nodes": [
+        {
+          "id": "FC2_mobility",
+          "label": "FC2 \u00b7 Rapid Mobility (visual marker)",
+          "tag": "FC2",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "FC3_cargo",
+          "label": "FC3 \u00b7 Extended Cargo Bay",
+          "tag": "FC3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "FC4_radar",
+          "label": "FC4 \u00b7 Advanced Radar",
+          "tag": "FC4",
+          "mount": "dish",
+          "pivot": [
+            2.181999921798706,
+            0.0,
+            2.759999990463257
+          ]
+        },
+        {
+          "id": "FC5_service",
+          "label": "FC5 \u00b7 Forward Medical Station",
+          "tag": "FC5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "FC5_worktop_L",
+          "label": "FC5 \u00b7 Fold-out service module",
+          "tag": "FC5",
+          "mount": "hull",
+          "pivot": [
+            -0.03999999910593033,
+            -1.409999966621399,
+            1.9600000381469727
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "travel": 1.5707963267948966,
+            "clip": "ServiceDeploy"
+          }
+        },
+        {
+          "id": "FC5_worktop_R",
+          "label": "FC5 \u00b7 Fold-out service module",
+          "tag": "FC5",
+          "mount": "hull",
+          "pivot": [
+            -0.03999999910593033,
+            1.409999966621399,
+            1.9600000381469727
+          ],
+          "motion": {
+            "mode": "hinge",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "travel": -1.5707963267948966,
+            "clip": "ServiceDeploy"
+          }
+        },
+        {
+          "id": "IG07_nexus",
+          "label": "IG07 \u00b7 Nexus Integration",
+          "tag": "IG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [
+        "ServiceDeploy"
+      ],
+      "mounts": {
+        "dish": "Attach FC4_radar to DishYaw using local identity transform."
+      }
+    },
+    {
+      "asset": "vanguard-mobile-resource-harvester",
+      "glb": "tech/vanguard-mobile-resource-harvester-tech-kit.glb",
+      "blend": "tech/vanguard-mobile-resource-harvester-tech-kit.blend",
+      "nodes": [
+        {
+          "id": "MH2_chassis",
+          "label": "MH2 \u00b7 Reinforced Chassis",
+          "tag": "MH2",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MH3_suspension",
+          "label": "MH3 \u00b7 All-Terrain Tracks",
+          "tag": "MH3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MH3_tread",
+          "label": "MH3 \u00b7 All-Terrain Tracks",
+          "tag": "MH3",
+          "mount": "track",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MH4_hydraulics",
+          "label": "MH4 \u00b7 Advanced Drilling System",
+          "tag": "MH4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MH4_drill",
+          "label": "MH4 \u00b7 Advanced Drilling System",
+          "tag": "MH4",
+          "mount": "drill",
+          "pivot": [
+            -0.1599999964237213,
+            0.0,
+            3.200000047683716
+          ]
+        },
+        {
+          "id": "MH5_dock",
+          "label": "MH5 \u00b7 Dual Drone Logistics",
+          "tag": "MH5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EG07_industrial",
+          "label": "EG07 \u00b7 Industrial Protocol",
+          "tag": "EG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MH5_drone_preview_1",
+          "label": "MH5 \u00b7 Dual Drone Logistics",
+          "tag": "MH5",
+          "mount": "hull",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "preview_only": true
+        },
+        {
+          "id": "MH5_drone_preview_2",
+          "label": "MH5 \u00b7 Dual Drone Logistics",
+          "tag": "MH5",
+          "mount": "hull",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "preview_only": true
+        }
+      ],
+      "clips": [],
+      "sockets": [
+        {
+          "name": "Dock_A",
+          "blender": [
+            1.99,
+            0,
+            3.225
+          ],
+          "godot": [
+            1.99,
+            3.225,
+            0
+          ]
+        },
+        {
+          "name": "Dock_B",
+          "blender": [
+            4.25,
+            0,
+            3.225
+          ],
+          "godot": [
+            4.25,
+            3.225,
+            0
+          ]
+        }
+      ],
+      "drone_scene": "models/vanguard-resource-transport-drone.glb",
+      "drone_note": "Viewer preview only: spawn two existing independent drone scenes in Godot; do not attach to unit mesh permanently.",
+      "mounts": {
+        "track": "Instance MH3_tread at each Track_* object as child with local identity transform.",
+        "drill": "Attach MH4_drill to existing DrillHead at local origin."
+      }
+    }
+  ],
+  "notes": [
+    "MC3 and FC3 represent original research design capacity markers. New self-mobile building design may need gameplay changes to cargo tech; no change to game code here.",
+    "IG07 and EG07 use visual emissive markers; actual gameplay effects are Godot-controlled.",
+    "Service modules preview folded or deployed; connect clip to actual deployed state in Godot."
+  ],
+  "buildings": [
+    {
+      "asset": "vanguard-mobile-tech-lab",
+      "glb": "models/vanguard-mobile-tech-lab.glb",
+      "blend": "models/vanguard-mobile-tech-lab.blend",
+      "clips": [
+        "Pack",
+        "Deploy",
+        "Drive"
+      ],
+      "initial": "deployed",
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+    },
+    {
+      "asset": "vanguard-heli-hub",
+      "glb": "models/vanguard-heli-hub.glb",
+      "blend": "models/vanguard-heli-hub.blend",
+      "clips": [
+        "Pack",
+        "Deploy",
+        "Drive"
+      ],
+      "initial": "deployed",
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+    },
+    {
+      "asset": "vanguard-standard-turret",
+      "glb": "models/vanguard-standard-turret.glb",
+      "blend": "models/vanguard-standard-turret.blend",
+      "clips": [
+        "Pack",
+        "Deploy",
+        "Drive"
+      ],
+      "initial": "deployed",
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+    },
+    {
+      "asset": "vanguard-advanced-turret",
+      "glb": "models/vanguard-advanced-turret.glb",
+      "blend": "models/vanguard-advanced-turret.blend",
+      "clips": [
+        "Pack",
+        "Deploy",
+        "Drive"
+      ],
+      "initial": "deployed",
+      "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck."
+    }
+  ]
+}

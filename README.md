@@ -95,3 +95,10 @@ The [ground vehicle manifest](tech/ground-vehicles-manifest.json) documents node
 ## 0.12.0 – Vanguard Air Vehicles Tech Tree
 Attack Helicopter and Atlas Dropship now have modular upgrade kits, including AG07 AeroCore Integration. The kit tags match the implemented Air Vehicles catalog in patch_000009.pck. The individual upgrades and comparison toggle work as in the ground vehicle kits. Ability effects have a separate preview toggle, and the DS4 ramp guide geometry follows the original RearRamp motion.
 See [Air Vehicles manifest](tech/air-vehicles-manifest.json) for node names, attachment points, visual effect tags and GLB/BLEND download paths. The original rotor and ramp animation data remain unchanged.
+
+## v0.13.0 — Mobile Infrastructure / Economy
+- Standalone visual tech kits for Mobile Command Center, Forward Command Center and Mobile Resource Harvester. The original assets are untouched.
+- MH3 track overlay uses the existing moving track path; MH4 auger collar follows DrillHead; MH5 adds a second independent docking socket, with two reused drones shown in the viewer only.
+- Four new transformable building concept models: Mobile Tech Lab, Heli-Hub, Standard Turret, Advanced Turret. Initially built as structures by Combat Engineers, then mechanically pack into their own vehicle chassis. Each has Pack / Deploy / Drive clips, no scaling keys; deployment is staged. No separate Cargo Truck.
+- Reference sheets and transformation overview: references/vanguard-building-transformations.jpg.
+- Godot asset and mount contract: tech/infrastructure-economy-manifest.json. Gameplay cargo rules and building-specific research modules remain to be integrated/approved.
