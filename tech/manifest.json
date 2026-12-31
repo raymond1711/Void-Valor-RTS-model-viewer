@@ -1,0 +1,193 @@
+{
+  "version": "0.10.0",
+  "source": "Void_Valor_RTS_Vanguard_Infantry_Tech_Tree_v1.0.docx",
+  "visual_tags_are_asset_keys": true,
+  "assembly": "Equipped variant; attach module meshes to corresponding existing Skeleton3D using the same joint names/rest transforms. Import animation tracks into existing AnimationPlayer and remap paths as required. All tags disabled until researched or active as appropriate.",
+  "units": {
+    "vanguard-combat-engineer-armed": {
+      "kit": "tech/vanguard-combat-engineer-armed-tech-kit.glb",
+      "blend": "tech/vanguard-combat-engineer-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "CE2_powered_tool",
+          "label": "CE2 · Powered Tool",
+          "tag": "CE2_powered_tool"
+        },
+        {
+          "id": "CE5_master_kit",
+          "label": "CE5 · Master Kit",
+          "tag": "CE5_master_kit"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "BarricadeBuild"
+      ],
+      "joint_count": 17
+    },
+    "vanguard-enforcer-female-refined-armed": {
+      "kit": "tech/vanguard-enforcer-female-refined-armed-tech-kit.glb",
+      "blend": "tech/vanguard-enforcer-female-refined-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "FE2_heavy_plating",
+          "label": "FE2 · Reinforced Armor",
+          "tag": "FE2_heavy_plating"
+        },
+        {
+          "id": "FE5_heavy_weapon_module",
+          "label": "FE5 · Heavy Ordnance",
+          "tag": "FE5_heavy_weapon_module"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "DefensiveStanceEnter",
+        "DefensiveStanceExit"
+      ],
+      "joint_count": 17
+    },
+    "vanguard-enforcer-male-refined-armed": {
+      "kit": "tech/vanguard-enforcer-male-refined-armed-tech-kit.glb",
+      "blend": "tech/vanguard-enforcer-male-refined-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "FE2_heavy_plating",
+          "label": "FE2 · Reinforced Armor",
+          "tag": "FE2_heavy_plating"
+        },
+        {
+          "id": "FE5_heavy_weapon_module",
+          "label": "FE5 · Heavy Ordnance",
+          "tag": "FE5_heavy_weapon_module"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "DefensiveStanceEnter",
+        "DefensiveStanceExit"
+      ],
+      "joint_count": 17
+    },
+    "vanguard-field-medic-armed": {
+      "kit": "tech/vanguard-field-medic-armed-tech-kit.glb",
+      "blend": "tech/vanguard-field-medic-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "FM2_medical_pack",
+          "label": "FM2 · Expanded Medical Pack",
+          "tag": "FM2_medical_pack"
+        },
+        {
+          "id": "FM5_multi_target_indicator",
+          "label": "FM5 · Three-target treatment feedback",
+          "tag": "FM5_multi_target_indicator"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "EmergencyTreatment",
+        "MultiTargetTreatment"
+      ],
+      "joint_count": 17
+    },
+    "vanguard-phantom-marksman-armed": {
+      "kit": "tech/vanguard-phantom-marksman-armed-tech-kit.glb",
+      "blend": "tech/vanguard-phantom-marksman-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "MK2_precision_optic",
+          "label": "MK2 · Advanced Optic",
+          "tag": "MK2_precision_optic"
+        },
+        {
+          "id": "MK4_camo_mantle",
+          "label": "MK4 · Adaptive Camouflage",
+          "tag": "MK4_camo_mantle"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "PrecisionShot"
+      ],
+      "joint_count": 17
+    },
+    "vanguard-shock-trooper-refined-armed": {
+      "kit": "tech/vanguard-shock-trooper-refined-armed-tech-kit.glb",
+      "blend": "tech/vanguard-shock-trooper-refined-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "ST5_grenade_module",
+          "label": "ST5 · Grenade Launcher",
+          "tag": "ST5_grenade_module"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "GrenadeLauncher"
+      ],
+      "joint_count": 17
+    },
+    "vanguard-velocity-scout-armed": {
+      "kit": "tech/vanguard-velocity-scout-armed-tech-kit.glb",
+      "blend": "tech/vanguard-velocity-scout-armed-tech-kit.blend",
+      "modules": [
+        {
+          "id": "SC3_sensor",
+          "label": "SC3 · Advanced Sensors",
+          "tag": "SC3_sensor"
+        },
+        {
+          "id": "SC5_designator",
+          "label": "SC5 · Target Designation",
+          "tag": "SC5_designator"
+        },
+        {
+          "id": "G07_helix_active",
+          "label": "G07 · Helix Infusion",
+          "tag": "helix_active"
+        }
+      ],
+      "clips": [
+        "TargetDesignation"
+      ],
+      "joint_count": 17
+    }
+  },
+  "spawn_props": {
+    "CE4": {
+      "asset": "models/vanguard-tech-barricade.glb",
+      "node": "CE4_barricade"
+    }
+  },
+  "camouflage": {
+    "SC4": "tech/camouflage.gdshader",
+    "MK4": "tech/camouflage.gdshader",
+    "parameter": "camouflage_amount",
+    "note": "Overlay demo only; game controls stealth, attack-clearing and per-instance status."
+  }
+}

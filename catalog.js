@@ -424,3 +424,5 @@ window.VV_CATALOG=[
     "textured": true
   }
 ];
+
+window.VV_CATALOG.push({id:"vanguard-tech-barricade",name:"Vanguard Deployable Barricade",code:"CE4 · v0.10.0",faction:"Vanguard",type:"Tech-upgrade",ref:"previews/vanguard-tech-barricade-preview.png",glb:"models/vanguard-tech-barricade.glb",blend:"models/vanguard-tech-barricade.blend",mesh:"models/vanguard-tech-barricade.js",textured:true});
