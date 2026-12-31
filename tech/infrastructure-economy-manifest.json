@@ -380,7 +380,7 @@
       ],
       "initial": "deployed",
       "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
-      "revision": "0.14.1",
+      "revision": "0.14.2",
       "deploymentSeconds": 6
     },
     {
@@ -394,7 +394,7 @@
       ],
       "initial": "deployed",
       "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
-      "revision": "0.14.1",
+      "revision": "0.14.2",
       "deploymentSeconds": 6
     },
     {
@@ -409,7 +409,7 @@
       ],
       "initial": "deployed",
       "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
-      "revision": "0.14.1",
+      "revision": "0.14.2",
       "deploymentSeconds": 6
     },
     {
@@ -424,7 +424,7 @@
       ],
       "initial": "deployed",
       "construction": "Combat Engineer initially builds the deployed model; after construction pack into its integrated vehicle and redeploy. No scale animation. No separate cargo truck.",
-      "revision": "0.14.1",
+      "revision": "0.14.2",
       "deploymentSeconds": 6
     }
   ]

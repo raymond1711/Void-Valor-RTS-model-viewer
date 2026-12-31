@@ -426,7 +426,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-mobile-tech-lab",
     "name": "Vanguard Mobile Tech Lab",
-    "code": "Transformeerbaar · v0.14.1",
+    "code": "Transformeerbaar · v0.14.2",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-mobile-tech-lab.jpg",
@@ -443,7 +443,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-heli-hub",
     "name": "Vanguard Heli-Hub",
-    "code": "Transformeerbaar · v0.14.1",
+    "code": "Transformeerbaar · v0.14.2",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-heli-hub.jpg",
@@ -460,7 +460,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-standard-turret",
     "name": "Vanguard Standard Turret",
-    "code": "Transformeerbaar · v0.14.1",
+    "code": "Transformeerbaar · v0.14.2",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-standard-turret.jpg",
@@ -477,7 +477,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-advanced-turret",
     "name": "Vanguard Advanced Turret",
-    "code": "Transformeerbaar · v0.14.1",
+    "code": "Transformeerbaar · v0.14.2",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-advanced-turret.jpg",

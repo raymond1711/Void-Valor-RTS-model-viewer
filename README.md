@@ -109,3 +109,6 @@ The Heli-Hub, Mobile Tech Lab, Standard Turret and Advanced Turret replace their
 
 ## v0.14.1 — mechanical deployment correction
 External sectional facade panels replace the front rotating plates of Heli-Hub and Tech Lab. Turret roof slides forward before nose panels extend; forward side wall cassettes travel on outboard rails, upper walls hinge outward and lower walls extend along the upper wall, with a sealed cargo compartment. Stabilizers extend separately. Six-second reversible Deploy/Pack clips, 145 samples. Viewer includes a paused deployment progress slider; fallback renders show quarter-step checkpoints. See `source/build_buildings_v3.py`.
+
+## v0.14.2 — roof aperture and retracting facade carriages
+The full turret head now passes through an aperture calculated from its geometry with 0.16 m nominal clearance on each side. Four nested, separately guided roof slats per side move away before the head rises. The Heli-Hub and Tech Lab facade cassettes retract onto body-mounted longitudinal roof tracks before transport. The previous six-second reversible deployment timeline and slider remain. Source: `source/build_buildings_v4.py`. Cabin and head/roof sweeps tested at all 145 animation samples.
