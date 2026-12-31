@@ -1,0 +1,164 @@
+{
+  "version": "0.12.0",
+  "source": "Implemented research catalog of patch_000009.pck; prior Vanguard Tech Tree air-vehicle design (Word file not found)",
+  "units": {
+    "vanguard-attack-helicopter": {
+      "kit": "tech/vanguard-attack-helicopter-tech-kit.glb",
+      "blend": "tech/vanguard-attack-helicopter-tech-kit.blend",
+      "modules": [
+        {
+          "id": "AH2_enhanced_weapon_systems",
+          "label": "AH2 · Enhanced Weapon Systems",
+          "tag": "AH2",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AH3_advanced_targeting",
+          "label": "AH3 · Advanced Targeting Systems",
+          "tag": "AH3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AH4_thermal_countermeasures",
+          "label": "AH4 · Thermal Countermeasures",
+          "tag": "AH4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "AH5_precision_indicator",
+          "label": "AH5 · Precision Strike · status effect",
+          "tag": "AH5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "effect": "precision_strike_active"
+        },
+        {
+          "id": "AG07_aerocore_integration",
+          "label": "AG07 · AeroCore Integration",
+          "tag": "AG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [],
+      "mount_nodes": {
+        "hull": "Airframe"
+      }
+    },
+    "vanguard-atlas-dropship": {
+      "kit": "tech/vanguard-atlas-dropship-tech-kit.glb",
+      "blend": "tech/vanguard-atlas-dropship-tech-kit.blend",
+      "modules": [
+        {
+          "id": "DS2_enhanced_thrusters",
+          "label": "DS2 · Enhanced Thrusters",
+          "tag": "DS2",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "DS3_expanded_cargo_bay",
+          "label": "DS3 · Expanded Cargo Bay",
+          "tag": "DS3",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "DS4_rapid_deployment_housing",
+          "label": "DS4 · Rapid Deployment",
+          "tag": "DS4",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "DS4_ramp_guides",
+          "label": "DS4 · Rapid Deployment",
+          "tag": "DS4",
+          "mount": "ramp",
+          "pivot": [
+            3.700000047683716,
+            0.0,
+            1.1799999475479126
+          ]
+        },
+        {
+          "id": "DS5_shield_emitters",
+          "label": "DS5 · Emergency Shielding",
+          "tag": "DS5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "DS5_shield_field",
+          "label": "DS5 · Emergency Shielding",
+          "tag": "DS5",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "effect": "emergency_shield_active",
+          "alpha": 0.3
+        },
+        {
+          "id": "AG07_aerocore_integration",
+          "label": "AG07 · AeroCore Integration",
+          "tag": "AG07",
+          "mount": "hull",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "clips": [],
+      "mount_nodes": {
+        "hull": "Airframe",
+        "ramp": "RearRamp"
+      }
+    }
+  },
+  "assembly": "GLB module transforms match the original base vehicle in its neutral pose. Attach hull meshes to Airframe; attach DS4_ramp_guides to RearRamp at its zero position preserving world transform, then inherit existing RampOpen rotation. Show research visual tags per instance; effects with effect keys require active ability status, not merely research unlock. AG07 AeroCore glow is persistent. No changes to base rotor, tail rotor, or ramp animations.",
+  "notes": "AH5 is a visual readiness/status effect, not a gameplay strike VFX; DS5 field is a translucent preview strip mesh, not a collision shield. DS3 adds a folded jump seat and dedicated-slot indicator; actual passenger limit remains in game. DS4 hinge covers and rails are visual art, not changes to mechanical design. AG01–AG06 and unit unlocks have no separate geometry. Existing game handles stats, cooldowns and abilities."
+}

@@ -91,3 +91,7 @@ Select an infantry unit and **Tech-upgrades** to toggle additional equipment, in
 ## 0.11.0 – Vanguard Ground Vehicles Tech Tree
 APC, Tank, Skyguard and Thunderstrike now have individual modular upgrades. Select **Tech-upgrades tonen**: all components are enabled initially. Use **Basisversie tonen** for direct A/B comparison, uncheck individual tech tags, or deploy/stow the moving radar, APC shutters and artillery supports. The same toolbar behavior applies to infantry.
 The [ground vehicle manifest](tech/ground-vehicles-manifest.json) documents node IDs and mounts. The original base models are unmodified. AP3 has an external capacity indicator because the existing APC has no modeled interior. Gameplay VFX and researched state remain the responsibility of Godot.
+
+## 0.12.0 – Vanguard Air Vehicles Tech Tree
+Attack Helicopter and Atlas Dropship now have modular upgrade kits, including AG07 AeroCore Integration. The kit tags match the implemented Air Vehicles catalog in patch_000009.pck. The individual upgrades and comparison toggle work as in the ground vehicle kits. Ability effects have a separate preview toggle, and the DS4 ramp guide geometry follows the original RearRamp motion.
+See [Air Vehicles manifest](tech/air-vehicles-manifest.json) for node names, attachment points, visual effect tags and GLB/BLEND download paths. The original rotor and ramp animation data remain unchanged.
