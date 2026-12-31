@@ -105,3 +105,7 @@ See [Air Vehicles manifest](tech/air-vehicles-manifest.json) for node names, att
 
 ## v0.14.0 — redesigned Vanguard mobile buildings
 The Heli-Hub, Mobile Tech Lab, Standard Turret and Advanced Turret replace their previous assets at identical catalog IDs. Reference art is updated. Rigid animated subassemblies share a 512px painted atlas. Deploy and Pack are 4-second reversible clips; wheel Drive and deployed turret TurretTurn are separate. No animated scale channels. Viewer mesh buffers use gzip; WebGL uses the same sampled rigid transforms as the GLB. Blender source: `source/build_buildings_v2.py`. These are RTS visual assets; Godot placement footprints, collision and gameplay logic need to be updated separately.
+
+
+## v0.14.1 — mechanical deployment correction
+External sectional facade panels replace the front rotating plates of Heli-Hub and Tech Lab. Turret roof slides forward before nose panels extend; forward side wall cassettes travel on outboard rails, upper walls hinge outward and lower walls extend along the upper wall, with a sealed cargo compartment. Stabilizers extend separately. Six-second reversible Deploy/Pack clips, 145 samples. Viewer includes a paused deployment progress slider; fallback renders show quarter-step checkpoints. See `source/build_buildings_v3.py`.

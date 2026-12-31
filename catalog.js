@@ -426,7 +426,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-mobile-tech-lab",
     "name": "Vanguard Mobile Tech Lab",
-    "code": "Transformeerbaar · v0.14.0",
+    "code": "Transformeerbaar · v0.14.1",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-mobile-tech-lab.jpg",
@@ -443,7 +443,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-heli-hub",
     "name": "Vanguard Heli-Hub",
-    "code": "Transformeerbaar · v0.14.0",
+    "code": "Transformeerbaar · v0.14.1",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-heli-hub.jpg",
@@ -460,7 +460,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-standard-turret",
     "name": "Vanguard Standard Turret",
-    "code": "Transformeerbaar · v0.14.0",
+    "code": "Transformeerbaar · v0.14.1",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-standard-turret.jpg",
@@ -477,7 +477,7 @@ window.VV_CATALOG=[
   {
     "id": "vanguard-advanced-turret",
     "name": "Vanguard Advanced Turret",
-    "code": "Transformeerbaar · v0.14.0",
+    "code": "Transformeerbaar · v0.14.1",
     "faction": "Vanguard",
     "type": "Mobiel gebouw",
     "ref": "references/vanguard-advanced-turret.jpg",
@@ -494,3 +494,4 @@ window.VV_CATALOG=[
 ];
 
 window.VV_CATALOG.push({id:"vanguard-tech-barricade",name:"Vanguard Deployable Barricade",code:"CE4 · v0.10.0",faction:"Vanguard",type:"Tech-upgrade",ref:"previews/vanguard-tech-barricade-preview.png",glb:"models/vanguard-tech-barricade.glb",blend:"models/vanguard-tech-barricade.blend",mesh:"models/vanguard-tech-barricade.js",textured:true});
+
