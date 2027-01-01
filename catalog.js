@@ -2814,3 +2814,230 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-earthen-grasp",
+    "name": "Earthen Grasp",
+    "code": "Aetherion · Defense v1.0",
+    "faction": "Aetherion",
+    "type": "Grondverdediging · rotsworp",
+    "category": "Verdediging",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 3.1,
+    "viewCenter": [
+      0,
+      1.45,
+      0
+    ],
+    "viewScale": 6.6,
+    "viewPitch": 0.51,
+    "glb": "models/aetherion-earthen-grasp.glb",
+    "blend": "",
+    "preview": "previews/aetherion-earthen-grasp.svg",
+    "ref": "previews/aetherion-earthen-grasp.svg",
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-earthen-grasp.glb.gz.part01"
+    ],
+    "glbEncoding": "gzip",
+    "clipViews": {
+      "RockThrow": {
+        "center": [
+          0,
+          1.45,
+          1.7
+        ],
+        "scale": 8.7
+      },
+      "HardenedStone": {
+        "center": [
+          0,
+          1.45,
+          1.7
+        ],
+        "scale": 8.7
+      },
+      "SeismicImpact": {
+        "center": [
+          0,
+          1.45,
+          1.7
+        ],
+        "scale": 8.7
+      },
+      "MountainsReach": {
+        "center": [
+          0,
+          1.45,
+          1.7
+        ],
+        "scale": 8.7
+      }
+    }
+  },
+  {
+    "id": "aetherion-quicksand",
+    "name": "Quicksand",
+    "code": "Aetherion · Defense v1.0",
+    "faction": "Aetherion",
+    "type": "Grondverdediging · Storm Binder",
+    "category": "Verdediging",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.75,
+    "viewCenter": [
+      0.55,
+      0.55,
+      0
+    ],
+    "viewScale": 8.5,
+    "viewPitch": 0.72,
+    "glb": "models/aetherion-quicksand.glb",
+    "blend": "",
+    "preview": "previews/aetherion-quicksand.svg",
+    "ref": "previews/aetherion-quicksand.svg",
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-quicksand.glb.gz.part01",
+      "models/aetherion-quicksand.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "clipViews": {
+      "Pull": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      },
+      "Swallow": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      },
+      "GravitationalPull": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      },
+      "DevouringSands": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      },
+      "ExpandingDunes": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      },
+      "EternalBinding": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      },
+      "BinderDeath": {
+        "center": [
+          0.5,
+          0.4,
+          0
+        ],
+        "scale": 9.2
+      }
+    }
+  },
+  {
+    "id": "aetherion-storm-spire",
+    "name": "Storm Spire",
+    "code": "Aetherion · Defense v1.0",
+    "faction": "Aetherion",
+    "type": "Grond- en luchtverdediging",
+    "category": "Verdediging",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 3.85,
+    "viewCenter": [
+      0,
+      1.45,
+      0
+    ],
+    "viewScale": 6.4,
+    "viewPitch": 0.51,
+    "glb": "models/aetherion-storm-spire.glb",
+    "blend": "",
+    "preview": "previews/aetherion-storm-spire.svg",
+    "ref": "previews/aetherion-storm-spire.svg",
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-storm-spire.glb.gz.part01"
+    ],
+    "glbEncoding": "gzip",
+    "clipViews": {
+      "AttackGround": {
+        "center": [
+          0,
+          1.95,
+          1.9
+        ],
+        "scale": 9.5
+      },
+      "AttackAir": {
+        "center": [
+          0,
+          1.95,
+          1.9
+        ],
+        "scale": 9.5
+      },
+      "ExtendedDischarge": {
+        "center": [
+          0,
+          1.95,
+          1.9
+        ],
+        "scale": 9.5
+      },
+      "ChainDischarge": {
+        "center": [
+          0,
+          1.95,
+          1.9
+        ],
+        "scale": 9.5
+      },
+      "OverchargedCrystal": {
+        "center": [
+          0,
+          1.95,
+          1.9
+        ],
+        "scale": 9.5
+      },
+      "CelestialThunder": {
+        "center": [
+          0,
+          1.95,
+          1.9
+        ],
+        "scale": 9.5
+      }
+    }
+  }
+]);
