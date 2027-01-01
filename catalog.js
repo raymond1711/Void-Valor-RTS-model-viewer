@@ -1579,141 +1579,139 @@ window.VV_CATALOG.push(...[
     "detailRefLabel": "Sunpetal Mystic-referentie"
   },
   {
-    "id": "solari-wildfire-bloom",
-    "name": "Wildfire Bloom",
-    "code": "Solari & Mycari · v1.0",
-    "faction": "Solari & Mycari",
-    "type": "Basisverdediging",
-    "category": "Stationaire gebouwen",
-    "groundClip": true,
-    "skeletal": true,
-    "rts": true,
-    "heightM": 2.275,
-    "viewCenter": [
-      0,
-      1.05,
-      0
-    ],
-    "viewScale": 3.1,
-    "viewPitch": 0.4,
-    "glb": "models/solari-wildfire-bloom.glb",
-    "blend": "models/solari-wildfire-bloom.blend",
-    "preview": "previews/solari-wildfire-bloom-preview.png",
-    "ref": "references/solari-wildfire-bloom.jpg",
-    "glbEncoding": "gzip",
-    "glbParts": [
-      "models/solari-wildfire-bloom.glb.gz"
-    ],
-    "blendParts": [
-      "models/solari-wildfire-bloom.blend.part01",
-      "models/solari-wildfire-bloom.blend.part02"
-    ],
-    "clipViews": {
-      "Shotgun": {
-        "center": [
-          0,
-          0.9,
-          2.7
-        ],
-        "scale": 6.2
-      },
-      "WildfireVolley": {
-        "center": [
-          0,
-          0.9,
-          2.7
-        ],
-        "scale": 6.2
-      },
-      "RapidBloom": {
-        "center": [
-          0,
-          0.9,
-          2.7
-        ],
-        "scale": 6.2
-      }
+  "id": "solari-wildfire-bloom",
+  "name": "Wildfire Bloom",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Basisverdediging",
+  "category": "Stationaire gebouwen",
+  "groundClip": true,
+  "skeletal": true,
+  "rts": true,
+  "heightM": 1.85,
+  "viewCenter": [
+    0,
+    0.79,
+    0
+  ],
+  "viewScale": 2.8,
+  "viewPitch": 0.43,
+  "glb": "models/solari-wildfire-bloom-v2.glb",
+  "blend": "models/solari-wildfire-bloom-v2.blend",
+  "preview": "previews/solari-wildfire-bloom-v2-preview.png",
+  "ref": "references/solari-wildfire-bloom.jpg",
+  "clipViews": {
+    "Shotgun": {
+      "center": [
+        0,
+        0.9,
+        2.7
+      ],
+      "scale": 6.2
+    },
+    "WildfireVolley": {
+      "center": [
+        0,
+        0.9,
+        2.7
+      ],
+      "scale": 6.2
+    },
+    "RapidBloom": {
+      "center": [
+        0,
+        0.9,
+        2.7
+      ],
+      "scale": 6.2
     }
   },
+  "glbEncoding": "gzip",
+  "glbParts": [
+    "models/solari-wildfire-bloom-v2.glb.gz"
+  ],
+  "blendParts": [
+    "models/solari-wildfire-bloom-v2.blend.part01",
+    "models/solari-wildfire-bloom-v2.blend.part02"
+  ]
+},
   {
-    "id": "solari-photosynthesis-network",
-    "name": "Photosynthesis Network · Beacon",
-    "code": "Solari & Mycari · v1.0",
-    "faction": "Solari & Mycari",
-    "type": "Netwerkverdediging",
-    "category": "Stationaire gebouwen",
-    "groundClip": true,
-    "skeletal": true,
-    "rts": true,
-    "heightM": 0.828,
-    "viewCenter": [
-      0,
-      0.4,
-      0
-    ],
-    "viewScale": 1.13,
-    "viewPitch": 0.48,
-    "glb": "models/solari-photosynthesis-network.glb",
-    "blend": "models/solari-photosynthesis-network.blend",
-    "preview": "previews/solari-photosynthesis-network-preview.png",
-    "ref": "references/solari-photosynthesis-network.jpg",
-    "clipViews": {
-      "NetworkThree": {
-        "center": [
-          0,
-          0.35,
-          0
-        ],
-        "scale": 7.8
-      },
-      "NetworkFour": {
-        "center": [
-          0,
-          0.35,
-          0
-        ],
-        "scale": 7.8
-      },
-      "PhotosyntheticOvergrowth": {
-        "center": [
-          0,
-          0.35,
-          0
-        ],
-        "scale": 7.8
-      }
+  "id": "solari-photosynthesis-network",
+  "name": "Photosynthesis Network · Beacon",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Netwerkverdediging",
+  "category": "Stationaire gebouwen",
+  "groundClip": true,
+  "skeletal": true,
+  "rts": true,
+  "heightM": 0.828,
+  "viewCenter": [
+    0,
+    0.4,
+    0
+  ],
+  "viewScale": 1.13,
+  "viewPitch": 0.5,
+  "glb": "models/solari-photosynthesis-network-v2.glb",
+  "blend": "models/solari-photosynthesis-network-v2.blend",
+  "preview": "previews/solari-photosynthesis-network-v2-preview.png",
+  "ref": "references/solari-photosynthesis-network.jpg",
+  "clipViews": {
+    "NetworkThree": {
+      "center": [
+        0,
+        0.35,
+        0
+      ],
+      "scale": 7.8
+    },
+    "NetworkFour": {
+      "center": [
+        0,
+        0.35,
+        0
+      ],
+      "scale": 7.8
+    },
+    "PhotosyntheticOvergrowth": {
+      "center": [
+        0,
+        0.35,
+        0
+      ],
+      "scale": 7.8
     }
-  },
-  {
-    "id": "solari-ritual-cavern",
-    "name": "Ritual Cavern",
-    "code": "Solari & Mycari · v1.0",
-    "faction": "Solari & Mycari",
-    "type": "Onderzoeksgebouw",
-    "category": "Stationaire gebouwen",
-    "groundClip": true,
-    "skeletal": true,
-    "rts": true,
-    "heightM": 3.84,
-    "viewCenter": [
-      0,
-      1.25,
-      1.0
-    ],
-    "viewScale": 8.0,
-    "viewPitch": 0.48,
-    "glb": "models/solari-ritual-cavern.glb",
-    "blend": "models/solari-ritual-cavern.blend",
-    "preview": "previews/solari-ritual-cavern-preview.png",
-    "ref": "references/solari-ritual-cavern.jpg",
-    "glbEncoding": "gzip",
-    "glbParts": [
-      "models/solari-ritual-cavern.glb.gz.part01",
-      "models/solari-ritual-cavern.glb.gz.part02"
-    ],
-    "blendParts": [
-      "models/solari-ritual-cavern.blend.part01",
-      "models/solari-ritual-cavern.blend.part02"
-    ]
   }
+},
+  {
+  "id": "solari-ritual-ground",
+  "name": "Ritual Ground",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Onderzoeksgebouw",
+  "category": "Stationaire gebouwen",
+  "groundClip": true,
+  "skeletal": true,
+  "rts": true,
+  "heightM": 2.23,
+  "viewCenter": [
+    0,
+    0.6,
+    1.0
+  ],
+  "viewScale": 7.6,
+  "viewPitch": 0.73,
+  "glb": "models/solari-ritual-ground.glb",
+  "blend": "models/solari-ritual-ground.blend",
+  "preview": "previews/solari-ritual-ground-preview.png",
+  "ref": "references/solari-ritual-ground.jpg",
+  "glbEncoding": "gzip",
+  "glbParts": [
+    "models/solari-ritual-ground.glb.gz"
+  ]
+}
 ]);
+
+
+window.VV_MODEL_ALIASES['solari-ritual-cavern']='solari-ritual-ground';

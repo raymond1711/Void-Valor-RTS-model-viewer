@@ -15,13 +15,13 @@ void main(){
 const FRAG=`#version 300 es
 precision highp float;
 in vec3 worldPos;in vec3 worldNormal;in vec2 uv;
-uniform sampler2D baseTex,normalTex;uniform vec4 baseColor;uniform vec3 emission;uniform float hasColor,hasNormal,normalScale,roughness,groundClip;
+uniform sampler2D baseTex,normalTex;uniform vec4 baseColor;uniform vec3 emission;uniform float hasColor,hasNormal,normalScale,roughness,groundClip,blendMode;
 out vec4 outColor;
 void main(){
  if(groundClip>.5 && worldPos.y<0.) discard;
  vec4 texel=texture(baseTex,uv);
  vec4 albedo=baseColor*mix(vec4(1.),vec4(pow(max(texel.rgb,vec3(0.)),vec3(2.2)),texel.a),hasColor);
- if(albedo.a<.12)discard;
+ if(albedo.a<(blendMode>.5?.003:.12))discard;
  vec3 N=normalize(worldNormal);
  if(!gl_FrontFacing)N=-N;
  if(hasNormal>.5){
@@ -64,14 +64,14 @@ function init(){
  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
  gl.useProgram(program);
  for(const a of ['position','normal','uv0','joints','weights'])attrs[a]=gl.getAttribLocation(program,a);
- for(const u of ['vp','bones[0]','baseTex','normalTex','baseColor','emission','hasColor','hasNormal','normalScale','roughness','groundClip'])uniforms[u]=gl.getUniformLocation(program,u);
+ for(const u of ['vp','bones[0]','baseTex','normalTex','baseColor','emission','hasColor','hasNormal','normalScale','roughness','groundClip','blendMode'])uniforms[u]=gl.getUniformLocation(program,u);
  gl.uniform1i(uniforms.baseTex,0);gl.uniform1i(uniforms.normalTex,1);
  white=tex1([255,255,255,255]);flatNormal=tex1([128,128,255,255]);gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.clearColor(0,0,0,0);
 }
 const dims={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16};
 const typed={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
 async function load(path,parts,encoding){
- const read=async p=>{const r=await fetch(p+'?v=0.26.0');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
+ const read=async p=>{const r=await fetch(p+'?v=0.26.1');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
  let file;if(parts?.length){const buffers=await Promise.all(parts.map(read));const bytes=new Uint8Array(buffers.reduce((sum,b)=>sum+b.byteLength,0));let at=0;for(const b of buffers){bytes.set(new Uint8Array(b),at);at+=b.byteLength}file=bytes.buffer}else file=await read(path);
  if(encoding==='gzip'){if(typeof DecompressionStream==='undefined')throw Error('Deze browser kan de gecomprimeerde GLB niet openen.');file=await new Response(new Blob([file]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()}
  const header=new DataView(file);
@@ -118,7 +118,7 @@ async function load(path,parts,encoding){
   }
   const ind=accessor(primitive.indices),ib=gl.createBuffer();buffers.push(ib);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ind.values,gl.STATIC_DRAW);
   const material=j.materials[primitive.material]||{},p=material.pbrMetallicRoughness||{},ext=material.extensions?.KHR_materials_emissive_strength?.emissiveStrength||1;
-  prims.push({vao,count:ind.a.count,type:ind.a.componentType,color:p.baseColorFactor||[1,1,1,1],tex:texData[p.baseColorTexture?.index],normal:texData[material.normalTexture?.index],normalScale:material.normalTexture?.scale??1,roughness:p.roughnessFactor??1,emission:(material.emissiveFactor||[0,0,0]).map(x=>x*ext)});
+  prims.push({blend:material.alphaMode==='BLEND'&&material.name==='Network • soft green haze',vao,count:ind.a.count,type:ind.a.componentType,color:p.baseColorFactor||[1,1,1,1],tex:texData[p.baseColorTexture?.index],normal:texData[material.normalTexture?.index],normalScale:material.normalTexture?.scale??1,roughness:p.roughnessFactor??1,emission:(material.emissiveFactor||[0,0,0]).map(x=>x*ext)});
   triangles+=ind.a.count/3;
  }
  gl.bindVertexArray(null);
@@ -168,10 +168,18 @@ function draw(){
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
  gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(program);
  gl.uniformMatrix4fv(uniforms.vp,false,camera());gl.uniformMatrix4fv(uniforms['bones[0]'],false,palette(time));gl.uniform1f(uniforms.groundClip,item?.groundClip?1:0);
- for(const p of model.prims){
+ gl.disable(gl.BLEND);gl.depthMask(true);
+ const renderPrimitive=p=>{
+  gl.uniform1f(uniforms.blendMode,p.blend?1:0);
   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,p.tex||white);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,p.normal||flatNormal);
   gl.uniform4fv(uniforms.baseColor,p.color);gl.uniform3fv(uniforms.emission,p.emission);gl.uniform1f(uniforms.hasColor,p.tex?1:0);gl.uniform1f(uniforms.hasNormal,p.normal?1:0);gl.uniform1f(uniforms.normalScale,p.normalScale);gl.uniform1f(uniforms.roughness,p.roughness);
   gl.bindVertexArray(p.vao);gl.drawElements(gl.TRIANGLES,p.count,p.type,0);
+ };
+ for(const p of model.prims)if(!p.blend)renderPrimitive(p);
+ if(model.prims.some(p=>p.blend)){
+  gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);
+  for(const p of model.prims)if(p.blend)renderPrimitive(p);
+  gl.depthMask(true);gl.disable(gl.BLEND);
  }
  gl.bindVertexArray(null);
 }
@@ -224,7 +232,7 @@ async function open(entry){
   status.textContent=model.triangles.toLocaleString('nl-NL')+' driehoeken · '+model.joints.length+' bones · '+model.clips.length+' animaties';
   $('info').textContent=entry.faction+' · '+entry.type+' · '+entry.heightM.toFixed(2)+' m · Blender-prototype · echte GLB-skeletanimaties';
   schedule();
- }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.26.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
+ }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.26.1';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
 }
 const pointers=new Map();
 function separation(){const [a,b]=[...pointers.values()];return a&&b?Math.hypot(a.x-b.x,a.y-b.y):0}
@@ -235,5 +243,6 @@ canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.0
 new ResizeObserver(()=>{if(active&&model)schedule()}).observe(canvas);
 window.VV_SKIN={get active(){return active},open,close,reset,view,zoom,rotate};
 })();
+
 
 
