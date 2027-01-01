@@ -71,7 +71,7 @@ function init(){
 const dims={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16};
 const typed={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
 async function load(path,parts,encoding){
- const read=async p=>{const r=await fetch(p+'?v=0.26.1');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
+ const read=async p=>{const r=await fetch(p+'?v=0.27.0');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
  let file;if(parts?.length){const buffers=await Promise.all(parts.map(read));const bytes=new Uint8Array(buffers.reduce((sum,b)=>sum+b.byteLength,0));let at=0;for(const b of buffers){bytes.set(new Uint8Array(b),at);at+=b.byteLength}file=bytes.buffer}else file=await read(path);
  if(encoding==='gzip'){if(typeof DecompressionStream==='undefined')throw Error('Deze browser kan de gecomprimeerde GLB niet openen.');file=await new Response(new Blob([file]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()}
  const header=new DataView(file);
@@ -108,7 +108,7 @@ async function load(path,parts,encoding){
  }
  const prims=[];let triangles=0;
  const attrNames={POSITION:'position',NORMAL:'normal',TEXCOORD_0:'uv0',JOINTS_0:'joints',WEIGHTS_0:'weights'};
- for(const primitive of j.meshes[mn.mesh].primitives){
+ for(const meshNode of j.nodes.filter(n=>n.mesh!==undefined&&n.skin===mn.skin)) for(const primitive of j.meshes[meshNode.mesh].primitives){
   if(primitive.mode!==undefined&&primitive.mode!==4)continue;
   const vao=gl.createVertexArray();vaos.push(vao);gl.bindVertexArray(vao);
   for(const [name,target] of Object.entries(attrNames)){
@@ -208,7 +208,7 @@ function controls(){
  clock=document.createElement('output');clock.style.cssText='font-size:12px;min-width:112px;color:var(--muted)';
  speedSelect=document.createElement('select');speedSelect.setAttribute('aria-label','Afspeelsnelheid');speedSelect.style.cssText='width:auto;margin:0';
  for(const s of [.25,.5,1,1.5,2]){const o=document.createElement('option');o.value=s;o.textContent=s+'×';speedSelect.append(o)}speedSelect.value='1';speedSelect.onchange=()=>{speed=Number(speedSelect.value)};
- box.append(label,clipSelect,playButton,restart,seek,clock,speedSelect);if(item.detailRef){const a=document.createElement('a');a.textContent=item.detailRefLabel||'Reclaimer-referentie';a.href=item.detailRef;a.className='action';a.target='_blank';a.rel='noopener';box.append(a)}setClip(clipSelect.value);setPlay(true);
+ box.append(label,clipSelect,playButton,restart,seek,clock,speedSelect);for(const prop of item.props||[]){const a=document.createElement('a');a.textContent=prop.label+' · GLB';a.href=prop.path;a.download='';a.className='action';box.append(a)}if(item.detailRef){const a=document.createElement('a');a.textContent=item.detailRefLabel||'Reclaimer-referentie';a.href=item.detailRef;a.className='action';a.target='_blank';a.rel='noopener';box.append(a)}setClip(clipSelect.value);setPlay(true);
 }
 function reset(){if(!active)return;yaw=.65;pitch=item?.viewPitch??.23;ortho=false;rts=false;base=framing().scale*2.18*Math.max(1,canvas.clientHeight/Math.max(1,canvas.clientWidth));dist=base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
 function view(v){if(!active||!model)return;const angles={iso:[.65,.23],front:[0,0],rear:[Math.PI,0],side:[-Math.PI/2,0],right:[Math.PI/2,0],top:[0,Math.PI/2-.0001],rts:[.6,.844]};if(!angles[v])return;[yaw,pitch]=angles[v];ortho=v!=='iso';rts=v==='rts';dist=rts?44:base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
@@ -232,7 +232,7 @@ async function open(entry){
   status.textContent=model.triangles.toLocaleString('nl-NL')+' driehoeken · '+model.joints.length+' bones · '+model.clips.length+' animaties';
   $('info').textContent=entry.faction+' · '+entry.type+' · '+entry.heightM.toFixed(2)+' m · Blender-prototype · echte GLB-skeletanimaties';
   schedule();
- }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.26.1';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
+ }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.27.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
 }
 const pointers=new Map();
 function separation(){const [a,b]=[...pointers.values()];return a&&b?Math.hypot(a.x-b.x,a.y-b.y):0}

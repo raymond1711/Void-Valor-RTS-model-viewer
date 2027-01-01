@@ -1715,3 +1715,239 @@ window.VV_CATALOG.push(...[
 
 
 window.VV_MODEL_ALIASES['solari-ritual-cavern']='solari-ritual-ground';
+
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-spark-runner",
+    "name": "Spark Runner",
+    "code": "Aetherion · Light Infantry v1.0",
+    "faction": "Aetherion",
+    "type": "Scout",
+    "category": "Light Infantry",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.72,
+    "viewCenter": [
+      0,
+      0.86,
+      0
+    ],
+    "viewScale": 2.2,
+    "viewPitch": 0.37,
+    "glb": "models/aetherion-spark-runner.glb",
+    "blend": "models/aetherion-spark-runner.blend",
+    "preview": "previews/aetherion-spark-runner.png",
+    "ref": "references/aetherion-spark-runner.jpg",
+    "glbParts": [
+      "models/aetherion-spark-runner.glb.gz.part01",
+      "models/aetherion-spark-runner.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-spark-runner.blend.part01",
+      "models/aetherion-spark-runner.blend.part02",
+      "models/aetherion-spark-runner.blend.part03"
+    ],
+    "clipViews": {
+      "Throw": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "TwinCrystals": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "LightningDash": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      }
+    },
+    "props": [
+      {
+        "label": "Crystal Dagger",
+        "path": "models/aetherion-crystal-dagger.glb"
+      }
+    ]
+  },
+  {
+    "id": "aetherion-frost-initiate",
+    "name": "Frost Initiate",
+    "code": "Aetherion · Light Infantry v1.0",
+    "faction": "Aetherion",
+    "type": "Basisinfanterie",
+    "category": "Light Infantry",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.68,
+    "viewCenter": [
+      0,
+      0.84,
+      0
+    ],
+    "viewScale": 2.2,
+    "viewPitch": 0.37,
+    "glb": "models/aetherion-frost-initiate.glb",
+    "blend": "models/aetherion-frost-initiate.blend",
+    "preview": "previews/aetherion-frost-initiate.jpg",
+    "ref": "references/aetherion-frost-initiate.jpg",
+    "glbParts": [
+      "models/aetherion-frost-initiate.glb.gz.part01",
+      "models/aetherion-frost-initiate.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-frost-initiate.blend.part01",
+      "models/aetherion-frost-initiate.blend.part02",
+      "models/aetherion-frost-initiate.blend.part03"
+    ],
+    "clipViews": {
+      "ThrowIce": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "ShatteringFrost": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "AbsoluteZero": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "GlacialReach": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "ChillingImpact": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      }
+    },
+    "props": [
+      {
+        "label": "Ice Shard",
+        "path": "models/aetherion-ice-shard.glb"
+      }
+    ]
+  },
+  {
+    "id": "aetherion-arcane-marksman",
+    "name": "Arcane Marksman",
+    "code": "Aetherion · Light Infantry v1.0",
+    "faction": "Aetherion",
+    "type": "Langeafstandsinfanterie",
+    "category": "Light Infantry",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.75,
+    "viewCenter": [
+      0,
+      0.875,
+      0
+    ],
+    "viewScale": 2.2,
+    "viewPitch": 0.37,
+    "glb": "models/aetherion-arcane-marksman.glb",
+    "blend": "models/aetherion-arcane-marksman.blend",
+    "preview": "previews/aetherion-arcane-marksman.jpg",
+    "ref": "references/aetherion-arcane-marksman.jpg",
+    "glbParts": [
+      "models/aetherion-arcane-marksman.glb.gz.part01",
+      "models/aetherion-arcane-marksman.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-arcane-marksman.blend.part01",
+      "models/aetherion-arcane-marksman.blend.part02",
+      "models/aetherion-arcane-marksman.blend.part03"
+    ],
+    "clipViews": {
+      "Shoot": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "ArcaneVolley": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "AstralPiercer": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "PiercingEssence": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      },
+      "ArcaneLongbow": {
+        "center": [
+          0,
+          0.8,
+          1.3
+        ],
+        "scale": 3
+      }
+    },
+    "props": [
+      {
+        "label": "Arcane Bow",
+        "path": "models/aetherion-arcane-bow.glb"
+      },
+      {
+        "label": "Arcane Longbow",
+        "path": "models/aetherion-arcane-longbow.glb"
+      },
+      {
+        "label": "Arcane Arrow",
+        "path": "models/aetherion-arcane-arrow.glb"
+      }
+    ]
+  }
+]);
