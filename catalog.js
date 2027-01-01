@@ -1951,3 +1951,310 @@ window.VV_CATALOG.push(...[
     ]
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-stormfury",
+    "name": "Stormfury",
+    "code": "Aetherion · Elemental Combat v1.0",
+    "faction": "Aetherion",
+    "type": "Gebiedsschade · bliksem",
+    "category": "Elemental Combat",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.8,
+    "viewCenter": [
+      0,
+      1.08,
+      0
+    ],
+    "viewScale": 2.8800000000000003,
+    "viewPitch": 0.4,
+    "glb": "models/aetherion-stormfury.glb",
+    "blend": "models/aetherion-stormfury.blend",
+    "preview": "previews/aetherion-stormfury.jpg",
+    "ref": "references/aetherion-stormfury.jpg",
+    "glbParts": [
+      "models/aetherion-stormfury.glb.gz.part01",
+      "models/aetherion-stormfury.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-stormfury.blend.part01",
+      "models/aetherion-stormfury.blend.part02",
+      "models/aetherion-stormfury.blend.part03"
+    ],
+    "clipViews": {
+      "LightningStrike": {
+        "center": [
+          0,
+          1.476,
+          1.494
+        ],
+        "scale": 5.22
+      },
+      "ThunderAmplification": {
+        "center": [
+          0,
+          1.476,
+          1.494
+        ],
+        "scale": 5.22
+      },
+      "ExpandingStorm": {
+        "center": [
+          0,
+          1.476,
+          1.494
+        ],
+        "scale": 5.22
+      },
+      "ChainLightning": {
+        "center": [
+          0,
+          1.476,
+          1.494
+        ],
+        "scale": 5.22
+      },
+      "TempestCataclysm": {
+        "center": [
+          0,
+          1.476,
+          1.494
+        ],
+        "scale": 5.22
+      }
+    }
+  },
+  {
+    "id": "aetherion-spellweaver-adept",
+    "name": "Spellweaver Adept",
+    "code": "Aetherion · Elemental Combat v1.0",
+    "faction": "Aetherion",
+    "type": "Zware melee",
+    "category": "Elemental Combat",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.45,
+    "viewCenter": [
+      0,
+      1.47,
+      0
+    ],
+    "viewScale": 3.9200000000000004,
+    "viewPitch": 0.4,
+    "glb": "models/aetherion-spellweaver-adept.glb",
+    "blend": "models/aetherion-spellweaver-adept.blend",
+    "preview": "previews/aetherion-spellweaver-adept.jpg",
+    "ref": "references/aetherion-spellweaver-adept.jpg",
+    "glbParts": [
+      "models/aetherion-spellweaver-adept.glb.gz.part01",
+      "models/aetherion-spellweaver-adept.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-spellweaver-adept.blend.part01",
+      "models/aetherion-spellweaver-adept.blend.part02",
+      "models/aetherion-spellweaver-adept.blend.part03"
+    ],
+    "clipViews": {
+      "HeavyMelee": {
+        "center": [
+          0,
+          1.3475000000000001,
+          0.49000000000000005
+        ],
+        "scale": 4.655
+      },
+      "RunicArmor": {
+        "center": [
+          0,
+          1.3475000000000001,
+          0.49000000000000005
+        ],
+        "scale": 4.655
+      },
+      "SeismicStrike": {
+        "center": [
+          0,
+          1.3475000000000001,
+          0.49000000000000005
+        ],
+        "scale": 4.655
+      },
+      "ArcaneBarrier": {
+        "center": [
+          0,
+          1.3475000000000001,
+          0.49000000000000005
+        ],
+        "scale": 4.655
+      },
+      "TitansWrath": {
+        "center": [
+          0,
+          1.3475000000000001,
+          0.49000000000000005
+        ],
+        "scale": 4.655
+      }
+    }
+  },
+  {
+    "id": "aetherion-ignifer",
+    "name": "Ignifer",
+    "code": "Aetherion · Elemental Combat v1.0",
+    "faction": "Aetherion",
+    "type": "Elementaire magiër",
+    "category": "Elemental Combat",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.89,
+    "viewCenter": [
+      0,
+      1.134,
+      0
+    ],
+    "viewScale": 3.024,
+    "viewPitch": 0.4,
+    "glb": "models/aetherion-ignifer.glb",
+    "blend": "models/aetherion-ignifer.blend",
+    "preview": "previews/aetherion-ignifer.jpg",
+    "ref": "references/aetherion-ignifer.jpg",
+    "glbParts": [
+      "models/aetherion-ignifer.glb.gz.part01",
+      "models/aetherion-ignifer.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-ignifer.blend.part01",
+      "models/aetherion-ignifer.blend.part02",
+      "models/aetherion-ignifer.blend.part03"
+    ],
+    "clipViews": {
+      "FireCast": {
+        "center": [
+          0,
+          1.5497999999999998,
+          1.5686999999999998
+        ],
+        "scale": 5.481
+      },
+      "StormCast": {
+        "center": [
+          0,
+          1.5497999999999998,
+          1.5686999999999998
+        ],
+        "scale": 5.481
+      },
+      "EternalFlame": {
+        "center": [
+          0,
+          1.5497999999999998,
+          1.5686999999999998
+        ],
+        "scale": 5.481
+      },
+      "StormConvergence": {
+        "center": [
+          0,
+          1.5497999999999998,
+          1.5686999999999998
+        ],
+        "scale": 5.481
+      },
+      "ElementalFusion": {
+        "center": [
+          0,
+          1.5497999999999998,
+          1.5686999999999998
+        ],
+        "scale": 5.481
+      },
+      "ElementalApocalypse": {
+        "center": [
+          0,
+          1.5497999999999998,
+          1.5686999999999998
+        ],
+        "scale": 5.481
+      }
+    }
+  },
+  {
+    "id": "aetherion-tide-guardian",
+    "name": "Tide Guardian",
+    "code": "Aetherion · Elemental Combat v1.0",
+    "faction": "Aetherion",
+    "type": "Watermagiër",
+    "category": "Elemental Combat",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.96,
+    "viewCenter": [
+      0,
+      1.176,
+      0
+    ],
+    "viewScale": 3.136,
+    "viewPitch": 0.4,
+    "glb": "models/aetherion-tide-guardian.glb",
+    "blend": "models/aetherion-tide-guardian.blend",
+    "preview": "previews/aetherion-tide-guardian.jpg",
+    "ref": "references/aetherion-tide-guardian.jpg",
+    "glbParts": [
+      "models/aetherion-tide-guardian.glb.gz.part01",
+      "models/aetherion-tide-guardian.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-tide-guardian.blend.part01",
+      "models/aetherion-tide-guardian.blend.part02",
+      "models/aetherion-tide-guardian.blend.part03"
+    ],
+    "clipViews": {
+      "WaterBurst": {
+        "center": [
+          0,
+          1.6072,
+          1.6267999999999998
+        ],
+        "scale": 5.684
+      },
+      "HighPressure": {
+        "center": [
+          0,
+          1.6072,
+          1.6267999999999998
+        ],
+        "scale": 5.684
+      },
+      "TidalReach": {
+        "center": [
+          0,
+          1.6072,
+          1.6267999999999998
+        ],
+        "scale": 5.684
+      },
+      "CrushingCurrent": {
+        "center": [
+          0,
+          1.6072,
+          1.6267999999999998
+        ],
+        "scale": 5.684
+      },
+      "TidalSurge": {
+        "center": [
+          0,
+          1.6072,
+          1.6267999999999998
+        ],
+        "scale": 5.684
+      }
+    }
+  }
+]);

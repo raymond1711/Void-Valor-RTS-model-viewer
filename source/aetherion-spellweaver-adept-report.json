@@ -1,0 +1,28 @@
+{
+  "unit": "spellweaver-adept",
+  "height_m": 2.45,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "HeavyMelee",
+    "RunicArmor",
+    "SeismicStrike",
+    "ArcaneBarrier",
+    "TitansWrath",
+    "Death",
+    "Level_1",
+    "Level_2",
+    "Level_3",
+    "Level_4",
+    "Level_5"
+  ],
+  "bones": 29,
+  "vertices": 31456,
+  "objects": [
+    "Spellweaver Adept \u2022 body",
+    "Spellweaver Adept \u2022 staff",
+    "Spellbook",
+    "Preview VFX \u2022 not gameplay"
+  ]
+}

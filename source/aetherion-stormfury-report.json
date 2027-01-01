@@ -1,0 +1,26 @@
+{
+  "unit": "stormfury",
+  "height_m": 1.8,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "LightningStrike",
+    "ThunderAmplification",
+    "ExpandingStorm",
+    "ChainLightning",
+    "TempestCataclysm",
+    "Death",
+    "Level_1",
+    "Level_2",
+    "Level_3",
+    "Level_4",
+    "Level_5"
+  ],
+  "bones": 29,
+  "vertices": 41567,
+  "objects": [
+    "Stormfury \u2022 body",
+    "Preview VFX \u2022 not gameplay"
+  ]
+}

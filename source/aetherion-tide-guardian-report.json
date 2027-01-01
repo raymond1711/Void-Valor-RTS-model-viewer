@@ -1,0 +1,27 @@
+{
+  "unit": "tide-guardian",
+  "height_m": 1.96,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "WaterBurst",
+    "HighPressure",
+    "TidalReach",
+    "CrushingCurrent",
+    "TidalSurge",
+    "Death",
+    "Level_1",
+    "Level_2",
+    "Level_3",
+    "Level_4",
+    "Level_5"
+  ],
+  "bones": 29,
+  "vertices": 49953,
+  "objects": [
+    "Tide Guardian \u2022 body",
+    "Tide Guardian \u2022 staff",
+    "Preview VFX \u2022 not gameplay"
+  ]
+}

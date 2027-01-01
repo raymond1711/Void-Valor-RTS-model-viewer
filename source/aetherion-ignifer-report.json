@@ -1,0 +1,28 @@
+{
+  "unit": "ignifer",
+  "height_m": 1.89,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "FireCast",
+    "StormCast",
+    "EternalFlame",
+    "StormConvergence",
+    "ElementalFusion",
+    "ElementalApocalypse",
+    "Death",
+    "Level_1",
+    "Level_2",
+    "Level_3",
+    "Level_4",
+    "Level_5"
+  ],
+  "bones": 29,
+  "vertices": 50661,
+  "objects": [
+    "Ignifer \u2022 body",
+    "Ignifer \u2022 staff",
+    "Preview VFX \u2022 not gameplay"
+  ]
+}
