@@ -789,6 +789,25 @@ window.VV_CATALOG.push(...[
     "techManifest": "tech/nexari-infrastructure-manifest.json"
   },
   {
+    "id": "nexari-nexus-sub-core",
+    "name": "Nexari Nexus Sub-Core",
+    "code": "Infrastructure \u00b7 v1.0",
+    "faction": "Nexari",
+    "type": "Uitbreidingsgebouw",
+    "ref": "previews/nexari-nexus-sub-core-preview.png",
+    "glb": "models/nexari-nexus-sub-core.glb",
+    "blend": "models/nexari-nexus-sub-core.blend",
+    "mesh": "models/nexari-nexus-sub-core.js",
+    "articulation": true,
+    "nexariInfra": true,
+    "subCore": true,
+    "defense": false,
+    "production": false,
+    "fallbackViews": true,
+    "rts": true,
+    "runtimeScale": 1
+  },
+  {
     "id": "nexari-research-nexus",
     "name": "Nexari Research Nexus",
     "code": "Infrastructure · v0.1.0",
