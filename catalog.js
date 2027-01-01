@@ -1227,51 +1227,52 @@ window.VV_CATALOG.push(...[
     }
   },
   {
-    "id": "solari-ember-swarm",
-    "name": "Ember Swarm",
-    "code": "Solari & Mycari · v1.0",
-    "faction": "Solari & Mycari",
-    "type": "Anti-air zwerm",
-    "ref": "references/solari-ember-swarm.jpg",
-    "glb": "models/solari-ember-swarm.glb",
-    "blend": "models/solari-ember-swarm.blend",
-    "preview": "previews/solari-ember-swarm-preview.png",
-    "skeletal": true,
-    "heightM": 1.148,
-    "rts": true,
-    "viewCenter": [
-      0,
-      1.4,
-      0
-    ],
-    "viewScale": 2.15,
-    "clipViews": {
-      "Attack": {
-        "center": [
-          0,
-          1.4,
-          0.55
-        ],
-        "scale": 2.55
-      },
-      "BurningWings": {
-        "center": [
-          0,
-          1.4,
-          0.55
-        ],
-        "scale": 2.55
-      },
-      "EmberVortex": {
-        "center": [
-          0,
-          1.4,
-          0.55
-        ],
-        "scale": 2.55
-      }
+  "id": "solari-ember-swarm",
+  "name": "Ember Swarm",
+  "code": "Solari & Mycari · v1.0",
+  "faction": "Solari & Mycari",
+  "type": "Anti-air zwerm",
+  "ref": "references/solari-ember-swarm.jpg",
+  "glb": "models/solari-ember-swarm.glb",
+  "blend": "models/solari-ember-swarm.blend",
+  "preview": "previews/solari-ember-swarm-preview.png",
+  "skeletal": true,
+  "heightM": 1.148,
+  "rts": true,
+  "viewCenter": [
+    0,
+    1.4,
+    0
+  ],
+  "viewScale": 2.15,
+  "clipViews": {
+    "Attack": {
+      "center": [
+        0,
+        1.4,
+        0.55
+      ],
+      "scale": 2.55
+    },
+    "BurningWings": {
+      "center": [
+        0,
+        1.4,
+        0.55
+      ],
+      "scale": 2.55
+    },
+    "EmberVortex": {
+      "center": [
+        0,
+        1.4,
+        0.55
+      ],
+      "scale": 2.55
     }
   },
+  "category": "Luchtmacht"
+},
   {
   "id": "solari-thornwing",
   "name": "Thornwing",
@@ -1373,7 +1374,8 @@ window.VV_CATALOG.push(...[
       "scale": 5.25
     }
   },
-  "glbEncoding": "gzip"
+  "glbEncoding": "gzip",
+  "category": "Luchtmacht"
 }
 ]);
 
@@ -1382,118 +1384,336 @@ window.VV_CATALOG.push(...[
 // Solari & Mycari — living infrastructure, tree and economic network.
 window.VV_CATALOG.push(...[
   {
-    "id": "solari-tree-of-life",
-    "name": "Tree of Life",
+  "id": "solari-tree-of-life",
+  "name": "Tree of Life",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Hoofdgebouw",
+  "glb": "models/solari-tree-of-life-v2.glb",
+  "blend": "models/solari-tree-of-life-v2.blend",
+  "preview": "previews/solari-tree-of-life-v2-preview.png",
+  "ref": "references/solari-tree-of-life.jpg",
+  "heightM": 8.837,
+  "skeletal": true,
+  "rts": true,
+  "viewCenter": [
+    0,
+    4,
+    0
+  ],
+  "viewScale": 10,
+  "viewPitch": 0.33,
+  "glbEncoding": "gzip",
+  "glbParts": [
+    "models/solari-tree-of-life-v2.glb.gz.part01",
+    "models/solari-tree-of-life-v2.glb.gz.part02"
+  ],
+  "blendParts": [
+    "models/solari-tree-of-life-v2.blend.part01",
+    "models/solari-tree-of-life-v2.blend.part02",
+    "models/solari-tree-of-life-v2.blend.part03"
+  ],
+  "category": "Stationaire gebouwen",
+  "groundClip": true
+},
+  {
+  "id": "solari-child-of-the-tree",
+  "name": "Child of the Tree",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Uitbreidingsgebouw",
+  "glb": "models/solari-child-of-the-tree-v2.glb",
+  "blend": "models/solari-child-of-the-tree-v2.blend",
+  "preview": "previews/solari-child-of-the-tree-v2-preview.png",
+  "ref": "references/solari-child-of-the-tree.jpg",
+  "heightM": 5.33,
+  "skeletal": true,
+  "rts": true,
+  "viewCenter": [
+    0,
+    2.5,
+    0
+  ],
+  "viewScale": 6.1,
+  "viewPitch": 0.37,
+  "glbEncoding": "gzip",
+  "glbParts": [
+    "models/solari-child-of-the-tree-v2.glb.gz.part01",
+    "models/solari-child-of-the-tree-v2.glb.gz.part02"
+  ],
+  "blendParts": [
+    "models/solari-child-of-the-tree-v2.blend.part01",
+    "models/solari-child-of-the-tree-v2.blend.part02",
+    "models/solari-child-of-the-tree-v2.blend.part03"
+  ],
+  "category": "Stationaire gebouwen",
+  "groundClip": true
+},
+  {
+  "id": "solari-exposed-root",
+  "name": "Exposed Root",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Worteluitbreiding",
+  "glb": "models/solari-exposed-root-v2.glb",
+  "blend": "models/solari-exposed-root-v2.blend",
+  "preview": "previews/solari-exposed-root-v2-preview.png",
+  "ref": "references/solari-exposed-root.jpg",
+  "heightM": 1.839,
+  "skeletal": true,
+  "rts": true,
+  "viewCenter": [
+    0,
+    0.67,
+    0
+  ],
+  "viewScale": 4.6,
+  "viewPitch": 0.56,
+  "category": "Stationaire gebouwen",
+  "groundClip": true
+},
+  {
+  "id": "solari-earth-altar",
+  "name": "Earth Altar · Verdant Reclaimers",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Creditproductie",
+  "glb": "models/solari-earth-altar-v2.glb",
+  "blend": "models/solari-earth-altar-v2.blend",
+  "preview": "previews/solari-earth-altar-v2-preview.png",
+  "ref": "references/solari-earth-altar.jpg",
+  "heightM": 1.688,
+  "skeletal": true,
+  "rts": true,
+  "viewCenter": [
+    0,
+    0.45,
+    0
+  ],
+  "viewScale": 6.8,
+  "viewPitch": 0.78,
+  "detailRef": "references/solari-verdant-reclaimer.jpg",
+  "glbEncoding": "gzip",
+  "glbParts": [
+    "models/solari-earth-altar-v2.glb.gz.part01",
+    "models/solari-earth-altar-v2.glb.gz.part02"
+  ],
+  "blendParts": [
+    "models/solari-earth-altar-v2.blend.part01",
+    "models/solari-earth-altar-v2.blend.part02",
+    "models/solari-earth-altar-v2.blend.part03"
+  ],
+  "category": "Stationaire gebouwen",
+  "groundClip": true
+}
+]);
+
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "solari-flame-pit",
+    "name": "Flame Pit",
     "code": "Solari & Mycari · v1.0",
     "faction": "Solari & Mycari",
-    "type": "Hoofdgebouw",
-    "glb": "models/solari-tree-of-life.glb",
-    "blend": "models/solari-tree-of-life.blend",
-    "preview": "previews/solari-tree-of-life-preview.png",
-    "ref": "references/solari-tree-of-life.jpg",
+    "type": "Productiegebouw",
+    "category": "Stationaire gebouwen",
+    "groundClip": true,
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.15,
+    "viewCenter": [
+      0,
+      0.75,
+      0
+    ],
+    "viewScale": 6.9,
+    "viewPitch": 0.61,
+    "glb": "models/solari-flame-pit.glb",
+    "blend": "models/solari-flame-pit.blend",
+    "preview": "previews/solari-flame-pit-preview.png",
+    "ref": "references/solari-flame-pit.jpg",
     "glbEncoding": "gzip",
     "glbParts": [
-      "models/solari-tree-of-life.glb.gz.part01",
-      "models/solari-tree-of-life.glb.gz.part02"
+      "models/solari-flame-pit.glb.gz"
     ],
     "blendParts": [
-      "models/solari-tree-of-life.blend.part01",
-      "models/solari-tree-of-life.blend.part02",
-      "models/solari-tree-of-life.blend.part03"
+      "models/solari-flame-pit.blend.part01",
+      "models/solari-flame-pit.blend.part02"
     ],
-    "heightM": 9.491,
-    "skeletal": true,
-    "rts": true,
-    "viewCenter": [
-      0,
-      4,
-      0
-    ],
-    "viewScale": 10,
-    "viewPitch": 0.33
+    "detailRef": "references/solari-sunpetal-mystic.jpg",
+    "detailRefLabel": "Sunpetal Mystic-referentie"
   },
   {
-    "id": "solari-child-of-the-tree",
-    "name": "Child of the Tree",
+    "id": "solari-genesis-grove",
+    "name": "Genesis Grove",
     "code": "Solari & Mycari · v1.0",
     "faction": "Solari & Mycari",
-    "type": "Uitbreidingsgebouw",
-    "glb": "models/solari-child-of-the-tree.glb",
-    "blend": "models/solari-child-of-the-tree.blend",
-    "preview": "previews/solari-child-of-the-tree-preview.png",
-    "ref": "references/solari-child-of-the-tree.jpg",
+    "type": "Productiegebouw",
+    "category": "Stationaire gebouwen",
+    "groundClip": true,
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.755,
+    "viewCenter": [
+      0,
+      1.0,
+      0
+    ],
+    "viewScale": 7.1,
+    "viewPitch": 0.61,
+    "glb": "models/solari-genesis-grove.glb",
+    "blend": "models/solari-genesis-grove.blend",
+    "preview": "previews/solari-genesis-grove-preview.png",
+    "ref": "references/solari-genesis-grove.jpg",
     "glbEncoding": "gzip",
     "glbParts": [
-      "models/solari-child-of-the-tree.glb.gz.part01",
-      "models/solari-child-of-the-tree.glb.gz.part02"
+      "models/solari-genesis-grove.glb.gz.part01",
+      "models/solari-genesis-grove.glb.gz.part02"
     ],
     "blendParts": [
-      "models/solari-child-of-the-tree.blend.part01",
-      "models/solari-child-of-the-tree.blend.part02",
-      "models/solari-child-of-the-tree.blend.part03"
+      "models/solari-genesis-grove.blend.part01",
+      "models/solari-genesis-grove.blend.part02",
+      "models/solari-genesis-grove.blend.part03"
     ],
-    "heightM": 5.703,
-    "skeletal": true,
-    "rts": true,
-    "viewCenter": [
-      0,
-      2.5,
-      0
-    ],
-    "viewScale": 6.1,
-    "viewPitch": 0.37
+    "detailRef": "references/solari-sunpetal-mystic.jpg",
+    "detailRefLabel": "Sunpetal Mystic-referentie"
   },
   {
-    "id": "solari-exposed-root",
-    "name": "Exposed Root",
+    "id": "solari-wildfire-bloom",
+    "name": "Wildfire Bloom",
     "code": "Solari & Mycari · v1.0",
     "faction": "Solari & Mycari",
-    "type": "Worteluitbreiding",
-    "glb": "models/solari-exposed-root.glb",
-    "blend": "models/solari-exposed-root.blend",
-    "preview": "previews/solari-exposed-root-preview.png",
-    "ref": "references/solari-exposed-root.jpg",
-    "heightM": 1.95,
+    "type": "Basisverdediging",
+    "category": "Stationaire gebouwen",
+    "groundClip": true,
     "skeletal": true,
     "rts": true,
+    "heightM": 2.275,
     "viewCenter": [
       0,
-      0.67,
+      1.05,
       0
     ],
-    "viewScale": 4.6,
-    "viewPitch": 0.56
-  },
-  {
-    "id": "solari-earth-altar",
-    "name": "Earth Altar · Verdant Reclaimers",
-    "code": "Solari & Mycari · v1.0",
-    "faction": "Solari & Mycari",
-    "type": "Creditproductie",
-    "glb": "models/solari-earth-altar.glb",
-    "blend": "models/solari-earth-altar.blend",
-    "preview": "previews/solari-earth-altar-preview.png",
-    "ref": "references/solari-earth-altar.jpg",
+    "viewScale": 3.1,
+    "viewPitch": 0.4,
+    "glb": "models/solari-wildfire-bloom.glb",
+    "blend": "models/solari-wildfire-bloom.blend",
+    "preview": "previews/solari-wildfire-bloom-preview.png",
+    "ref": "references/solari-wildfire-bloom.jpg",
     "glbEncoding": "gzip",
     "glbParts": [
-      "models/solari-earth-altar.glb.gz.part01",
-      "models/solari-earth-altar.glb.gz.part02"
+      "models/solari-wildfire-bloom.glb.gz"
     ],
     "blendParts": [
-      "models/solari-earth-altar.blend.part01",
-      "models/solari-earth-altar.blend.part02",
-      "models/solari-earth-altar.blend.part03"
+      "models/solari-wildfire-bloom.blend.part01",
+      "models/solari-wildfire-bloom.blend.part02"
     ],
-    "heightM": 2.038,
+    "clipViews": {
+      "Shotgun": {
+        "center": [
+          0,
+          0.9,
+          2.7
+        ],
+        "scale": 6.2
+      },
+      "WildfireVolley": {
+        "center": [
+          0,
+          0.9,
+          2.7
+        ],
+        "scale": 6.2
+      },
+      "RapidBloom": {
+        "center": [
+          0,
+          0.9,
+          2.7
+        ],
+        "scale": 6.2
+      }
+    }
+  },
+  {
+    "id": "solari-photosynthesis-network",
+    "name": "Photosynthesis Network · Beacon",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Netwerkverdediging",
+    "category": "Stationaire gebouwen",
+    "groundClip": true,
     "skeletal": true,
     "rts": true,
+    "heightM": 0.828,
     "viewCenter": [
       0,
-      0.45,
+      0.4,
       0
     ],
-    "viewScale": 6.8,
-    "viewPitch": 0.78,
-    "detailRef": "references/solari-verdant-reclaimer.jpg"
+    "viewScale": 1.13,
+    "viewPitch": 0.48,
+    "glb": "models/solari-photosynthesis-network.glb",
+    "blend": "models/solari-photosynthesis-network.blend",
+    "preview": "previews/solari-photosynthesis-network-preview.png",
+    "ref": "references/solari-photosynthesis-network.jpg",
+    "clipViews": {
+      "NetworkThree": {
+        "center": [
+          0,
+          0.35,
+          0
+        ],
+        "scale": 7.8
+      },
+      "NetworkFour": {
+        "center": [
+          0,
+          0.35,
+          0
+        ],
+        "scale": 7.8
+      },
+      "PhotosyntheticOvergrowth": {
+        "center": [
+          0,
+          0.35,
+          0
+        ],
+        "scale": 7.8
+      }
+    }
+  },
+  {
+    "id": "solari-ritual-cavern",
+    "name": "Ritual Cavern",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Onderzoeksgebouw",
+    "category": "Stationaire gebouwen",
+    "groundClip": true,
+    "skeletal": true,
+    "rts": true,
+    "heightM": 3.84,
+    "viewCenter": [
+      0,
+      1.25,
+      1.0
+    ],
+    "viewScale": 8.0,
+    "viewPitch": 0.48,
+    "glb": "models/solari-ritual-cavern.glb",
+    "blend": "models/solari-ritual-cavern.blend",
+    "preview": "previews/solari-ritual-cavern-preview.png",
+    "ref": "references/solari-ritual-cavern.jpg",
+    "glbEncoding": "gzip",
+    "glbParts": [
+      "models/solari-ritual-cavern.glb.gz.part01",
+      "models/solari-ritual-cavern.glb.gz.part02"
+    ],
+    "blendParts": [
+      "models/solari-ritual-cavern.blend.part01",
+      "models/solari-ritual-cavern.blend.part02"
+    ]
   }
 ]);
