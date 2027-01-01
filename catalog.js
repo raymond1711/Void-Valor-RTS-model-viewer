@@ -1865,7 +1865,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "aetherion-arcane-marksman",
     "name": "Arcane Marksman",
-    "code": "Aetherion · Light Infantry v1.0",
+    "code": "Aetherion · Light Infantry v1.1",
     "faction": "Aetherion",
     "type": "Langeafstandsinfanterie",
     "category": "Light Infantry",
@@ -1879,19 +1879,19 @@ window.VV_CATALOG.push(...[
     ],
     "viewScale": 2.2,
     "viewPitch": 0.37,
-    "glb": "models/aetherion-arcane-marksman.glb",
-    "blend": "models/aetherion-arcane-marksman.blend",
-    "preview": "previews/aetherion-arcane-marksman.jpg",
+    "glb": "models/aetherion-arcane-marksman-v2.glb",
+    "blend": "models/aetherion-arcane-marksman-v2.blend",
+    "preview": "previews/aetherion-arcane-marksman-v2.jpg",
     "ref": "references/aetherion-arcane-marksman.jpg",
     "glbParts": [
-      "models/aetherion-arcane-marksman.glb.gz.part01",
-      "models/aetherion-arcane-marksman.glb.gz.part02"
+      "models/aetherion-arcane-marksman-v2.glb.gz.part01",
+      "models/aetherion-arcane-marksman-v2.glb.gz.part02"
     ],
     "glbEncoding": "gzip",
     "blendParts": [
-      "models/aetherion-arcane-marksman.blend.part01",
-      "models/aetherion-arcane-marksman.blend.part02",
-      "models/aetherion-arcane-marksman.blend.part03"
+      "models/aetherion-arcane-marksman-v2.blend.part01",
+      "models/aetherion-arcane-marksman-v2.blend.part02",
+      "models/aetherion-arcane-marksman-v2.blend.part03"
     ],
     "clipViews": {
       "Shoot": {
@@ -2256,5 +2256,181 @@ window.VV_CATALOG.push(...[
         "scale": 5.684
       }
     }
+  }
+]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-seraphael",
+    "name": "Seraphael",
+    "type": "Hybride grond / lucht",
+    "heightM": 2.1,
+    "viewCenter": [
+      0,
+      1.3,
+      0
+    ],
+    "viewScale": 4.5,
+    "viewPitch": 0.28,
+    "clipViews": {
+      "Takeoff": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      },
+      "Fly": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      },
+      "Land": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      },
+      "AirAttackGround": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      },
+      "AirAttackAir": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      },
+      "EmpoweredWings": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      },
+      "CelestialJudgmentAir": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 5.7
+      }
+    },
+    "code": "Aetherion · Aerial Combat v1.0",
+    "faction": "Aetherion",
+    "category": "Aerial Combat",
+    "skeletal": true,
+    "rts": true,
+    "glb": "models/aetherion-seraphael.glb",
+    "blend": "models/aetherion-seraphael.blend",
+    "preview": "previews/aetherion-seraphael.svg",
+    "ref": "previews/aetherion-seraphael.svg",
+    "glbParts": [
+      "models/aetherion-seraphael.glb.gz.part01",
+      "models/aetherion-seraphael.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-seraphael.blend.part01",
+      "models/aetherion-seraphael.blend.part02",
+      "models/aetherion-seraphael.blend.part03",
+      "models/aetherion-seraphael.blend.part04"
+    ]
+  },
+  {
+    "id": "aetherion-storm-dragon",
+    "name": "Storm Dragon",
+    "type": "Zware vliegende gevechtsunit",
+    "heightM": 3.2,
+    "viewCenter": [
+      0,
+      2.25,
+      0
+    ],
+    "viewScale": 7.8,
+    "viewPitch": 0.5,
+    "clipViews": {
+      "AirAttackGround": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 9.2
+      },
+      "AirAttackAir": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 9.2
+      },
+      "AttackBuilding": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 9.2
+      },
+      "ThunderBreath": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 9.2
+      },
+      "ForkedLightning": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 9.2
+      },
+      "EyeOfTheStorm": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 9.2
+      }
+    },
+    "code": "Aetherion · Aerial Combat v1.0",
+    "faction": "Aetherion",
+    "category": "Aerial Combat",
+    "skeletal": true,
+    "rts": true,
+    "glb": "models/aetherion-storm-dragon.glb",
+    "blend": "models/aetherion-storm-dragon.blend",
+    "preview": "previews/aetherion-storm-dragon.svg",
+    "ref": "previews/aetherion-storm-dragon.svg",
+    "glbParts": [
+      "models/aetherion-storm-dragon.glb.gz.part01",
+      "models/aetherion-storm-dragon.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-storm-dragon.blend.part01",
+      "models/aetherion-storm-dragon.blend.part02",
+      "models/aetherion-storm-dragon.blend.part03"
+    ]
   }
 ]);
