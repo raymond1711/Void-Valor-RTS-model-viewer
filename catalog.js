@@ -993,3 +993,64 @@ window.VV_CATALOG.push({
   "atlasPath": "models/nexari-warframe-painted-atlas.jpg",
   "painted": true
 });
+
+
+// Solari & Mycari — first rigged worker and infantry models.
+window.VV_CATALOG.push(...[
+  {
+    "id": "solari-mycari-worker-female",
+    "name": "Mycari Worker — vrouw",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Worker",
+    "ref": "references/solari-mycari-worker-female.jpg",
+    "glb": "models/solari-mycari-worker-female.glb",
+    "blend": "models/solari-mycari-worker-female.blend",
+    "preview": "previews/solari-mycari-worker-female-preview.png",
+    "skeletal": true,
+    "heightM": 1.012,
+    "rts": true
+  },
+  {
+    "id": "solari-mycari-worker-male",
+    "name": "Mycari Worker — man",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Worker",
+    "ref": "references/solari-mycari-worker-male.jpg",
+    "glb": "models/solari-mycari-worker-male.glb",
+    "blend": "models/solari-mycari-worker-male.blend",
+    "preview": "previews/solari-mycari-worker-male-preview.png",
+    "skeletal": true,
+    "heightM": 0.937,
+    "rts": true
+  },
+  {
+    "id": "solari-ember-scout",
+    "name": "Ember Scout",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Infanterie",
+    "ref": "references/solari-ember-scout.jpg",
+    "glb": "models/solari-ember-scout.glb",
+    "blend": "models/solari-ember-scout.blend",
+    "preview": "previews/solari-ember-scout-preview.png",
+    "skeletal": true,
+    "heightM": 1.649,
+    "rts": true
+  },
+  {
+    "id": "solari-vilethorn",
+    "name": "Vilethorn",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Infanterie",
+    "ref": "references/solari-vilethorn.jpg",
+    "glb": "models/solari-vilethorn.glb",
+    "blend": "models/solari-vilethorn.blend",
+    "preview": "previews/solari-vilethorn-preview.png",
+    "skeletal": true,
+    "heightM": 1.789,
+    "rts": true
+  }
+]);
