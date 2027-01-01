@@ -1054,3 +1054,64 @@ window.VV_CATALOG.push(...[
     "rts": true
   }
 ]);
+
+
+// Solari & Mycari — second rigged combat batch.
+window.VV_CATALOG.push(...[
+  {
+    "id": "solari-zyraath",
+    "name": "Zyraath",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Infanterie",
+    "ref": "references/solari-zyraath.jpg",
+    "glb": "models/solari-zyraath.glb",
+    "blend": "models/solari-zyraath.blend",
+    "preview": "previews/solari-zyraath-preview.png",
+    "skeletal": true,
+    "heightM": 2.207,
+    "rts": true
+  },
+  {
+    "id": "solari-cinder-acolyte",
+    "name": "Cinder Acolyte",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Infanterie",
+    "ref": "references/solari-cinder-acolyte.jpg",
+    "glb": "models/solari-cinder-acolyte.glb",
+    "blend": "models/solari-cinder-acolyte.blend",
+    "preview": "previews/solari-cinder-acolyte-preview.png",
+    "skeletal": true,
+    "heightM": 1.771,
+    "rts": true
+  },
+  {
+    "id": "solari-sunflare-elemental",
+    "name": "Sunflare Elemental",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Infanterie",
+    "ref": "references/solari-sunflare-elemental.jpg",
+    "glb": "models/solari-sunflare-elemental.glb",
+    "blend": "models/solari-sunflare-elemental.blend",
+    "preview": "previews/solari-sunflare-elemental-preview.png",
+    "skeletal": true,
+    "heightM": 1.997,
+    "rts": true
+  },
+  {
+    "id": "solari-blazewood-behemoth",
+    "name": "Blazewood Behemoth",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Zware gevechtsunit",
+    "ref": "references/solari-blazewood-behemoth.jpg",
+    "glb": "models/solari-blazewood-behemoth.glb",
+    "blend": "models/solari-blazewood-behemoth.blend",
+    "preview": "previews/solari-blazewood-behemoth-preview.png",
+    "skeletal": true,
+    "heightM": 2.916,
+    "rts": true
+  }
+]);

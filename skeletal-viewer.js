@@ -70,7 +70,7 @@ function init(){
 const dims={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16};
 const typed={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
 async function load(path){
- const response=await fetch(path+'?v=0.22.0');if(!response.ok)throw Error('GLB niet gevonden ('+response.status+')');
+ const response=await fetch(path+'?v=0.23.0');if(!response.ok)throw Error('GLB niet gevonden ('+response.status+')');
  const file=await response.arrayBuffer(),header=new DataView(file);
  if(header.getUint32(0,true)!==0x46546c67||header.getUint32(4,true)!==2)throw Error('Ongeldig GLB-bestand.');
  let offset=12,j=null,bin=null;
@@ -171,7 +171,7 @@ function draw(){
  }
  gl.bindVertexArray(null);
 }
-const labels={Idle:'Stilstaan',Walk:'Lopen',Run:'Rennen',Build:'Bouwen',Excavate:'Wortel opgraven',HealTree:'Boom genezen',Dismantle:'Afbreken',LifeSurge:'Levensenergie',Throw:'Projectiel gooien',Melee:'Melee',SolarFlare:'Vuurstoot',Thornlash:'Doornslag'};
+const labels={Idle:'Stilstaan',Walk:'Lopen',Run:'Rennen',Build:'Bouwen',Excavate:'Wortel opgraven',HealTree:'Boom genezen',Dismantle:'Afbreken',LifeSurge:'Levensenergie',Throw:'Projectiel gooien',Melee:'Melee',SolarFlare:'Vuurstoot',Thornlash:'Doornslag',Grenade:'Energiegranaat',VerdantEruption:'Verdant Eruption',Aim:'Richten',FireArrow:'Magische vuurpijl',SolarLance:'Solar Lance',SummonSpirits:'Vuurwezentjes oproepen',Heal:'Genezen',PhoenixBlessing:'Phoenix Blessing',SpiritExpansion:'Vier vuurwezentjes (upgrade)',Fireball:'Vuurbol',SeismicSlam:'Grondslag'};
 function updateTime(){if(seek&&clip){seek.value=String(time);clock.textContent=time.toFixed(2)+' / '+clip.duration.toFixed(2)+' s'}}
 function tick(now){
  frame=0;if(!active||!model)return;
@@ -220,7 +220,7 @@ async function open(entry){
   status.textContent=model.triangles.toLocaleString('nl-NL')+' driehoeken · '+model.joints.length+' bones · '+model.clips.length+' animaties';
   $('info').textContent=entry.faction+' · '+entry.type+' · '+entry.heightM.toFixed(2)+' m · Blender-prototype · echte GLB-skeletanimaties';
   schedule();
- }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.22.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
+ }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.23.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
 }
 const pointers=new Map();
 function separation(){const [a,b]=[...pointers.values()];return a&&b?Math.hypot(a.x-b.x,a.y-b.y):0}
