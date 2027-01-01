@@ -1,0 +1,37 @@
+{
+  "unit": "Nexari Warframe",
+  "asset_revision": "HQ 1.0",
+  "status": "high-fidelity art target; in-engine performance and production collision certification pending",
+  "weapon_profiles": ["GrenadeLauncher – area damage", "Laser – single target"],
+  "melee": false,
+  "production_quantity": 1,
+  "animations": [
+    {"name":"Idle","seconds":3,"loop":true},
+    {"name":"Walk","seconds":1.65,"loop":true,"root_motion":false},
+    {"name":"Deploy","seconds":3,"loop":false},
+    {"name":"Pack","seconds":3,"loop":false},
+    {"name":"Laser_Fire","seconds":1.15,"loop":false},
+    {"name":"Grenade_Fire","seconds":2.25,"loop":false,"brace_phase":[0.28,0.77],"fire_phase":0.45},
+    {"name":"Dual_Overdrive","seconds":2.75,"loop":false,"fire_phases":[0.45,0.64]}
+  ],
+  "timing_status":"visual clip timings provisional; not gameplay damage or cooldown timings",
+  "research":[
+    {"id":"GR01","name":"Reinforced Framework","rp":1,"effect":"Structurele HP +10%","visual":"external femur and tibia reinforcement"},
+    {"id":"GR02","name":"Optimized Drive Systems","rp":1,"effect":"Bewegingssnelheid +10%","visual":"motor rings"},
+    {"id":"GR03","name":"Energy Efficiency","rp":1,"effect":"Wapenschade +10%","visual":"no geometry change"},
+    {"id":"GR04","name":"Advanced Shield Capacitor","rp":2,"effect":"Schildcapaciteit +15%","visual":"rear capacitor cartridges"},
+    {"id":"GR05","name":"Enhanced Processing Unit","rp":2,"effect":"Aanvalssnelheid +10%","visual":"no geometry change"},
+    {"id":"GR06","name":"Stabilization Systems","rp":2,"effect":"Wapenbereik +10%","visual":"no geometry change"},
+    {"id":"GR07","name":"Advanced Robotics Core","rp":4,"effect":"Structurele HP, schildcapaciteit en bewegingssnelheid elk +10%","visual":"rear processor pack"},
+    {"id":"WF01","name":"Heavy Chassis Plating","rp":1,"effect":"Structurele HP +20%","visual":"shoulder and shin applique armor"},
+    {"id":"WF02","name":"Enhanced Grenade Launcher","rp":1,"effect":"Explosieve schade +15%","visual":"larger muzzle, recoil housings"},
+    {"id":"WF03","name":"High-Energy Laser","rp":2,"effect":"Laserschade +20%","visual":"focus lens and cooling rails"},
+    {"id":"WF04","name":"Heavy Shield Array","rp":2,"effect":"Schildcapaciteit +25%","visual":"twin dorsal shield projectors"},
+    {"id":"WF05","name":"Dual Weapon Overdrive","rp":6,"effect":"beide wapens gelijktijdig; voorlopig schade +30%, aanvalssnelheid +25%, 10 s actief, cooldown 45 s","visual":"dual weapon animation, no extra weapon"}
+  ],
+  "rp_shared_ground":13,
+  "rp_warframe_specific":12,
+  "implementation":"Godot imports skeleton clips; engine applies damage, target selection, particle/audio, shield response, and research state. Modular geometry inherits the corresponding bone. No gameplay change in this art asset.",
+  "logo":"Official Nexari logo on chest; no alternative insignia.",
+  "renderer":"Blender Cycles procedural PBR studio; GLB and custom WebGL approximate procedural material appearance."
+}

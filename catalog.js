@@ -949,3 +949,24 @@ window.VV_CATALOG.push(...[
     "techManifest": "tech/nexari-infrastructure-manifest.json"
   }
 ]);
+
+window.VV_CATALOG.push({
+  "id": "nexari-warframe-hq",
+  "name": "Nexari Warframe · High Fidelity",
+  "code": "Ground Robotics · HQ v1.0",
+  "faction": "Nexari",
+  "type": "Zware gevechtsmech · HQ",
+  "ref": "references/nexari-warframe-base.jpg",
+  "upgradeRef": "references/nexari-warframe-upgrades.jpg",
+  "glb": "models/nexari-warframe-hq.glb.zip",
+  "blend": "models/Nexari_Warframe_HQ.blend",
+  "mesh": "models/nexari-warframe-hq.js",
+  "articulation": true,
+  "groundRobotics": true,
+  "transformable": true,
+  "fallbackViews": true,
+  "rts": true,
+  "runtimeScale": 1,
+  "techManifest": "tech/nexari-warframe-hq-manifest.json",
+  "hq": true
+});
