@@ -69,9 +69,10 @@ function init(){
 }
 const dims={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16};
 const typed={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
-async function load(path){
- const response=await fetch(path+'?v=0.23.0');if(!response.ok)throw Error('GLB niet gevonden ('+response.status+')');
- const file=await response.arrayBuffer(),header=new DataView(file);
+async function load(path,parts){
+ const read=async p=>{const r=await fetch(p+'?v=0.24.0');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
+ let file;if(parts?.length){const buffers=await Promise.all(parts.map(read));const bytes=new Uint8Array(buffers.reduce((sum,b)=>sum+b.byteLength,0));let at=0;for(const b of buffers){bytes.set(new Uint8Array(b),at);at+=b.byteLength}file=bytes.buffer}else file=await read(path);
+ const header=new DataView(file);
  if(header.getUint32(0,true)!==0x46546c67||header.getUint32(4,true)!==2)throw Error('Ongeldig GLB-bestand.');
  let offset=12,j=null,bin=null;
  while(offset+8<=file.byteLength){const n=header.getUint32(offset,true),type=header.getUint32(offset+4,true);if(offset+8+n>file.byteLength)throw Error('Onvolledig GLB-bestand');if(type===0x4e4f534a)j=JSON.parse(new TextDecoder().decode(new Uint8Array(file,offset+8,n)));if(type===0x004e4942)bin=file.slice(offset+8,offset+8+n);offset+=8+n}
@@ -149,8 +150,9 @@ function palette(t){
  for(let i=0;i<model.joints.length;i++)result.set(mul(world(model.joints[i]),model.inverse.subarray(i*16,i*16+16)),i*16);
  for(let i=model.joints.length;i<32;i++)result.set(I(),i*16);return result;
 }
+function framing(){const f=item?.clipViews?.[clip?.name];return {center:f?.center||item?.viewCenter||[0,(item?.heightM||1.7)*.5,0],scale:f?.scale||item?.viewScale||item?.heightM||1.7}}
 function camera(){
- let h=item.heightM||1.7,center=[0,h*.5,0],c=Math.cos(pitch),towards=[Math.sin(yaw)*c,Math.sin(pitch),Math.cos(yaw)*c],eye=center.map((x,i)=>x+towards[i]*dist);
+ let center=framing().center,c=Math.cos(pitch),towards=[Math.sin(yaw)*c,Math.sin(pitch),Math.cos(yaw)*c],eye=center.map((x,i)=>x+towards[i]*dist);
  let right=norm(cross([0,1,0],towards)),up=cross(towards,right),view=new Float32Array([right[0],up[0],towards[0],0,right[1],up[1],towards[1],0,right[2],up[2],towards[2],0,-dot(right,eye),-dot(up,eye),-dot(towards,eye),1]);
  const aspect=canvas.width/canvas.height,near=.015,far=180;
  let proj;
@@ -171,7 +173,7 @@ function draw(){
  }
  gl.bindVertexArray(null);
 }
-const labels={Idle:'Stilstaan',Walk:'Lopen',Run:'Rennen',Build:'Bouwen',Excavate:'Wortel opgraven',HealTree:'Boom genezen',Dismantle:'Afbreken',LifeSurge:'Levensenergie',Throw:'Projectiel gooien',Melee:'Melee',SolarFlare:'Vuurstoot',Thornlash:'Doornslag',Grenade:'Energiegranaat',VerdantEruption:'Verdant Eruption',Aim:'Richten',FireArrow:'Magische vuurpijl',SolarLance:'Solar Lance',SummonSpirits:'Vuurwezentjes oproepen',Heal:'Genezen',PhoenixBlessing:'Phoenix Blessing',SpiritExpansion:'Vier vuurwezentjes (upgrade)',Fireball:'Vuurbol',SeismicSlam:'Grondslag'};
+const labels={Idle:'Stilstaan',Walk:'Lopen',Run:'Rennen',Build:'Bouwen',Excavate:'Wortel opgraven',HealTree:'Boom genezen',Dismantle:'Afbreken',LifeSurge:'Levensenergie',Throw:'Projectiel gooien',Melee:'Melee',SolarFlare:'Vuurstoot',Thornlash:'Doornslag',Grenade:'Energiegranaat',VerdantEruption:'Verdant Eruption',Aim:'Richten',FireArrow:'Magische vuurpijl',SolarLance:'Solar Lance',SummonSpirits:'Vuurwezentjes oproepen',Heal:'Genezen',PhoenixBlessing:'Phoenix Blessing',SpiritExpansion:'Vier vuurwezentjes (upgrade)',Fireball:'Vuurbol',SeismicSlam:'Grondslag',BranchThrow:'Tak omhoog werpen',RapidRegrowth:'Snelle takgroei',BindingResin:'Bindende hars',ExtendedBranches:'Verlengde takken',CanopyBarrage:'Canopy Barrage (3 takken)',SeedVolley:'Zaadbol (6 wezentjes)',FertileSeedPods:'Zaadbol (8 wezentjes)',OvergrowthSeed:'Overgrowth Seed (12 wezentjes)',Flight:'Vliegen',Attack:'Aanval',ExpandedColony:'Uitgebreide zwerm',BurningWings:'Brandende vleugels',EmberVortex:'Ember Vortex',GroundIdle:'Grondmodus',GroundTentacle:'Tentakelaanval (grond)',Takeoff:'Opstijgen en rotor uitklappen',Hover:'Hoveren',AirTentacle:'Tentakelaanval (lucht)',Land:'Landen en rotor invouwen',PredatoryDescent:'Predatory Descent',RotorGrowth:'Rotor-upgrade',GraspingTendrils:'Grasping Tendrils'};
 function updateTime(){if(seek&&clip){seek.value=String(time);clock.textContent=time.toFixed(2)+' / '+clip.duration.toFixed(2)+' s'}}
 function tick(now){
  frame=0;if(!active||!model)return;
@@ -181,7 +183,7 @@ function tick(now){
  draw();if(playing||spin)frame=requestAnimationFrame(tick);else last=0;
 }
 function schedule(){if(!frame)frame=requestAnimationFrame(tick);}
-function setClip(name){clip=model.clips.find(c=>c.name===name)||model.clips[0];time=0;last=0;seek.max=String(clip.duration||1);seek.value='0';updateTime();schedule()}
+function setClip(name){const ratio=dist/Math.max(.001,base);clip=model.clips.find(c=>c.name===name)||model.clips[0];if(item.clipViews&&!rts){base=framing().scale*2.18*Math.max(1,canvas.clientHeight/Math.max(1,canvas.clientWidth));dist=base*Math.max(.4,Math.min(4,ratio))}time=0;last=0;seek.max=String(clip.duration||1);seek.value='0';updateTime();schedule()}
 function setPlay(v){playing=v;playButton.textContent=v?'Pauzeren':'Afspelen';playButton.setAttribute('aria-pressed',String(v));last=0;schedule()}
 function controls(){
  box.replaceChildren();box.hidden=false;
@@ -198,7 +200,7 @@ function controls(){
  for(const s of [.25,.5,1,1.5,2]){const o=document.createElement('option');o.value=s;o.textContent=s+'×';speedSelect.append(o)}speedSelect.value='1';speedSelect.onchange=()=>{speed=Number(speedSelect.value)};
  box.append(label,clipSelect,playButton,restart,seek,clock,speedSelect);setClip(clipSelect.value);setPlay(true);
 }
-function reset(){if(!active)return;yaw=.65;pitch=.23;ortho=false;rts=false;base=(item.heightM||1.7)*2.18*Math.max(1,canvas.clientHeight/Math.max(1,canvas.clientWidth));dist=base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
+function reset(){if(!active)return;yaw=.65;pitch=.23;ortho=false;rts=false;base=framing().scale*2.18*Math.max(1,canvas.clientHeight/Math.max(1,canvas.clientWidth));dist=base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
 function view(v){if(!active||!model)return;const angles={iso:[.65,.23],front:[0,0],rear:[Math.PI,0],side:[-Math.PI/2,0],right:[Math.PI/2,0],top:[0,Math.PI/2-.0001],rts:[.6,.844]};if(!angles[v])return;[yaw,pitch]=angles[v];ortho=v!=='iso';rts=v==='rts';dist=rts?44:base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
 function zoom(f){if(!active||!model)return;if(rts){rts=false;dist=base*3}dist=Math.max(base*.4,Math.min(base*4,dist*f));schedule()}
 function rotate(){if(!active||!model)return;spin=!spin;ortho=false;$('rotate').setAttribute('aria-pressed',String(spin));last=0;schedule()}
@@ -214,13 +216,13 @@ async function open(entry){
  original.hidden=true;canvas.hidden=false;fallback.hidden=true;box.replaceChildren();box.hidden=true;clip=null;time=0;speed=1;playing=false;spin=false;
  try{
   init();reset();
-  const next=await load(entry.glb);
+  const next=await load(entry.glb,entry.glbParts);
   if(!active||token!==generation){next.dispose();return}
   model=next;controls();reset();
   status.textContent=model.triangles.toLocaleString('nl-NL')+' driehoeken · '+model.joints.length+' bones · '+model.clips.length+' animaties';
   $('info').textContent=entry.faction+' · '+entry.type+' · '+entry.heightM.toFixed(2)+' m · Blender-prototype · echte GLB-skeletanimaties';
   schedule();
- }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.23.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
+ }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.24.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
 }
 const pointers=new Map();
 function separation(){const [a,b]=[...pointers.values()];return a&&b?Math.hypot(a.x-b.x,a.y-b.y):0}
@@ -231,3 +233,4 @@ canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.0
 new ResizeObserver(()=>{if(active&&model)schedule()}).observe(canvas);
 window.VV_SKIN={get active(){return active},open,close,reset,view,zoom,rotate};
 })();
+

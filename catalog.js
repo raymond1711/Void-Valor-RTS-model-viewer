@@ -1115,3 +1115,242 @@ window.VV_CATALOG.push(...[
     "rts": true
   }
 ]);
+
+
+// Solari & Mycari — heavy artillery and aerial lifeforms.
+window.VV_CATALOG.push(...[
+  {
+    "id": "solari-thornroot-adept",
+    "name": "Thornroot Adept",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Luchtafweer",
+    "ref": "references/solari-thornroot-adept.jpg",
+    "glb": "models/solari-thornroot-adept.glb",
+    "glbParts": ["models/solari-thornroot-adept.glb.part01","models/solari-thornroot-adept.glb.part02","models/solari-thornroot-adept.glb.part03"],
+    "blend": "models/solari-thornroot-adept.blend",
+    "blendParts": ["models/solari-thornroot-adept.blend.part01","models/solari-thornroot-adept.blend.part02","models/solari-thornroot-adept.blend.part03"],
+    "preview": "previews/solari-thornroot-adept-preview.png",
+    "skeletal": true,
+    "heightM": 3.358,
+    "rts": true,
+    "viewScale": 3.55,
+    "clipViews": {
+      "BranchThrow": {
+        "center": [
+          0,
+          2.7,
+          0.9
+        ],
+        "scale": 5
+      },
+      "RapidRegrowth": {
+        "center": [
+          0,
+          2.7,
+          0.9
+        ],
+        "scale": 5
+      },
+      "BindingResin": {
+        "center": [
+          0,
+          2.7,
+          0.9
+        ],
+        "scale": 5
+      },
+      "ExtendedBranches": {
+        "center": [
+          0,
+          2.7,
+          0.9
+        ],
+        "scale": 5
+      },
+      "CanopyBarrage": {
+        "center": [
+          0,
+          2.7,
+          0.9
+        ],
+        "scale": 5
+      }
+    }
+  },
+  {
+    "id": "solari-bio-sprout",
+    "name": "Bio Sprout",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Artillerie",
+    "ref": "references/solari-bio-sprout.jpg",
+    "glb": "models/solari-bio-sprout.glb",
+    "glbParts": ["models/solari-bio-sprout.glb.part01","models/solari-bio-sprout.glb.part02","models/solari-bio-sprout.glb.part03"],
+    "blend": "models/solari-bio-sprout.blend",
+    "blendParts": ["models/solari-bio-sprout.blend.part01","models/solari-bio-sprout.blend.part02","models/solari-bio-sprout.blend.part03"],
+    "preview": "previews/solari-bio-sprout-preview.png",
+    "skeletal": true,
+    "heightM": 2.042,
+    "rts": true,
+    "viewCenter": [
+      0,
+      1.03,
+      0
+    ],
+    "viewScale": 2.2,
+    "clipViews": {
+      "SeedVolley": {
+        "center": [
+          0,
+          1.1,
+          1.85
+        ],
+        "scale": 3.75
+      },
+      "FertileSeedPods": {
+        "center": [
+          0,
+          1.1,
+          1.85
+        ],
+        "scale": 3.75
+      },
+      "OvergrowthSeed": {
+        "center": [
+          0,
+          1.1,
+          1.85
+        ],
+        "scale": 3.75
+      }
+    }
+  },
+  {
+    "id": "solari-ember-swarm",
+    "name": "Ember Swarm",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Anti-air zwerm",
+    "ref": "references/solari-ember-swarm.jpg",
+    "glb": "models/solari-ember-swarm.glb",
+    "blend": "models/solari-ember-swarm.blend",
+    "preview": "previews/solari-ember-swarm-preview.png",
+    "skeletal": true,
+    "heightM": 1.148,
+    "rts": true,
+    "viewCenter": [
+      0,
+      1.4,
+      0
+    ],
+    "viewScale": 2.15,
+    "clipViews": {
+      "Attack": {
+        "center": [
+          0,
+          1.4,
+          0.55
+        ],
+        "scale": 2.55
+      },
+      "BurningWings": {
+        "center": [
+          0,
+          1.4,
+          0.55
+        ],
+        "scale": 2.55
+      },
+      "EmberVortex": {
+        "center": [
+          0,
+          1.4,
+          0.55
+        ],
+        "scale": 2.55
+      }
+    }
+  },
+  {
+    "id": "solari-thornwing",
+    "name": "Thornwing",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Hybride lucht-grond gevechtsunit",
+    "ref": "references/solari-thornwing.jpg",
+    "glb": "models/solari-thornwing.glb",
+    "glbParts": ["models/solari-thornwing.glb.part01","models/solari-thornwing.glb.part02","models/solari-thornwing.glb.part03"],
+    "blend": "models/solari-thornwing.blend",
+    "blendParts": ["models/solari-thornwing.blend.part01","models/solari-thornwing.blend.part02","models/solari-thornwing.blend.part03"],
+    "preview": "previews/solari-thornwing-preview.png",
+    "skeletal": true,
+    "heightM": 2.009,
+    "rts": true,
+    "viewCenter": [
+      0,
+      1.03,
+      0.3
+    ],
+    "viewScale": 2.65,
+    "clipViews": {
+      "Hover": {
+        "center": [
+          0,
+          2.42,
+          0.25
+        ],
+        "scale": 3.22
+      },
+      "Flight": {
+        "center": [
+          0,
+          2.42,
+          0.25
+        ],
+        "scale": 3.22
+      },
+      "AirTentacle": {
+        "center": [
+          0,
+          2.42,
+          0.25
+        ],
+        "scale": 3.22
+      },
+      "RotorGrowth": {
+        "center": [
+          0,
+          2.42,
+          0.25
+        ],
+        "scale": 3.22
+      },
+      "Takeoff": {
+        "center": [
+          0,
+          1.85,
+          0.29
+        ],
+        "scale": 3.45
+      },
+      "Land": {
+        "center": [
+          0,
+          1.85,
+          0.29
+        ],
+        "scale": 3.45
+      },
+      "PredatoryDescent": {
+        "center": [
+          0,
+          1.85,
+          0.29
+        ],
+        "scale": 3.45
+      }
+    }
+  }
+]);
+
