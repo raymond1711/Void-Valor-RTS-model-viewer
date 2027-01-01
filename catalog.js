@@ -1273,84 +1273,227 @@ window.VV_CATALOG.push(...[
     }
   },
   {
-    "id": "solari-thornwing",
-    "name": "Thornwing",
+  "id": "solari-thornwing",
+  "name": "Thornwing",
+  "code": "Solari & Mycari · v1.1",
+  "faction": "Solari & Mycari",
+  "type": "Hybride lucht-grond gevechtsunit",
+  "ref": "references/solari-thornwing.jpg",
+  "glb": "models/solari-thornwing-v2.glb",
+  "glbParts": [
+    "models/solari-thornwing-v2.glb.gz.part01",
+    "models/solari-thornwing-v2.glb.gz.part02"
+  ],
+  "blend": "models/solari-thornwing-v2.blend",
+  "blendParts": [
+    "models/solari-thornwing-v2.blend.part01",
+    "models/solari-thornwing-v2.blend.part02"
+  ],
+  "preview": "previews/solari-thornwing-v2-preview.png",
+  "skeletal": true,
+  "heightM": 2.341,
+  "rts": true,
+  "viewCenter": [
+    0,
+    1.2,
+    0.34
+  ],
+  "viewScale": 2.9,
+  "clipViews": {
+    "Hover": {
+      "center": [
+        0,
+        2.52,
+        0.25
+      ],
+      "scale": 3.4
+    },
+    "Flight": {
+      "center": [
+        0,
+        2.52,
+        0.25
+      ],
+      "scale": 3.4
+    },
+    "AirTentacle": {
+      "center": [
+        0,
+        1.65,
+        2.3
+      ],
+      "scale": 4.9
+    },
+    "RotorGrowth": {
+      "center": [
+        0,
+        2.52,
+        0.25
+      ],
+      "scale": 3.4
+    },
+    "Takeoff": {
+      "center": [
+        0,
+        1.85,
+        0.29
+      ],
+      "scale": 3.55
+    },
+    "Land": {
+      "center": [
+        0,
+        1.85,
+        0.29
+      ],
+      "scale": 3.55
+    },
+    "PredatoryDescent": {
+      "center": [
+        0,
+        1.35,
+        1.9
+      ],
+      "scale": 4.4
+    },
+    "GroundTentacle": {
+      "center": [
+        0,
+        1.1,
+        2.25
+      ],
+      "scale": 4.7
+    },
+    "GraspingTendrils": {
+      "center": [
+        0,
+        1.05,
+        2.55
+      ],
+      "scale": 5.25
+    }
+  },
+  "glbEncoding": "gzip"
+}
+]);
+
+
+
+// Solari & Mycari — living infrastructure, tree and economic network.
+window.VV_CATALOG.push(...[
+  {
+    "id": "solari-tree-of-life",
+    "name": "Tree of Life",
     "code": "Solari & Mycari · v1.0",
     "faction": "Solari & Mycari",
-    "type": "Hybride lucht-grond gevechtsunit",
-    "ref": "references/solari-thornwing.jpg",
-    "glb": "models/solari-thornwing.glb",
-    "glbParts": ["models/solari-thornwing.glb.part01","models/solari-thornwing.glb.part02","models/solari-thornwing.glb.part03"],
-    "blend": "models/solari-thornwing.blend",
-    "blendParts": ["models/solari-thornwing.blend.part01","models/solari-thornwing.blend.part02","models/solari-thornwing.blend.part03"],
-    "preview": "previews/solari-thornwing-preview.png",
+    "type": "Hoofdgebouw",
+    "glb": "models/solari-tree-of-life.glb",
+    "blend": "models/solari-tree-of-life.blend",
+    "preview": "previews/solari-tree-of-life-preview.png",
+    "ref": "references/solari-tree-of-life.jpg",
+    "glbEncoding": "gzip",
+    "glbParts": [
+      "models/solari-tree-of-life.glb.gz.part01",
+      "models/solari-tree-of-life.glb.gz.part02"
+    ],
+    "blendParts": [
+      "models/solari-tree-of-life.blend.part01",
+      "models/solari-tree-of-life.blend.part02",
+      "models/solari-tree-of-life.blend.part03"
+    ],
+    "heightM": 9.491,
     "skeletal": true,
-    "heightM": 2.009,
     "rts": true,
     "viewCenter": [
       0,
-      1.03,
-      0.3
+      4,
+      0
     ],
-    "viewScale": 2.65,
-    "clipViews": {
-      "Hover": {
-        "center": [
-          0,
-          2.42,
-          0.25
-        ],
-        "scale": 3.22
-      },
-      "Flight": {
-        "center": [
-          0,
-          2.42,
-          0.25
-        ],
-        "scale": 3.22
-      },
-      "AirTentacle": {
-        "center": [
-          0,
-          2.42,
-          0.25
-        ],
-        "scale": 3.22
-      },
-      "RotorGrowth": {
-        "center": [
-          0,
-          2.42,
-          0.25
-        ],
-        "scale": 3.22
-      },
-      "Takeoff": {
-        "center": [
-          0,
-          1.85,
-          0.29
-        ],
-        "scale": 3.45
-      },
-      "Land": {
-        "center": [
-          0,
-          1.85,
-          0.29
-        ],
-        "scale": 3.45
-      },
-      "PredatoryDescent": {
-        "center": [
-          0,
-          1.85,
-          0.29
-        ],
-        "scale": 3.45
-      }
-    }
+    "viewScale": 10,
+    "viewPitch": 0.33
+  },
+  {
+    "id": "solari-child-of-the-tree",
+    "name": "Child of the Tree",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Uitbreidingsgebouw",
+    "glb": "models/solari-child-of-the-tree.glb",
+    "blend": "models/solari-child-of-the-tree.blend",
+    "preview": "previews/solari-child-of-the-tree-preview.png",
+    "ref": "references/solari-child-of-the-tree.jpg",
+    "glbEncoding": "gzip",
+    "glbParts": [
+      "models/solari-child-of-the-tree.glb.gz.part01",
+      "models/solari-child-of-the-tree.glb.gz.part02"
+    ],
+    "blendParts": [
+      "models/solari-child-of-the-tree.blend.part01",
+      "models/solari-child-of-the-tree.blend.part02",
+      "models/solari-child-of-the-tree.blend.part03"
+    ],
+    "heightM": 5.703,
+    "skeletal": true,
+    "rts": true,
+    "viewCenter": [
+      0,
+      2.5,
+      0
+    ],
+    "viewScale": 6.1,
+    "viewPitch": 0.37
+  },
+  {
+    "id": "solari-exposed-root",
+    "name": "Exposed Root",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Worteluitbreiding",
+    "glb": "models/solari-exposed-root.glb",
+    "blend": "models/solari-exposed-root.blend",
+    "preview": "previews/solari-exposed-root-preview.png",
+    "ref": "references/solari-exposed-root.jpg",
+    "heightM": 1.95,
+    "skeletal": true,
+    "rts": true,
+    "viewCenter": [
+      0,
+      0.67,
+      0
+    ],
+    "viewScale": 4.6,
+    "viewPitch": 0.56
+  },
+  {
+    "id": "solari-earth-altar",
+    "name": "Earth Altar · Verdant Reclaimers",
+    "code": "Solari & Mycari · v1.0",
+    "faction": "Solari & Mycari",
+    "type": "Creditproductie",
+    "glb": "models/solari-earth-altar.glb",
+    "blend": "models/solari-earth-altar.blend",
+    "preview": "previews/solari-earth-altar-preview.png",
+    "ref": "references/solari-earth-altar.jpg",
+    "glbEncoding": "gzip",
+    "glbParts": [
+      "models/solari-earth-altar.glb.gz.part01",
+      "models/solari-earth-altar.glb.gz.part02"
+    ],
+    "blendParts": [
+      "models/solari-earth-altar.blend.part01",
+      "models/solari-earth-altar.blend.part02",
+      "models/solari-earth-altar.blend.part03"
+    ],
+    "heightM": 2.038,
+    "skeletal": true,
+    "rts": true,
+    "viewCenter": [
+      0,
+      0.45,
+      0
+    ],
+    "viewScale": 6.8,
+    "viewPitch": 0.78,
+    "detailRef": "references/solari-verdant-reclaimer.jpg"
   }
 ]);
-

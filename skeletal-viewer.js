@@ -69,9 +69,10 @@ function init(){
 }
 const dims={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16};
 const typed={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
-async function load(path,parts){
- const read=async p=>{const r=await fetch(p+'?v=0.24.0');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
+async function load(path,parts,encoding){
+ const read=async p=>{const r=await fetch(p+'?v=0.25.0');if(!r.ok)throw Error('GLB niet gevonden ('+r.status+')');return r.arrayBuffer()};
  let file;if(parts?.length){const buffers=await Promise.all(parts.map(read));const bytes=new Uint8Array(buffers.reduce((sum,b)=>sum+b.byteLength,0));let at=0;for(const b of buffers){bytes.set(new Uint8Array(b),at);at+=b.byteLength}file=bytes.buffer}else file=await read(path);
+ if(encoding==='gzip'){if(typeof DecompressionStream==='undefined')throw Error('Deze browser kan de gecomprimeerde GLB niet openen.');file=await new Response(new Blob([file]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()}
  const header=new DataView(file);
  if(header.getUint32(0,true)!==0x46546c67||header.getUint32(4,true)!==2)throw Error('Ongeldig GLB-bestand.');
  let offset=12,j=null,bin=null;
@@ -173,7 +174,7 @@ function draw(){
  }
  gl.bindVertexArray(null);
 }
-const labels={Idle:'Stilstaan',Walk:'Lopen',Run:'Rennen',Build:'Bouwen',Excavate:'Wortel opgraven',HealTree:'Boom genezen',Dismantle:'Afbreken',LifeSurge:'Levensenergie',Throw:'Projectiel gooien',Melee:'Melee',SolarFlare:'Vuurstoot',Thornlash:'Doornslag',Grenade:'Energiegranaat',VerdantEruption:'Verdant Eruption',Aim:'Richten',FireArrow:'Magische vuurpijl',SolarLance:'Solar Lance',SummonSpirits:'Vuurwezentjes oproepen',Heal:'Genezen',PhoenixBlessing:'Phoenix Blessing',SpiritExpansion:'Vier vuurwezentjes (upgrade)',Fireball:'Vuurbol',SeismicSlam:'Grondslag',BranchThrow:'Tak omhoog werpen',RapidRegrowth:'Snelle takgroei',BindingResin:'Bindende hars',ExtendedBranches:'Verlengde takken',CanopyBarrage:'Canopy Barrage (3 takken)',SeedVolley:'Zaadbol (6 wezentjes)',FertileSeedPods:'Zaadbol (8 wezentjes)',OvergrowthSeed:'Overgrowth Seed (12 wezentjes)',Flight:'Vliegen',Attack:'Aanval',ExpandedColony:'Uitgebreide zwerm',BurningWings:'Brandende vleugels',EmberVortex:'Ember Vortex',GroundIdle:'Grondmodus',GroundTentacle:'Tentakelaanval (grond)',Takeoff:'Opstijgen en rotor uitklappen',Hover:'Hoveren',AirTentacle:'Tentakelaanval (lucht)',Land:'Landen en rotor invouwen',PredatoryDescent:'Predatory Descent',RotorGrowth:'Rotor-upgrade',GraspingTendrils:'Grasping Tendrils'};
+const labels={Idle:'Stilstaan',Walk:'Lopen',Run:'Rennen',Build:'Bouwen',Excavate:'Wortel opgraven',HealTree:'Boom genezen',Dismantle:'Afbreken',LifeSurge:'Levensenergie',Throw:'Projectiel gooien',Melee:'Melee',SolarFlare:'Vuurstoot',Thornlash:'Doornslag',Grenade:'Energiegranaat',VerdantEruption:'Verdant Eruption',Aim:'Richten',FireArrow:'Magische vuurpijl',SolarLance:'Solar Lance',SummonSpirits:'Vuurwezentjes oproepen',Heal:'Genezen',PhoenixBlessing:'Phoenix Blessing',SpiritExpansion:'Vier vuurwezentjes (upgrade)',Fireball:'Vuurbol',SeismicSlam:'Grondslag',BranchThrow:'Tak omhoog werpen',RapidRegrowth:'Snelle takgroei',BindingResin:'Bindende hars',ExtendedBranches:'Verlengde takken',CanopyBarrage:'Canopy Barrage (3 takken)',SeedVolley:'Zaadbol (6 wezentjes)',FertileSeedPods:'Zaadbol (8 wezentjes)',OvergrowthSeed:'Overgrowth Seed (12 wezentjes)',Flight:'Vliegen',Attack:'Aanval',ExpandedColony:'Uitgebreide zwerm',BurningWings:'Brandende vleugels',EmberVortex:'Ember Vortex',GroundIdle:'Grondmodus',GroundTentacle:'Tentakelaanval (grond)',Takeoff:'Opstijgen en rotor uitklappen',Hover:'Hoveren',AirTentacle:'Tentakelaanval (lucht)',Land:'Landen en rotor invouwen',PredatoryDescent:'Predatory Descent',RotorGrowth:'Rotor-upgrade',GraspingTendrils:'Grasping Tendrils',Grow:'Uit de grond groeien',WorkerBirth:'Worker creëren',Wither:'Afsterven',Dormant:'Afgestorven',Restore:'Herstellen',HeartOfLife:'Heart of Life',RootSanctuary:'Root Sanctuary',Reactivate:'Wortel reactiveren',RootResilience:'Root Resilience',Reclaimers1:'Niveau 1 · één Reclaimer',Reclaimers2:'Niveau 2 · twee Reclaimers',Reclaimers3:'Niveau 3 · drie Reclaimers',Reclaimers4:'Niveau 4 · vier Reclaimers',Reclaimers5:'Niveau 5 · vijf Reclaimers',MaxHarvest:'Maximale energiewinning'};
 function updateTime(){if(seek&&clip){seek.value=String(time);clock.textContent=time.toFixed(2)+' / '+clip.duration.toFixed(2)+' s'}}
 function tick(now){
  frame=0;if(!active||!model)return;
@@ -198,9 +199,9 @@ function controls(){
  clock=document.createElement('output');clock.style.cssText='font-size:12px;min-width:112px;color:var(--muted)';
  speedSelect=document.createElement('select');speedSelect.setAttribute('aria-label','Afspeelsnelheid');speedSelect.style.cssText='width:auto;margin:0';
  for(const s of [.25,.5,1,1.5,2]){const o=document.createElement('option');o.value=s;o.textContent=s+'×';speedSelect.append(o)}speedSelect.value='1';speedSelect.onchange=()=>{speed=Number(speedSelect.value)};
- box.append(label,clipSelect,playButton,restart,seek,clock,speedSelect);setClip(clipSelect.value);setPlay(true);
+ box.append(label,clipSelect,playButton,restart,seek,clock,speedSelect);if(item.detailRef){const a=document.createElement('a');a.textContent='Reclaimer-referentie';a.href=item.detailRef;a.className='action';a.target='_blank';a.rel='noopener';box.append(a)}setClip(clipSelect.value);setPlay(true);
 }
-function reset(){if(!active)return;yaw=.65;pitch=.23;ortho=false;rts=false;base=framing().scale*2.18*Math.max(1,canvas.clientHeight/Math.max(1,canvas.clientWidth));dist=base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
+function reset(){if(!active)return;yaw=.65;pitch=item?.viewPitch??.23;ortho=false;rts=false;base=framing().scale*2.18*Math.max(1,canvas.clientHeight/Math.max(1,canvas.clientWidth));dist=base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
 function view(v){if(!active||!model)return;const angles={iso:[.65,.23],front:[0,0],rear:[Math.PI,0],side:[-Math.PI/2,0],right:[Math.PI/2,0],top:[0,Math.PI/2-.0001],rts:[.6,.844]};if(!angles[v])return;[yaw,pitch]=angles[v];ortho=v!=='iso';rts=v==='rts';dist=rts?44:base;spin=false;$('rotate').setAttribute('aria-pressed','false');schedule()}
 function zoom(f){if(!active||!model)return;if(rts){rts=false;dist=base*3}dist=Math.max(base*.4,Math.min(base*4,dist*f));schedule()}
 function rotate(){if(!active||!model)return;spin=!spin;ortho=false;$('rotate').setAttribute('aria-pressed',String(spin));last=0;schedule()}
@@ -216,13 +217,13 @@ async function open(entry){
  original.hidden=true;canvas.hidden=false;fallback.hidden=true;box.replaceChildren();box.hidden=true;clip=null;time=0;speed=1;playing=false;spin=false;
  try{
   init();reset();
-  const next=await load(entry.glb,entry.glbParts);
+  const next=await load(entry.glb,entry.glbParts,entry.glbEncoding);
   if(!active||token!==generation){next.dispose();return}
   model=next;controls();reset();
   status.textContent=model.triangles.toLocaleString('nl-NL')+' driehoeken · '+model.joints.length+' bones · '+model.clips.length+' animaties';
   $('info').textContent=entry.faction+' · '+entry.type+' · '+entry.heightM.toFixed(2)+' m · Blender-prototype · echte GLB-skeletanimaties';
   schedule();
- }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.24.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
+ }catch(e){if(token!==generation)return;canvas.hidden=true;fallback.hidden=false;fallback.src=entry.preview+'?v=0.25.0';box.hidden=true;status.textContent='GLB-weergave niet beschikbaar · Blender-render';$('info').textContent=entry.faction+' · '+entry.type+' · '+e.message+' Download GLB voor de animaties.';console.error(e)}
 }
 const pointers=new Map();
 function separation(){const [a,b]=[...pointers.values()];return a&&b?Math.hypot(a.x-b.x,a.y-b.y):0}
