@@ -2434,3 +2434,172 @@ window.VV_CATALOG.push(...[
     ]
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-arcane-harmonist",
+    "name": "Arcane Harmonist",
+    "code": "Aetherion · Support & Transport v1.0",
+    "faction": "Aetherion",
+    "type": "Genezer",
+    "category": "Support & Transport",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.8,
+    "viewCenter": [
+      0,
+      0.9900000000000001,
+      0
+    ],
+    "viewScale": 2.8800000000000003,
+    "viewPitch": 0.37,
+    "glb": "models/aetherion-arcane-harmonist.glb",
+    "blend": "models/aetherion-arcane-harmonist.blend",
+    "preview": "previews/aetherion-arcane-harmonist.svg",
+    "ref": "previews/aetherion-arcane-harmonist.svg",
+    "glbParts": [
+      "models/aetherion-arcane-harmonist.glb.gz.part01",
+      "models/aetherion-arcane-harmonist.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-arcane-harmonist.blend.part01",
+      "models/aetherion-arcane-harmonist.blend.part02",
+      "models/aetherion-arcane-harmonist.blend.part03"
+    ],
+    "clipViews": {
+      "Healcast": {
+        "center": [
+          0,
+          1.08,
+          0.81
+        ],
+        "scale": 4.86
+      },
+      "RestorativeEssence": {
+        "center": [
+          0,
+          1.08,
+          0.81
+        ],
+        "scale": 4.86
+      },
+      "HarmonicReach": {
+        "center": [
+          0,
+          1.08,
+          0.81
+        ],
+        "scale": 4.86
+      },
+      "PurifyingLight": {
+        "center": [
+          0,
+          1.08,
+          0.81
+        ],
+        "scale": 4.86
+      },
+      "HarmonicRenewal": {
+        "center": [
+          0,
+          1.08,
+          0.81
+        ],
+        "scale": 4.86
+      }
+    }
+  },
+  {
+    "id": "aetherion-essence-channeler",
+    "name": "Essence Channeler",
+    "code": "Aetherion · Support & Transport v1.0",
+    "faction": "Aetherion",
+    "type": "Portaaltransport",
+    "category": "Support & Transport",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.77,
+    "viewCenter": [
+      0,
+      0.9735000000000001,
+      0
+    ],
+    "viewScale": 2.8320000000000003,
+    "viewPitch": 0.37,
+    "glb": "models/aetherion-essence-channeler.glb",
+    "blend": "models/aetherion-essence-channeler.blend",
+    "preview": "previews/aetherion-essence-channeler.svg",
+    "ref": "previews/aetherion-essence-channeler.svg",
+    "glbParts": [
+      "models/aetherion-essence-channeler.glb.gz.part01",
+      "models/aetherion-essence-channeler.glb.gz.part02",
+      "models/aetherion-essence-channeler.glb.gz.part03"
+    ],
+    "glbEncoding": "gzip",
+    "blendParts": [
+      "models/aetherion-essence-channeler.blend.part01",
+      "models/aetherion-essence-channeler.blend.part02",
+      "models/aetherion-essence-channeler.blend.part03",
+      "models/aetherion-essence-channeler.blend.part04"
+    ],
+    "clipViews": {
+      "OpenGateways": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      },
+      "Teleport": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      },
+      "CloseGateways": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      },
+      "ExtendedPassage": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      },
+      "RapidConvergence": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      },
+      "ExpandedGateway": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      },
+      "SustainedGateway": {
+        "center": [
+          0,
+          1.4160000000000001,
+          2.0355
+        ],
+        "scale": 8.496
+      }
+    }
+  }
+]);
