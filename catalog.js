@@ -950,23 +950,27 @@ window.VV_CATALOG.push(...[
   }
 ]);
 
+window.VV_MODEL_ALIASES['nexari-warframe-hq']='nexari-warframe-painted';
 window.VV_CATALOG.push({
-  "id": "nexari-warframe-hq",
-  "name": "Nexari Warframe · High Fidelity",
-  "code": "Ground Robotics · HQ v1.0",
+  "id": "nexari-warframe-painted",
+  "name": "Nexari Warframe · Painted",
+  "code": "Ground Robotics · Painted v2.0",
   "faction": "Nexari",
-  "type": "Zware gevechtsmech · HQ",
-  "ref": "references/nexari-warframe-base.jpg",
+  "type": "Zware gevechtsmech · Hand-painted HQ",
+  "ref": "references/nexari-warframe-painted-concept.png",
   "upgradeRef": "references/nexari-warframe-upgrades.jpg",
-  "glb": "models/nexari-warframe-hq.glb.zip",
-  "blend": "models/Nexari_Warframe_HQ.blend",
-  "mesh": "models/nexari-warframe-hq.js",
+  "glb": "models/nexari-warframe-painted.glb.zip",
+  "blend": "models/Nexari_Warframe_Painted.blend",
+  "mesh": "models/nexari-warframe-painted.js",
   "articulation": true,
   "groundRobotics": true,
   "transformable": true,
   "fallbackViews": true,
   "rts": true,
   "runtimeScale": 1,
-  "techManifest": "tech/nexari-warframe-hq-manifest.json",
-  "hq": true
+  "techManifest": "tech/nexari-warframe-painted-manifest.json",
+  "hq": true,
+  "textured": true,
+  "atlasPath": "models/nexari-warframe-painted-atlas.jpg",
+  "painted": true
 });
