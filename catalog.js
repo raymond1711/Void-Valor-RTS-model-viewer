@@ -2603,3 +2603,83 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-worker-elf-male",
+    "name": "Worker Elf · Man",
+    "code": "Aetherion · Economy & Construction v1.0",
+    "faction": "Aetherion",
+    "type": "Magische bouwer",
+    "category": "Werkers",
+    "skeletal": true,
+    "rts": false,
+    "heightM": 1.55,
+    "viewCenter": [
+      0,
+      0.65,
+      0
+    ],
+    "viewScale": 7.8,
+    "viewPitch": 0.68,
+    "glb": "",
+    "blend": "",
+    "preview": "previews/aetherion-worker-elf-male.svg",
+    "ref": "previews/aetherion-worker-elf-male.svg",
+    "previewOnly": true,
+    "privateBlend": true
+  },
+  {
+    "id": "aetherion-worker-elf-female",
+    "name": "Worker Elf · Vrouw",
+    "code": "Aetherion · Economy & Construction v1.0",
+    "faction": "Aetherion",
+    "type": "Magische bouwer",
+    "category": "Werkers",
+    "skeletal": true,
+    "rts": false,
+    "heightM": 1.51,
+    "viewCenter": [
+      0,
+      0.65,
+      0
+    ],
+    "viewScale": 7.8,
+    "viewPitch": 0.68,
+    "glb": "",
+    "blend": "",
+    "preview": "previews/aetherion-worker-elf-female.svg",
+    "ref": "previews/aetherion-worker-elf-female.svg",
+    "previewOnly": true,
+    "privateBlend": true
+  },
+  {
+    "id": "aetherion-ley-line-rift",
+    "name": "Ley Line Rift",
+    "code": "Aetherion · Economy & Construction v1.0",
+    "faction": "Aetherion",
+    "type": "Economie · 0–5 Tempest Channelers",
+    "category": "Commandocentra & economie",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.65,
+    "viewCenter": [
+      0,
+      0.65,
+      0
+    ],
+    "viewScale": 7.8,
+    "viewPitch": 0.68,
+    "glb": "models/aetherion-ley-line-rift.glb",
+    "blend": "",
+    "preview": "previews/aetherion-ley-line-rift.svg",
+    "ref": "previews/aetherion-ley-line-rift.svg",
+    "previewOnly": false,
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-ley-line-rift.glb.gz.part01",
+      "models/aetherion-ley-line-rift.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip"
+  }
+]);
