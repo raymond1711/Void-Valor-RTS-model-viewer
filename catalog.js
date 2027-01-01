@@ -2683,3 +2683,134 @@ window.VV_CATALOG.push(...[
     "glbEncoding": "gzip"
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "aetherion-elemental-altar",
+    "name": "Elemental Altar",
+    "code": "Aetherion · Basic Infrastructure v1.0",
+    "faction": "Aetherion",
+    "type": "Hoofdgebouw · Elemental Adept",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.3,
+    "viewCenter": [
+      0,
+      1.3,
+      0
+    ],
+    "viewScale": 6.8,
+    "viewPitch": 0.54,
+    "glb": "models/aetherion-elemental-altar.glb",
+    "blend": "",
+    "preview": "previews/aetherion-elemental-altar.svg",
+    "ref": "previews/aetherion-elemental-altar.svg",
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-elemental-altar.glb.gz.part01",
+      "models/aetherion-elemental-altar.glb.gz.part02"
+    ],
+    "glbEncoding": "gzip",
+    "clipViews": {
+      "ElementalSanctuary": {
+        "center": [
+          0,
+          1,
+          0
+        ],
+        "scale": 8.5
+      }
+    }
+  },
+  {
+    "id": "aetherion-summon-portal",
+    "name": "Summon Portal",
+    "code": "Aetherion · Basic Infrastructure v1.0",
+    "faction": "Aetherion",
+    "type": "Unitproductie",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 4,
+    "viewCenter": [
+      0,
+      1.3,
+      0
+    ],
+    "viewScale": 6.8,
+    "viewPitch": 0.54,
+    "glb": "models/aetherion-summon-portal.glb",
+    "blend": "",
+    "preview": "previews/aetherion-summon-portal.svg",
+    "ref": "previews/aetherion-summon-portal.svg",
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-summon-portal.glb.gz.part01"
+    ],
+    "glbEncoding": "gzip",
+    "clipViews": {
+      "SummonGround": {
+        "center": [
+          0,
+          1.3,
+          1
+        ],
+        "scale": 7.8
+      },
+      "SummonAir": {
+        "center": [
+          0,
+          1.7,
+          1
+        ],
+        "scale": 8.2
+      },
+      "GreaterSummoning": {
+        "center": [
+          0,
+          1.3,
+          1
+        ],
+        "scale": 7.8
+      }
+    }
+  },
+  {
+    "id": "aetherion-arcane-sanctum",
+    "name": "Arcane Sanctum",
+    "code": "Aetherion · Basic Infrastructure v1.0",
+    "faction": "Aetherion",
+    "type": "Onderzoeksgebouw",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 3.4,
+    "viewCenter": [
+      0,
+      1.3,
+      0
+    ],
+    "viewScale": 6.6,
+    "viewPitch": 0.54,
+    "glb": "models/aetherion-arcane-sanctum.glb",
+    "blend": "",
+    "preview": "previews/aetherion-arcane-sanctum.svg",
+    "ref": "previews/aetherion-arcane-sanctum.svg",
+    "privateBlend": true,
+    "glbParts": [
+      "models/aetherion-arcane-sanctum.glb.gz.part01"
+    ],
+    "glbEncoding": "gzip",
+    "clipViews": {
+      "SanctumBarrier": {
+        "center": [
+          0,
+          1.7,
+          0
+        ],
+        "scale": 7.7
+      }
+    }
+  }
+]);
