@@ -2186,7 +2186,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "aetherion-tide-guardian",
     "name": "Tide Guardian",
-    "code": "Aetherion · Elemental Combat v1.0",
+    "code": "Aetherion · Elemental Combat v1.1",
     "faction": "Aetherion",
     "type": "Watermagiër",
     "category": "Elemental Combat",
@@ -2200,19 +2200,19 @@ window.VV_CATALOG.push(...[
     ],
     "viewScale": 3.136,
     "viewPitch": 0.4,
-    "glb": "models/aetherion-tide-guardian.glb",
-    "blend": "models/aetherion-tide-guardian.blend",
+    "glb": "models/aetherion-tide-guardian-v2.glb",
+    "blend": "models/aetherion-tide-guardian-v2.blend",
     "preview": "previews/aetherion-tide-guardian.jpg",
     "ref": "references/aetherion-tide-guardian.jpg",
     "glbParts": [
-      "models/aetherion-tide-guardian.glb.gz.part01",
-      "models/aetherion-tide-guardian.glb.gz.part02"
+      "models/aetherion-tide-guardian-v2.glb.gz.part01",
+      "models/aetherion-tide-guardian-v2.glb.gz.part02"
     ],
     "glbEncoding": "gzip",
     "blendParts": [
-      "models/aetherion-tide-guardian.blend.part01",
-      "models/aetherion-tide-guardian.blend.part02",
-      "models/aetherion-tide-guardian.blend.part03"
+      "models/aetherion-tide-guardian-v2.blend.part01",
+      "models/aetherion-tide-guardian-v2.blend.part02",
+      "models/aetherion-tide-guardian-v2.blend.part03"
     ],
     "clipViews": {
       "WaterBurst": {
