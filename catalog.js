@@ -3275,3 +3275,435 @@ window.VV_CATALOG.push(...[
     "selectedLevel": 1
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "xalveth-astra-mind",
+    "name": "Astra’Mind",
+    "code": "Xal’Veth · Psychic & Arcane v1.0",
+    "faction": "Xal’Veth",
+    "type": "Psychische aanval",
+    "category": "Psychic & Arcane",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.12,
+    "viewCenter": [
+      0,
+      1.08,
+      0
+    ],
+    "viewScale": 3.1,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "Unlock – zwevende lotus",
+    "glb": "models/xalveth-astra-mind-l1.glb",
+    "glbParts": [
+      "models/xalveth-astra-mind-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-astra-mind-l1.jpg",
+    "ref": "previews/xalveth-astra-mind-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – zwevende lotus",
+        "glb": "models/xalveth-astra-mind-l1.glb",
+        "glbParts": [
+          "models/xalveth-astra-mind-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Grotere orb",
+        "glb": "models/xalveth-astra-mind-l2.glb",
+        "glbParts": [
+          "models/xalveth-astra-mind-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Extra focuskristal",
+        "glb": "models/xalveth-astra-mind-l3.glb",
+        "glbParts": [
+          "models/xalveth-astra-mind-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Dubbele orb",
+        "glb": "models/xalveth-astra-mind-l4.glb",
+        "glbParts": [
+          "models/xalveth-astra-mind-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Psychic Singularity",
+        "glb": "models/xalveth-astra-mind-l5.glb",
+        "glbParts": [
+          "models/xalveth-astra-mind-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Orb_Attack": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 3.9
+      },
+      "Dual_Orbs": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 3.9
+      },
+      "Mind_Control": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Dual_Control": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Heal": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Parallel_Heal": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Psychic_Singularity": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 4.2
+      },
+      "Abyssal_Rebirth": {
+        "center": [
+          0,
+          1,
+          0.7
+        ],
+        "scale": 4.2
+      }
+    }
+  },
+  {
+    "id": "xalveth-voidseer",
+    "name": "Voidseer",
+    "code": "Xal’Veth · Psychic & Arcane v1.0",
+    "faction": "Xal’Veth",
+    "type": "Mind control",
+    "category": "Psychic & Arcane",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.18,
+    "viewCenter": [
+      0,
+      1.08,
+      0
+    ],
+    "viewScale": 3.1,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "Unlock – geest overnemen",
+    "glb": "models/xalveth-voidseer-l1.glb",
+    "glbParts": [
+      "models/xalveth-voidseer-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-voidseer-l1.jpg",
+    "ref": "previews/xalveth-voidseer-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – geest overnemen",
+        "glb": "models/xalveth-voidseer-l1.glb",
+        "glbParts": [
+          "models/xalveth-voidseer-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Langere controlestroom",
+        "glb": "models/xalveth-voidseer-l2.glb",
+        "glbParts": [
+          "models/xalveth-voidseer-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Extra carapace",
+        "glb": "models/xalveth-voidseer-l3.glb",
+        "glbParts": [
+          "models/xalveth-voidseer-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Langere controle",
+        "glb": "models/xalveth-voidseer-l4.glb",
+        "glbParts": [
+          "models/xalveth-voidseer-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Twee doelen",
+        "glb": "models/xalveth-voidseer-l5.glb",
+        "glbParts": [
+          "models/xalveth-voidseer-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Orb_Attack": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 3.9
+      },
+      "Dual_Orbs": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 3.9
+      },
+      "Mind_Control": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Dual_Control": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Heal": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Parallel_Heal": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Psychic_Singularity": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 4.2
+      },
+      "Abyssal_Rebirth": {
+        "center": [
+          0,
+          1,
+          0.7
+        ],
+        "scale": 4.2
+      }
+    }
+  },
+  {
+    "id": "xalveth-void-surgeon",
+    "name": "Void Surgeon",
+    "code": "Xal’Veth · Psychic & Arcane v1.0",
+    "faction": "Xal’Veth",
+    "type": "Genezer",
+    "category": "Psychic & Arcane",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.12,
+    "viewCenter": [
+      0,
+      1.08,
+      0
+    ],
+    "viewScale": 3.1,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "Unlock – genezing",
+    "glb": "models/xalveth-void-surgeon-l1.glb",
+    "glbParts": [
+      "models/xalveth-void-surgeon-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-void-surgeon-l1.jpg",
+    "ref": "previews/xalveth-void-surgeon-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – genezing",
+        "glb": "models/xalveth-void-surgeon-l1.glb",
+        "glbParts": [
+          "models/xalveth-void-surgeon-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Krachtigere stroom",
+        "glb": "models/xalveth-void-surgeon-l2.glb",
+        "glbParts": [
+          "models/xalveth-void-surgeon-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Langere stroom",
+        "glb": "models/xalveth-void-surgeon-l3.glb",
+        "glbParts": [
+          "models/xalveth-void-surgeon-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Dubbele genezing",
+        "glb": "models/xalveth-void-surgeon-l4.glb",
+        "glbParts": [
+          "models/xalveth-void-surgeon-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Abyssal Rebirth",
+        "glb": "models/xalveth-void-surgeon-l5.glb",
+        "glbParts": [
+          "models/xalveth-void-surgeon-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Orb_Attack": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 3.9
+      },
+      "Dual_Orbs": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 3.9
+      },
+      "Mind_Control": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Dual_Control": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Heal": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Parallel_Heal": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.2
+      },
+      "Psychic_Singularity": {
+        "center": [
+          0,
+          1.1,
+          0.7
+        ],
+        "scale": 4.2
+      },
+      "Abyssal_Rebirth": {
+        "center": [
+          0,
+          1,
+          0.7
+        ],
+        "scale": 4.2
+      }
+    }
+  }
+]);
