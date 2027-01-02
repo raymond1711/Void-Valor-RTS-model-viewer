@@ -6147,3 +6147,31 @@ for (const m of window.VV_CATALOG) {const hd=AETHERION_HD_20[m.id];if(!hd)contin
 
 // Worker preview framing is now individual, not the shared economy-building frame.
 for (const m of window.VV_CATALOG) {if(m.id==='aetherion-worker-elf-male'||m.id==='aetherion-worker-elf-female'){m.viewCenter=[0,m.heightM*.48,0];m.viewScale=2.2;m.viewPitch=.37;m.rts=true;}}
+
+
+// Aetherion building visual revision v2.1 – permanent priestess and recessed ley-line fracture.
+const AETHERION_BUILDING_V21 = {
+  "aetherion-ley-line-rift": {
+    "preview": "previews/aetherion-hd-v2-1/aetherion-ley-line-rift.jpg",
+    "glb": "models/aetherion-hd-v2-1/aetherion-ley-line-rift.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2-1/aetherion-ley-line-rift.glb.gz.part01",
+      "models/aetherion-hd-v2-1/aetherion-ley-line-rift.glb.gz.part02",
+      "models/aetherion-hd-v2-1/aetherion-ley-line-rift.glb.gz.part03"
+    ]
+  },
+  "aetherion-elemental-altar": {
+    "preview": "previews/aetherion-hd-v2-1/aetherion-elemental-altar.jpg",
+    "glb": "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part01",
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part02",
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part03",
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part04",
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part05",
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part06",
+      "models/aetherion-hd-v2-1/aetherion-elemental-altar.glb.gz.part07"
+    ]
+  }
+};
+for(const m of window.VV_CATALOG){const hd=AETHERION_BUILDING_V21[m.id];if(!hd)continue;Object.assign(m,hd,{code:"Aetherion · High Detail v2.1",glbEncoding:"gzip",privateBlend:true,previewOnly:false});if(m.id==="aetherion-elemental-altar"){m.viewCenter=[0,1.10,0];m.viewScale=5.85;m.viewPitch=.5;m.clipViews={...m.clipViews,Ritual:{center:[0,1.1,0],scale:5.85}};}if(m.id==="aetherion-ley-line-rift"){m.groundClip=false;m.viewCenter=[0,.48,0];m.viewScale=6.7;m.viewPitch=.76;m.clipViews={...m.clipViews,Channelers_0:{center:[0,-.08,0],scale:5.5}};}}
