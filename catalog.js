@@ -3046,13 +3046,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-acolyte",
     "name": "Void Acolyte",
-    "code": "Xal’Veth · Void Infantry v1.2",
+    "code": "Xal’Veth · Void Infantry v1.3",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.09,
+    "heightM": 2.26,
     "viewCenter": [
       0,
       1.05,
@@ -3123,13 +3123,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-rift-hunter",
     "name": "Rift Hunter",
-    "code": "Xal’Veth · Void Infantry v1.1",
+    "code": "Xal’Veth · Void Infantry v1.3",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.09,
+    "heightM": 2.03,
     "viewCenter": [
       0,
       1.05,
@@ -3200,13 +3200,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-night-piercer",
     "name": "Night Piercer",
-    "code": "Xal’Veth · Void Infantry v1.2",
+    "code": "Xal’Veth · Void Infantry v1.3",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.09,
+    "heightM": 2.15,
     "viewCenter": [
       0,
       1.05,
@@ -3280,13 +3280,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-astra-mind",
     "name": "Astra’Mind",
-    "code": "Xal’Veth · Psychic & Arcane v1.0",
+    "code": "Xal’Veth · Psychic & Arcane v1.3",
     "faction": "Xal’Veth",
     "type": "Psychische aanval",
     "category": "Psychic & Arcane",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.12,
+    "heightM": 2.1,
     "viewCenter": [
       0,
       1.08,
@@ -3423,13 +3423,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-voidseer",
     "name": "Voidseer",
-    "code": "Xal’Veth · Psychic & Arcane v1.0",
+    "code": "Xal’Veth · Psychic & Arcane v1.3",
     "faction": "Xal’Veth",
     "type": "Mind control",
     "category": "Psychic & Arcane",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.18,
+    "heightM": 2.17,
     "viewCenter": [
       0,
       1.08,
@@ -3566,7 +3566,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-surgeon",
     "name": "Void Surgeon",
-    "code": "Xal’Veth · Psychic & Arcane v1.0",
+    "code": "Xal’Veth · Psychic & Arcane v1.3",
     "faction": "Xal’Veth",
     "type": "Genezer",
     "category": "Psychic & Arcane",
@@ -3712,13 +3712,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-voidstalker",
     "name": "Voidstalker",
-    "code": "Xal’Veth · Void Archery v1.1",
+    "code": "Xal’Veth · Void Archery v1.3",
     "faction": "Xal’Veth",
     "type": "Sniper",
     "category": "Void Archery",
     "skeletal": true,
     "rts": true,
-    "heightM": 2,
+    "heightM": 2.17,
     "viewCenter": [
       0,
       1.08,
@@ -3847,13 +3847,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-plague-of-echoes",
     "name": "Plague of Echoes",
-    "code": "Xal’Veth · Void Archery v1.1",
+    "code": "Xal’Veth · Void Archery v1.3",
     "faction": "Xal’Veth",
     "type": "Multi-target / artillerie",
     "category": "Void Archery",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.27,
+    "heightM": 2.28,
     "viewCenter": [
       0,
       1.08,
@@ -3985,19 +3985,19 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-leech",
     "name": "Corruption Leech",
-    "code": "Xal’Veth · Corruption Beasts v1.2",
+    "code": "Xal’Veth · Corruption Beasts v1.3",
     "faction": "Xal’Veth",
     "type": "Ondergronds / melee",
     "category": "Corruption Beasts",
     "skeletal": true,
     "rts": true,
-    "heightM": 1.52,
+    "heightM": 2.55,
     "viewCenter": [
-      0,
-      0.55,
-      -0.15
+      0.0,
+      0.9075,
+      -0.24749999999999997
     ],
-    "viewScale": 4.8,
+    "viewScale": 7.919999999999999,
     "viewPitch": 0.44,
     "groundClip": true,
     "level": 1,
@@ -4062,35 +4062,35 @@ window.VV_CATALOG.push(...[
     "clipViews": {
       "Burrow_Locomotion": {
         "center": [
-          0,
-          0.35,
-          -0.12
+          0.0,
+          0.5774999999999999,
+          -0.19799999999999998
         ],
-        "scale": 4.9
+        "scale": 8.085
       },
       "Dive": {
         "center": [
-          0,
-          0.35,
-          -0.12
+          0.0,
+          0.5774999999999999,
+          -0.19799999999999998
         ],
-        "scale": 4.9
+        "scale": 8.085
       },
       "Emerge": {
         "center": [
-          0,
-          0.35,
-          -0.12
+          0.0,
+          0.5774999999999999,
+          -0.19799999999999998
         ],
-        "scale": 4.9
+        "scale": 8.085
       },
       "Abyssal_Ambush": {
         "center": [
-          0,
-          0.65,
-          0.3
+          0.0,
+          1.0725,
+          0.49499999999999994
         ],
-        "scale": 5.1
+        "scale": 8.415
       }
     }
   },
@@ -4834,146 +4834,21 @@ window.VV_CATALOG.push(...[
     }
   },
   {
-    "id": "xalveth-forbidden-whispers",
-    "name": "Forbidden Whispers",
-    "code": "Xal’Veth · Infrastructure & Economy v1.0",
-    "faction": "Xal’Veth",
-    "type": "Humanoïde productie",
-    "category": "Stationaire gebouwen",
-    "skeletal": true,
-    "rts": true,
-    "heightM": 1.9,
-    "viewCenter": [
-      0,
-      0.85,
-      0
-    ],
-    "viewScale": 3.1,
-    "viewPitch": 0.49,
-    "level": 1,
-    "label": "Forbidden Knowledge",
-    "glb": "models/xalveth-forbidden-whispers-l1.glb",
-    "glbParts": [
-      "models/xalveth-forbidden-whispers-l1.glb.gz"
-    ],
-    "glbEncoding": "gzip",
-    "blend": "",
-    "privateBlend": true,
-    "preview": "previews/xalveth-forbidden-whispers-l1.jpg",
-    "ref": "previews/xalveth-forbidden-whispers-l1.jpg",
-    "levelModels": [
-      {
-        "level": 1,
-        "label": "Forbidden Knowledge",
-        "glb": "models/xalveth-forbidden-whispers-l1.glb",
-        "glbParts": [
-          "models/xalveth-forbidden-whispers-l1.glb.gz"
-        ],
-        "glbEncoding": "gzip",
-        "viewCenter": [
-          0,
-          0.85,
-          0
-        ],
-        "viewScale": 3.1
-      },
-      {
-        "level": 2,
-        "label": "Empowered Scriptures",
-        "glb": "models/xalveth-forbidden-whispers-l2.glb",
-        "glbParts": [
-          "models/xalveth-forbidden-whispers-l2.glb.gz"
-        ],
-        "glbEncoding": "gzip",
-        "viewCenter": [
-          0,
-          0.85,
-          0
-        ],
-        "viewScale": 3.1
-      },
-      {
-        "level": 3,
-        "label": "Accelerated Rituals",
-        "glb": "models/xalveth-forbidden-whispers-l3.glb",
-        "glbParts": [
-          "models/xalveth-forbidden-whispers-l3.glb.gz"
-        ],
-        "glbEncoding": "gzip",
-        "viewCenter": [
-          0,
-          0.85,
-          0
-        ],
-        "viewScale": 3.1
-      },
-      {
-        "level": 4,
-        "label": "Efficient Manifestation",
-        "glb": "models/xalveth-forbidden-whispers-l4.glb",
-        "glbParts": [
-          "models/xalveth-forbidden-whispers-l4.glb.gz"
-        ],
-        "glbEncoding": "gzip",
-        "viewCenter": [
-          0,
-          0.85,
-          0
-        ],
-        "viewScale": 3.1
-      },
-      {
-        "level": 5,
-        "label": "Dual Invocation",
-        "glb": "models/xalveth-forbidden-whispers-l5.glb",
-        "glbParts": [
-          "models/xalveth-forbidden-whispers-l5.glb.gz"
-        ],
-        "glbEncoding": "gzip",
-        "viewCenter": [
-          0,
-          0.85,
-          0
-        ],
-        "viewScale": 3.1
-      }
-    ],
-    "selectedLevel": 1,
-    "clipViews": {
-      "Invoke_Unit": {
-        "center": [
-          0.4,
-          1,
-          0.25
-        ],
-        "scale": 4.5
-      },
-      "Dual_Invocation": {
-        "center": [
-          0,
-          1,
-          0.25
-        ],
-        "scale": 5
-      }
-    }
-  },
-  {
     "id": "xalveth-forbidden-sanctum",
     "name": "Forbidden Sanctum",
-    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "code": "Xal’Veth · Infrastructure & Economy v1.3",
     "faction": "Xal’Veth",
     "type": "Onderzoek",
     "category": "Stationaire gebouwen",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.75,
+    "heightM": 2.8,
     "viewCenter": [
       0,
       1.25,
       0
     ],
-    "viewScale": 4.3,
+    "viewScale": 3.8,
     "viewPitch": 0.49,
     "level": 1,
     "label": "Forbidden Ascension",
@@ -5069,19 +4944,19 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-rift",
     "name": "Void Rift",
-    "code": "Xal’Veth · Infrastructure & Economy v1.2",
+    "code": "Xal’Veth · Infrastructure & Economy v1.3",
     "faction": "Xal’Veth",
     "type": "Inkomsten en Herald-productie",
     "category": "Commandocentra & economie",
     "skeletal": true,
     "rts": true,
-    "heightM": 1.4,
+    "heightM": 0.73,
     "viewCenter": [
       0,
-      0.6,
+      1.05,
       0
     ],
-    "viewScale": 5.6,
+    "viewScale": 5.7,
     "viewPitch": 0.49,
     "level": 1,
     "label": "Abyssal Extraction – 1 Herald",
@@ -5172,7 +5047,96 @@ window.VV_CATALOG.push(...[
       }
     ],
     "selectedLevel": 1,
-    "clipViews": {"Invoke_Herald": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_1": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_2": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_3": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_4": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_5": {"center":[0,0.65,0],"scale":5.9}}
+    "clipViews": {
+      "Invoke_Herald": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Invoke_Herald_1": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Invoke_Herald_2": {
+        "center": [
+          0,
+          0.65,
+          0
+        ],
+        "scale": 5.9
+      },
+      "Invoke_Herald_3": {
+        "center": [
+          0,
+          0.65,
+          0
+        ],
+        "scale": 5.9
+      },
+      "Invoke_Herald_4": {
+        "center": [
+          0,
+          0.65,
+          0
+        ],
+        "scale": 5.9
+      },
+      "Invoke_Herald_5": {
+        "center": [
+          0,
+          0.65,
+          0
+        ],
+        "scale": 5.9
+      },
+      "Channel_1_Heralds": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Channel_2_Heralds": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Channel_3_Heralds": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Channel_4_Heralds": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Channel_5_Heralds": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 6.2
+      }
+    }
   },
   {
     "id": "xalveth-corruption-hive",
@@ -5422,7 +5386,14 @@ window.VV_CATALOG.push(...[
         ],
         "scale": 5.7
       },
-      "Wall_Crossing_Pulse": {"center":[1.45,0.75,0],"scale":5.7},
+      "Wall_Crossing_Pulse": {
+        "center": [
+          1.45,
+          0.75,
+          0
+        ],
+        "scale": 5.7
+      },
       "Disconnect_Field": {
         "center": [
           1.45,
@@ -5444,19 +5415,19 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-chamber",
     "name": "Corruption Chamber",
-    "code": "Xal’Veth · Infrastructure & Economy v1.1",
+    "code": "Xal’Veth · Infrastructure & Economy v1.3",
     "faction": "Xal’Veth",
-    "type": "Zware grondproductie",
+    "type": "Productiegebouw · grondunits en humanoids",
     "category": "Stationaire gebouwen",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.8,
+    "heightM": 2.44,
     "viewCenter": [
       0,
-      1.25,
+      1.05,
       0
     ],
-    "viewScale": 5.5,
+    "viewScale": 4.9,
     "viewPitch": 0.49,
     "level": 1,
     "label": "Beast Manifestation",
@@ -5550,30 +5521,46 @@ window.VV_CATALOG.push(...[
     "clipViews": {
       "Dual_Manifestation": {
         "center": [
-          0,
-          1.3,
-          -0.25
+          0.0,
+          1.105,
+          -0.2125
         ],
-        "scale": 7
+        "scale": 6.16
+      },
+      "Invoke_Unit": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 5.0
+      },
+      "Dual_Invocation": {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "scale": 5.5
       }
     }
   },
   {
     "id": "xalveth-abyssal-nest",
     "name": "Abyssal Nest",
-    "code": "Xal’Veth · Infrastructure & Economy v1.1",
+    "code": "Xal’Veth · Infrastructure & Economy v1.3",
     "faction": "Xal’Veth",
     "type": "Luchtproductie",
     "category": "Stationaire gebouwen",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.3,
+    "heightM": 2.42,
     "viewCenter": [
       0,
-      1.1,
+      1.05,
       0
     ],
-    "viewScale": 5.4,
+    "viewScale": 4.9,
     "viewPitch": 0.49,
     "level": 1,
     "label": "Aerial Manifestation",
@@ -5667,24 +5654,24 @@ window.VV_CATALOG.push(...[
     "clipViews": {
       "Dual_Brood": {
         "center": [
-          2.3,
-          1.1,
-          0
+          1.9549999999999998,
+          0.935,
+          0.0
         ],
-        "scale": 9.5
+        "scale": 8.36
       }
     }
   },
   {
     "id": "xalveth-rift-weaver",
     "name": "Rift Weaver",
-    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "code": "Xal’Veth · Infrastructure & Economy v1.3",
     "faction": "Xal’Veth",
     "type": "Worker · bouwen en repareren",
     "category": "Werkers",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.08,
+    "heightM": 2.04,
     "viewCenter": [
       0,
       1.05,
@@ -5803,13 +5790,13 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyss-herald",
     "name": "Abyss Herald",
-    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "code": "Xal’Veth · Infrastructure & Economy v1.3",
     "faction": "Xal’Veth",
     "type": "Gebouwgebonden ritualist · niet bestuurbaar",
     "category": "Werkers",
     "skeletal": true,
     "rts": true,
-    "heightM": 2.35,
+    "heightM": 2.32,
     "viewCenter": [
       0,
       1.1,
