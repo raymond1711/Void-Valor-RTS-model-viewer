@@ -5905,3 +5905,7 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+
+// Nexari detailed alloy visual update (all existing base designs and kits).
+for(const m of window.VV_CATALOG){if(m.faction==="Nexari"&&!m.painted){m.code="Nexari · High Detail v1.0";m.nexariEnhanced=true;}}
