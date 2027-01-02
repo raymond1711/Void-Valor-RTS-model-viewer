@@ -5993,55 +5993,157 @@ const AETHERION_HD_20 = {
   },
   "aetherion-ignifer": {
     "preview": "previews/aetherion-hd-v2/aetherion-ignifer.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-ignifer.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part06",
+      "models/aetherion-hd-v2/aetherion-ignifer.glb.gz.part07"
+    ]
   },
   "aetherion-ley-line-rift": {
     "preview": "previews/aetherion-hd-v2/aetherion-ley-line-rift.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-ley-line-rift.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-ley-line-rift.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-ley-line-rift.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-ley-line-rift.glb.gz.part03"
+    ]
   },
   "aetherion-quicksand": {
     "preview": "previews/aetherion-hd-v2/aetherion-quicksand.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-quicksand.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-quicksand.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-quicksand.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-quicksand.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-quicksand.glb.gz.part04"
+    ]
   },
   "aetherion-seraphael": {
     "preview": "previews/aetherion-hd-v2/aetherion-seraphael.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-seraphael.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-seraphael.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-seraphael.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-seraphael.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-seraphael.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-seraphael.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-seraphael.glb.gz.part06"
+    ]
   },
   "aetherion-spark-runner": {
     "preview": "previews/aetherion-hd-v2/aetherion-spark-runner.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-spark-runner.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-spark-runner.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-spark-runner.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-spark-runner.glb.gz.part03"
+    ]
   },
   "aetherion-spellweaver-adept": {
     "preview": "previews/aetherion-hd-v2/aetherion-spellweaver-adept.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-spellweaver-adept.glb.gz.part06"
+    ]
   },
   "aetherion-storm-dragon": {
     "preview": "previews/aetherion-hd-v2/aetherion-storm-dragon.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-storm-dragon.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-storm-dragon.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-storm-dragon.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-storm-dragon.glb.gz.part03"
+    ]
   },
   "aetherion-storm-spire": {
     "preview": "previews/aetherion-hd-v2/aetherion-storm-spire.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-storm-spire.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-storm-spire.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-storm-spire.glb.gz.part02"
+    ]
   },
   "aetherion-stormfury": {
     "preview": "previews/aetherion-hd-v2/aetherion-stormfury.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-stormfury.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-stormfury.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-stormfury.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-stormfury.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-stormfury.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-stormfury.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-stormfury.glb.gz.part06"
+    ]
   },
   "aetherion-summon-portal": {
     "preview": "previews/aetherion-hd-v2/aetherion-summon-portal.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-summon-portal.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-summon-portal.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-summon-portal.glb.gz.part02"
+    ]
   },
   "aetherion-tide-guardian": {
     "preview": "previews/aetherion-hd-v2/aetherion-tide-guardian.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-tide-guardian.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-tide-guardian.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-tide-guardian.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-tide-guardian.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-tide-guardian.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-tide-guardian.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-tide-guardian.glb.gz.part06"
+    ]
   },
   "aetherion-worker-elf-female": {
     "preview": "previews/aetherion-hd-v2/aetherion-worker-elf-female.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-worker-elf-female.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-worker-elf-female.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-worker-elf-female.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-worker-elf-female.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-worker-elf-female.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-worker-elf-female.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-worker-elf-female.glb.gz.part06"
+    ]
   },
   "aetherion-worker-elf-male": {
     "preview": "previews/aetherion-hd-v2/aetherion-worker-elf-male.jpg",
-    "complete": false
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-worker-elf-male.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-worker-elf-male.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-worker-elf-male.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-worker-elf-male.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-worker-elf-male.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-worker-elf-male.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-worker-elf-male.glb.gz.part06"
+    ]
   }
 };
 for (const m of window.VV_CATALOG) {const hd=AETHERION_HD_20[m.id];if(!hd)continue;m.preview=hd.preview;if(hd.complete){Object.assign(m,{code:"Aetherion · High Detail v2.0",glb:hd.glb,glbParts:hd.glbParts,glbEncoding:"gzip",blend:"",blendParts:[],privateBlend:true,previewOnly:false});}else{m.code=m.previewOnly?"Aetherion · HD v2.0 render":"Aetherion · HD v2.0 render / 3D vorige versie";}}
+
+// Worker preview framing is now individual, not the shared economy-building frame.
+for (const m of window.VV_CATALOG) {if(m.id==='aetherion-worker-elf-male'||m.id==='aetherion-worker-elf-female'){m.viewCenter=[0,m.heightM*.48,0];m.viewScale=2.2;m.viewPitch=.37;m.rts=true;}}
