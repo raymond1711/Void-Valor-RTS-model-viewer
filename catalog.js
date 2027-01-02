@@ -4295,3 +4295,297 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "xalveth-corruption-swarm",
+    "name": "Corruption Swarm",
+    "code": "Xal’Veth · Aerial Corruption v1.0",
+    "faction": "Xal’Veth",
+    "type": "Luchtzwerm · grond/lucht",
+    "category": "Aerial Corruption",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.25,
+    "viewCenter": [
+      0,
+      1.65,
+      0
+    ],
+    "viewScale": 4.8,
+    "viewPitch": 0.44,
+    "level": 1,
+    "label": "Unlock – 5 bugs",
+    "glb": "models/xalveth-corruption-swarm-l1.glb",
+    "glbParts": [
+      "models/xalveth-corruption-swarm-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-corruption-swarm-l1.jpg",
+    "ref": "previews/xalveth-corruption-swarm-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – 5 bugs",
+        "glb": "models/xalveth-corruption-swarm-l1.glb",
+        "glbParts": [
+          "models/xalveth-corruption-swarm-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Venomous Mandibles",
+        "glb": "models/xalveth-corruption-swarm-l2.glb",
+        "glbParts": [
+          "models/xalveth-corruption-swarm-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Accelerated Wings",
+        "glb": "models/xalveth-corruption-swarm-l3.glb",
+        "glbParts": [
+          "models/xalveth-corruption-swarm-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Swarm Expansion – 7 bugs",
+        "glb": "models/xalveth-corruption-swarm-l4.glb",
+        "glbParts": [
+          "models/xalveth-corruption-swarm-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Endless Infestation",
+        "glb": "models/xalveth-corruption-swarm-l5.glb",
+        "glbParts": [
+          "models/xalveth-corruption-swarm-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Air_Combat": {
+        "center": [
+          0,
+          1.65,
+          0.3
+        ],
+        "scale": 5.1
+      },
+      "Dive_Attack": {
+        "center": [
+          0,
+          1.3,
+          0.3
+        ],
+        "scale": 5.1
+      },
+      "Formation": {
+        "center": [
+          0,
+          1.65,
+          0
+        ],
+        "scale": 5.7
+      },
+      "Endless_Infestation": {
+        "center": [
+          0,
+          1.65,
+          0
+        ],
+        "scale": 5.1
+      }
+    }
+  },
+  {
+    "id": "xalveth-abyssal-stinger",
+    "name": "Abyssal Stinger",
+    "code": "Xal’Veth · Aerial Corruption v1.0",
+    "faction": "Xal’Veth",
+    "type": "Zware vliegunit · grond/lucht",
+    "category": "Aerial Corruption",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.95,
+    "viewCenter": [
+      0,
+      1.95,
+      -0.25
+    ],
+    "viewScale": 5.8,
+    "viewPitch": 0.44,
+    "level": 1,
+    "label": "Unlock – Stinger Manifestation",
+    "glb": "models/xalveth-abyssal-stinger-l1.glb",
+    "glbParts": [
+      "models/xalveth-abyssal-stinger-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-abyssal-stinger-l1.jpg",
+    "ref": "previews/xalveth-abyssal-stinger-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – Stinger Manifestation",
+        "glb": "models/xalveth-abyssal-stinger-l1.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-stinger-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Concentrated Venom",
+        "glb": "models/xalveth-abyssal-stinger-l2.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-stinger-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Obsidian Exoskeleton",
+        "glb": "models/xalveth-abyssal-stinger-l3.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-stinger-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Corrosive Sting",
+        "glb": "models/xalveth-abyssal-stinger-l4.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-stinger-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Abyssal Barrage",
+        "glb": "models/xalveth-abyssal-stinger-l5.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-stinger-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Tail_Shot_Ground": {
+        "center": [
+          0,
+          1.4,
+          1
+        ],
+        "scale": 6.8
+      },
+      "Tail_Shot_Air": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 6.8
+      },
+      "Abyssal_Barrage_Ground": {
+        "center": [
+          0,
+          1.4,
+          1
+        ],
+        "scale": 6.8
+      },
+      "Abyssal_Barrage_Air": {
+        "center": [
+          0,
+          2.1,
+          1
+        ],
+        "scale": 6.8
+      },
+      "Corrosive_Sting": {
+        "center": [
+          0,
+          1.4,
+          1
+        ],
+        "scale": 6.8
+      }
+    }
+  },
+  {
+    "id": "xalveth-corruption-bug",
+    "name": "Corruption Bug",
+    "code": "Xal’Veth · Gedeeld Hive/Swarm-model",
+    "faction": "Xal’Veth",
+    "type": "Gebouw- / zwermonderdeel",
+    "category": "Aerial Corruption",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 0.6,
+    "viewCenter": [
+      0,
+      0,
+      0
+    ],
+    "viewScale": 1.7,
+    "viewPitch": 0.44,
+    "level": 1,
+    "label": "Basisbug – Hive / Swarm L1",
+    "glb": "models/xalveth-corruption-bug-l1.glb",
+    "glbParts": [
+      "models/xalveth-corruption-bug-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-corruption-bug-l1.jpg",
+    "ref": "previews/xalveth-corruption-bug-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Basisbug – Hive / Swarm L1",
+        "glb": "models/xalveth-corruption-bug-l1.glb",
+        "glbParts": [
+          "models/xalveth-corruption-bug-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Swarm L2 – grotere kaken",
+        "glb": "models/xalveth-corruption-bug-l2.glb",
+        "glbParts": [
+          "models/xalveth-corruption-bug-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Swarm L3–L5 – snellere vleugels",
+        "glb": "models/xalveth-corruption-bug-l3.glb",
+        "glbParts": [
+          "models/xalveth-corruption-bug-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "levelControlLabel": "Visueel onderdeel (geen eigen research)",
+    "clipViews": {}
+  }
+]);
