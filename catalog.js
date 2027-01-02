@@ -5911,3 +5911,137 @@ window.VV_CATALOG.push(...[
 
 // Nexari detailed alloy visual update (all existing base designs and kits).
 for(const m of window.VV_CATALOG){if(m.faction==="Nexari"&&!m.painted){m.code="Nexari · High Detail v1.0";m.nexariEnhanced=true;}}
+
+
+// Aetherion HD 2.0 – validated meshes and current render previews.
+const AETHERION_HD_20 = {
+  "aetherion-arcane-harmonist": {
+    "preview": "previews/aetherion-hd-v2/aetherion-arcane-harmonist.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part06",
+      "models/aetherion-hd-v2/aetherion-arcane-harmonist.glb.gz.part07"
+    ]
+  },
+  "aetherion-arcane-marksman": {
+    "preview": "previews/aetherion-hd-v2/aetherion-arcane-marksman.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-arcane-marksman.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-arcane-marksman.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-arcane-marksman.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-arcane-marksman.glb.gz.part03"
+    ]
+  },
+  "aetherion-arcane-sanctum": {
+    "preview": "previews/aetherion-hd-v2/aetherion-arcane-sanctum.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-arcane-sanctum.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-arcane-sanctum.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-arcane-sanctum.glb.gz.part02"
+    ]
+  },
+  "aetherion-earthen-grasp": {
+    "preview": "previews/aetherion-hd-v2/aetherion-earthen-grasp.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-earthen-grasp.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-earthen-grasp.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-earthen-grasp.glb.gz.part02"
+    ]
+  },
+  "aetherion-elemental-altar": {
+    "preview": "previews/aetherion-hd-v2/aetherion-elemental-altar.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-elemental-altar.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-elemental-altar.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-elemental-altar.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-elemental-altar.glb.gz.part03"
+    ]
+  },
+  "aetherion-essence-channeler": {
+    "preview": "previews/aetherion-hd-v2/aetherion-essence-channeler.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-essence-channeler.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part03",
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part04",
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part05",
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part06",
+      "models/aetherion-hd-v2/aetherion-essence-channeler.glb.gz.part07"
+    ]
+  },
+  "aetherion-frost-initiate": {
+    "preview": "previews/aetherion-hd-v2/aetherion-frost-initiate.jpg",
+    "complete": true,
+    "glb": "models/aetherion-hd-v2/aetherion-frost-initiate.glb",
+    "glbParts": [
+      "models/aetherion-hd-v2/aetherion-frost-initiate.glb.gz.part01",
+      "models/aetherion-hd-v2/aetherion-frost-initiate.glb.gz.part02",
+      "models/aetherion-hd-v2/aetherion-frost-initiate.glb.gz.part03"
+    ]
+  },
+  "aetherion-ignifer": {
+    "preview": "previews/aetherion-hd-v2/aetherion-ignifer.jpg",
+    "complete": false
+  },
+  "aetherion-ley-line-rift": {
+    "preview": "previews/aetherion-hd-v2/aetherion-ley-line-rift.jpg",
+    "complete": false
+  },
+  "aetherion-quicksand": {
+    "preview": "previews/aetherion-hd-v2/aetherion-quicksand.jpg",
+    "complete": false
+  },
+  "aetherion-seraphael": {
+    "preview": "previews/aetherion-hd-v2/aetherion-seraphael.jpg",
+    "complete": false
+  },
+  "aetherion-spark-runner": {
+    "preview": "previews/aetherion-hd-v2/aetherion-spark-runner.jpg",
+    "complete": false
+  },
+  "aetherion-spellweaver-adept": {
+    "preview": "previews/aetherion-hd-v2/aetherion-spellweaver-adept.jpg",
+    "complete": false
+  },
+  "aetherion-storm-dragon": {
+    "preview": "previews/aetherion-hd-v2/aetherion-storm-dragon.jpg",
+    "complete": false
+  },
+  "aetherion-storm-spire": {
+    "preview": "previews/aetherion-hd-v2/aetherion-storm-spire.jpg",
+    "complete": false
+  },
+  "aetherion-stormfury": {
+    "preview": "previews/aetherion-hd-v2/aetherion-stormfury.jpg",
+    "complete": false
+  },
+  "aetherion-summon-portal": {
+    "preview": "previews/aetherion-hd-v2/aetherion-summon-portal.jpg",
+    "complete": false
+  },
+  "aetherion-tide-guardian": {
+    "preview": "previews/aetherion-hd-v2/aetherion-tide-guardian.jpg",
+    "complete": false
+  },
+  "aetherion-worker-elf-female": {
+    "preview": "previews/aetherion-hd-v2/aetherion-worker-elf-female.jpg",
+    "complete": false
+  },
+  "aetherion-worker-elf-male": {
+    "preview": "previews/aetherion-hd-v2/aetherion-worker-elf-male.jpg",
+    "complete": false
+  }
+};
+for (const m of window.VV_CATALOG) {const hd=AETHERION_HD_20[m.id];if(!hd)continue;m.preview=hd.preview;if(hd.complete){Object.assign(m,{code:"Aetherion · High Detail v2.0",glb:hd.glb,glbParts:hd.glbParts,glbEncoding:"gzip",blend:"",blendParts:[],privateBlend:true,previewOnly:false});}else{m.code=m.previewOnly?"Aetherion · HD v2.0 render":"Aetherion · HD v2.0 render / 3D vorige versie";}}
