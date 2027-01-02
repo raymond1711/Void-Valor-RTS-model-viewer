@@ -3707,3 +3707,276 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "xalveth-voidstalker",
+    "name": "Voidstalker",
+    "code": "Xal’Veth · Void Archery v1.0",
+    "faction": "Xal’Veth",
+    "type": "Sniper",
+    "category": "Void Archery",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2,
+    "viewCenter": [
+      0,
+      1.08,
+      0.22
+    ],
+    "viewScale": 3.2,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "Unlock – Shadow Archery",
+    "glb": "models/xalveth-voidstalker-l1.glb",
+    "glbParts": [
+      "models/xalveth-voidstalker-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-voidstalker-l1.jpg",
+    "ref": "previews/xalveth-voidstalker-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – Shadow Archery",
+        "glb": "models/xalveth-voidstalker-l1.glb",
+        "glbParts": [
+          "models/xalveth-voidstalker-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Concentrated Arrows",
+        "glb": "models/xalveth-voidstalker-l2.glb",
+        "glbParts": [
+          "models/xalveth-voidstalker-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Abyssal Sight",
+        "glb": "models/xalveth-voidstalker-l3.glb",
+        "glbParts": [
+          "models/xalveth-voidstalker-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Void Penetration",
+        "glb": "models/xalveth-voidstalker-l4.glb",
+        "glbParts": [
+          "models/xalveth-voidstalker-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Mark of Oblivion",
+        "glb": "models/xalveth-voidstalker-l5.glb",
+        "glbParts": [
+          "models/xalveth-voidstalker-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Fire_Arrow": {
+        "center": [
+          0,
+          1.1,
+          0.9
+        ],
+        "scale": 4.7
+      },
+      "Void_Penetration": {
+        "center": [
+          0,
+          1.1,
+          1.2
+        ],
+        "scale": 5.2
+      },
+      "Mark_of_Oblivion": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.8
+      },
+      "Echo_Volley": {
+        "center": [
+          0,
+          1.1,
+          0.9
+        ],
+        "scale": 4.7
+      },
+      "Echo_Bombardment": {
+        "center": [
+          0,
+          1.5,
+          1.4
+        ],
+        "scale": 5.8
+      },
+      "Endless_Echoes_Volley": {
+        "center": [
+          0,
+          1.1,
+          0.9
+        ],
+        "scale": 5
+      },
+      "Endless_Echoes_Bombardment": {
+        "center": [
+          0,
+          1.5,
+          1.2
+        ],
+        "scale": 5.8
+      }
+    }
+  },
+  {
+    "id": "xalveth-plague-of-echoes",
+    "name": "Plague of Echoes",
+    "code": "Xal’Veth · Void Archery v1.0",
+    "faction": "Xal’Veth",
+    "type": "Multi-target / artillerie",
+    "category": "Void Archery",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.27,
+    "viewCenter": [
+      0,
+      1.08,
+      0.22
+    ],
+    "viewScale": 3.2,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "Unlock – Volley & Bombardment",
+    "glb": "models/xalveth-plague-of-echoes-l1.glb",
+    "glbParts": [
+      "models/xalveth-plague-of-echoes-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-plague-of-echoes-l1.jpg",
+    "ref": "previews/xalveth-plague-of-echoes-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – Volley & Bombardment",
+        "glb": "models/xalveth-plague-of-echoes-l1.glb",
+        "glbParts": [
+          "models/xalveth-plague-of-echoes-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Amplified Echoes",
+        "glb": "models/xalveth-plague-of-echoes-l2.glb",
+        "glbParts": [
+          "models/xalveth-plague-of-echoes-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Expanded Volley (5 pijlen)",
+        "glb": "models/xalveth-plague-of-echoes-l3.glb",
+        "glbParts": [
+          "models/xalveth-plague-of-echoes-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Abyssal Bombardment",
+        "glb": "models/xalveth-plague-of-echoes-l4.glb",
+        "glbParts": [
+          "models/xalveth-plague-of-echoes-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Endless Echoes",
+        "glb": "models/xalveth-plague-of-echoes-l5.glb",
+        "glbParts": [
+          "models/xalveth-plague-of-echoes-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Fire_Arrow": {
+        "center": [
+          0,
+          1.1,
+          0.9
+        ],
+        "scale": 4.7
+      },
+      "Void_Penetration": {
+        "center": [
+          0,
+          1.1,
+          1.2
+        ],
+        "scale": 5.2
+      },
+      "Mark_of_Oblivion": {
+        "center": [
+          0,
+          1.1,
+          0.8
+        ],
+        "scale": 4.8
+      },
+      "Echo_Volley": {
+        "center": [
+          0,
+          1.1,
+          0.9
+        ],
+        "scale": 4.7
+      },
+      "Echo_Bombardment": {
+        "center": [
+          0,
+          1.5,
+          1.4
+        ],
+        "scale": 5.8
+      },
+      "Endless_Echoes_Volley": {
+        "center": [
+          0,
+          1.1,
+          0.9
+        ],
+        "scale": 5
+      },
+      "Endless_Echoes_Bombardment": {
+        "center": [
+          0,
+          1.5,
+          1.2
+        ],
+        "scale": 5.8
+      }
+    }
+  }
+]);
