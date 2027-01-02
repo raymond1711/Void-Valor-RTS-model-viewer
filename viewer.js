@@ -13,7 +13,7 @@ const lineupIds=['vanguard-shock-trooper-refined','vanguard-enforcer-female-refi
 const lineupNames=['Shock Trooper','Enforcer (V)','Enforcer (M)','Scout','Medic','Engineer','Marksman'];
 const lineupLegend='Van links naar rechts: '+lineupNames.join(' · ');
 function lineupUI(on){if(on&&$('techToggle')){$('techToggle').hidden=true;$('techTools').hidden=true;}for(const id of ['lineupTools','lineupLegend'])if($(id))$(id).hidden=!on;if($('downloads'))$('downloads').hidden=on;if($('lineup'))$('lineup').setAttribute('aria-pressed',String(on));if(on){$('lineupLegend').textContent=lineupLegend;$('ref').classList.remove?.('open')}}
-const categories=['Droids','Werkers','Infanterie','Light Infantry','Elemental Combat','Aerial Combat','Support & Transport','Grondvoertuigen','Luchtmacht','Stationaire gebouwen','Verdediging','Commandocentra & economie','Mobiele gebouwen','Wapens & uitrusting'];
+const categories=['Droids','Werkers','Infanterie','Light Infantry','Elemental Combat','Void Infantry','Psychic & Arcane','Aerial Combat','Support & Transport','Grondvoertuigen','Luchtmacht','Stationaire gebouwen','Verdediging','Commandocentra & economie','Mobiele gebouwen','Wapens & uitrusting'];
 function category(m){if(m.category&&categories.includes(m.category))return m.category;if(m.type==='Worker')return 'Werkers';if(m.nexariInfra)return m.defense?'Verdediging':'Stationaire gebouwen';if(m.flightDrone)return 'Luchtmacht';if(m.groundRobotics)return m.id==='nexari-reinforcement-drone'?'Luchtmacht':'Grondvoertuigen';if(m.faction==='Nexari'&&m.type==='Infanterie')return 'Droids';if(m.type==='Infanterie')return 'Infanterie';if(['Aanvalshelikopter','Luchttransport'].includes(m.type))return 'Luchtmacht';if(['Mobiele commandopost','Mobiele hoofdbasis','Grondstofwinning','Logistiek'].includes(m.type))return 'Commandocentra & economie';if(m.transformable||m.type==='Mobiel gebouw')return 'Mobiele gebouwen';if(['Wapen','Uitrusting'].includes(m.type))return 'Wapens & uitrusting';return 'Grondvoertuigen'}
 const expandedGroups=new Set();let selectedCategory=null;
 function closeMobileNav(){if(window.matchMedia('(max-width:700px)').matches){$('modelNav').classList.remove('navOpen');$('navToggle').setAttribute('aria-expanded','false')}}
@@ -219,6 +219,7 @@ if($('lineup')){$('lineup').onclick=()=>{lineupClose=false;showLineup()};$('line
 function renderList(){groupedModels(current,m=>select(m))}
 $('modelSearch').oninput=renderList;
 for(const f of [...new Set(catalog.map(x=>x.faction))]){const opt=document.createElement('option');opt.value=opt.textContent=f;$('faction').append(opt)}
+document.addEventListener('vv-level-change',e=>select(e.detail,true));
 $('faction').onchange=()=>{renderList();if(current&&$('faction').value!=='all'&&current.faction!==$('faction').value)select(catalog.find(m=>m.faction===$('faction').value))};
 $('armed').onclick=()=>{if(current?.armed){armed=!armed;bent=false;select(current,true)}};$('compare').onclick=()=>{if(current?.comparison){bent=false;select(catalog.find(m=>m.id===current.comparison),true)}};$('bend').onclick=()=>{if(current?.bend&&!armed){bent=!bent;select(current,true)}};
 $('views').onclick=e=>{if(e.target.dataset.view)setView(e.target.dataset.view)};$('reset').onclick=defaultView;

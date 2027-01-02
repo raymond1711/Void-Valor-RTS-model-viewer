@@ -3041,3 +3041,237 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "xalveth-void-acolyte",
+    "name": "Void Acolyte",
+    "code": "Xal’Veth · Void Infantry v1.0",
+    "faction": "Xal’Veth",
+    "type": "Infanterie",
+    "category": "Void Infantry",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.09,
+    "viewCenter": [
+      0,
+      1.05,
+      0
+    ],
+    "viewScale": 2.8,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "unlock",
+    "glb": "models/xalveth-void-acolyte-l1.glb",
+    "glbParts": [
+      "models/xalveth-void-acolyte-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-void-acolyte-l1.jpg",
+    "ref": "previews/xalveth-void-acolyte-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "unlock",
+        "glb": "models/xalveth-void-acolyte-l1.glb",
+        "glbParts": [
+          "models/xalveth-void-acolyte-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "sterkere bliksem",
+        "glb": "models/xalveth-void-acolyte-l2.glb",
+        "glbParts": [
+          "models/xalveth-void-acolyte-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "extra schouderpantser",
+        "glb": "models/xalveth-void-acolyte-l3.glb",
+        "glbParts": [
+          "models/xalveth-void-acolyte-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "langere bliksem",
+        "glb": "models/xalveth-void-acolyte-l4.glb",
+        "glbParts": [
+          "models/xalveth-void-acolyte-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "vertakkende bliksem",
+        "glb": "models/xalveth-void-acolyte-l5.glb",
+        "glbParts": [
+          "models/xalveth-void-acolyte-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1
+  },
+  {
+    "id": "xalveth-rift-hunter",
+    "name": "Rift Hunter",
+    "code": "Xal’Veth · Void Infantry v1.0",
+    "faction": "Xal’Veth",
+    "type": "Infanterie",
+    "category": "Void Infantry",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.09,
+    "viewCenter": [
+      0,
+      1.05,
+      0
+    ],
+    "viewScale": 2.8,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "unlock + rift",
+    "glb": "models/xalveth-rift-hunter-l1.glb",
+    "glbParts": [
+      "models/xalveth-rift-hunter-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-rift-hunter-l1.jpg",
+    "ref": "previews/xalveth-rift-hunter-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "unlock + rift",
+        "glb": "models/xalveth-rift-hunter-l1.glb",
+        "glbParts": [
+          "models/xalveth-rift-hunter-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "sterkere ogen",
+        "glb": "models/xalveth-rift-hunter-l2.glb",
+        "glbParts": [
+          "models/xalveth-rift-hunter-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "schaduwspoor",
+        "glb": "models/xalveth-rift-hunter-l3.glb",
+        "glbParts": [
+          "models/xalveth-rift-hunter-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "grotere rift",
+        "glb": "models/xalveth-rift-hunter-l4.glb",
+        "glbParts": [
+          "models/xalveth-rift-hunter-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "beschermingsringen",
+        "glb": "models/xalveth-rift-hunter-l5.glb",
+        "glbParts": [
+          "models/xalveth-rift-hunter-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1
+  },
+  {
+    "id": "xalveth-night-piercer",
+    "name": "Night Piercer",
+    "code": "Xal’Veth · Void Infantry v1.0",
+    "faction": "Xal’Veth",
+    "type": "Infanterie",
+    "category": "Void Infantry",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.09,
+    "viewCenter": [
+      0,
+      1.05,
+      0
+    ],
+    "viewScale": 2.8,
+    "viewPitch": 0.37,
+    "level": 1,
+    "label": "unlock + sprong",
+    "glb": "models/xalveth-night-piercer-l1.glb",
+    "glbParts": [
+      "models/xalveth-night-piercer-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-night-piercer-l1.jpg",
+    "ref": "previews/xalveth-night-piercer-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "unlock + sprong",
+        "glb": "models/xalveth-night-piercer-l1.glb",
+        "glbParts": [
+          "models/xalveth-night-piercer-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "groter zwaard",
+        "glb": "models/xalveth-night-piercer-l2.glb",
+        "glbParts": [
+          "models/xalveth-night-piercer-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "extra pantser",
+        "glb": "models/xalveth-night-piercer-l3.glb",
+        "glbParts": [
+          "models/xalveth-night-piercer-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "sprongspoor",
+        "glb": "models/xalveth-night-piercer-l4.glb",
+        "glbParts": [
+          "models/xalveth-night-piercer-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "landingsschokgolf",
+        "glb": "models/xalveth-night-piercer-l5.glb",
+        "glbParts": [
+          "models/xalveth-night-piercer-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1
+  }
+]);
