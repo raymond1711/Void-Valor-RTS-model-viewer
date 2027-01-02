@@ -4589,3 +4589,1331 @@ window.VV_CATALOG.push(...[
     "clipViews": {}
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "xalveth-abyssal-citadel",
+    "name": "Abyssal Citadel",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Hoofdgebouw",
+    "category": "Commandocentra & economie",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 3.5,
+    "viewCenter": [
+      0,
+      1.5,
+      0
+    ],
+    "viewScale": 7.3,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Citadel Manifestation",
+    "glb": "models/xalveth-abyssal-citadel-l1.glb",
+    "glbParts": [
+      "models/xalveth-abyssal-citadel-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-abyssal-citadel-l1.jpg",
+    "ref": "previews/xalveth-abyssal-citadel-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Citadel Manifestation",
+        "glb": "models/xalveth-abyssal-citadel-l1.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-citadel-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.5,
+          0
+        ],
+        "viewScale": 7.3
+      },
+      {
+        "level": 2,
+        "label": "Fortified Abyss",
+        "glb": "models/xalveth-abyssal-citadel-l2.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-citadel-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.5,
+          0
+        ],
+        "viewScale": 7.3
+      },
+      {
+        "level": 3,
+        "label": "Expanded Dominion",
+        "glb": "models/xalveth-abyssal-citadel-l3.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-citadel-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.5,
+          0
+        ],
+        "viewScale": 7.3
+      },
+      {
+        "level": 4,
+        "label": "Accelerated Summoning",
+        "glb": "models/xalveth-abyssal-citadel-l4.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-citadel-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.5,
+          0
+        ],
+        "viewScale": 7.3
+      },
+      {
+        "level": 5,
+        "label": "Eternal Citadel",
+        "glb": "models/xalveth-abyssal-citadel-l5.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-citadel-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.5,
+          0
+        ],
+        "viewScale": 7.3
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Build_Area": {
+        "center": [
+          0,
+          1.1,
+          0
+        ],
+        "scale": 8.6
+      },
+      "Regeneration_Field": {
+        "center": [
+          0,
+          1.1,
+          0
+        ],
+        "scale": 8.6
+      }
+    }
+  },
+  {
+    "id": "xalveth-rift-anchor",
+    "name": "Rift Anchor",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Uitbreiding bouwgebied",
+    "category": "Commandocentra & economie",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.95,
+    "viewCenter": [
+      0,
+      1.3,
+      0
+    ],
+    "viewScale": 4.5,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Dimensional Anchoring",
+    "glb": "models/xalveth-rift-anchor-l1.glb",
+    "glbParts": [
+      "models/xalveth-rift-anchor-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-rift-anchor-l1.jpg",
+    "ref": "previews/xalveth-rift-anchor-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Dimensional Anchoring",
+        "glb": "models/xalveth-rift-anchor-l1.glb",
+        "glbParts": [
+          "models/xalveth-rift-anchor-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.3,
+          0
+        ],
+        "viewScale": 4.5
+      },
+      {
+        "level": 2,
+        "label": "Reinforced Anchor",
+        "glb": "models/xalveth-rift-anchor-l2.glb",
+        "glbParts": [
+          "models/xalveth-rift-anchor-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.3,
+          0
+        ],
+        "viewScale": 4.5
+      },
+      {
+        "level": 3,
+        "label": "Expanded Influence",
+        "glb": "models/xalveth-rift-anchor-l3.glb",
+        "glbParts": [
+          "models/xalveth-rift-anchor-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.3,
+          0
+        ],
+        "viewScale": 4.5
+      },
+      {
+        "level": 4,
+        "label": "Rapid Anchoring",
+        "glb": "models/xalveth-rift-anchor-l4.glb",
+        "glbParts": [
+          "models/xalveth-rift-anchor-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.3,
+          0
+        ],
+        "viewScale": 4.5
+      },
+      {
+        "level": 5,
+        "label": "Independent Dominion",
+        "glb": "models/xalveth-rift-anchor-l5.glb",
+        "glbParts": [
+          "models/xalveth-rift-anchor-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.3,
+          0
+        ],
+        "viewScale": 4.5
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Build_Area": {
+        "center": [
+          0,
+          0.9,
+          0
+        ],
+        "scale": 6.4
+      }
+    }
+  },
+  {
+    "id": "xalveth-forbidden-whispers",
+    "name": "Forbidden Whispers",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Humanoïde productie",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.9,
+    "viewCenter": [
+      0,
+      0.85,
+      0
+    ],
+    "viewScale": 3.1,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Forbidden Knowledge",
+    "glb": "models/xalveth-forbidden-whispers-l1.glb",
+    "glbParts": [
+      "models/xalveth-forbidden-whispers-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-forbidden-whispers-l1.jpg",
+    "ref": "previews/xalveth-forbidden-whispers-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Forbidden Knowledge",
+        "glb": "models/xalveth-forbidden-whispers-l1.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-whispers-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.85,
+          0
+        ],
+        "viewScale": 3.1
+      },
+      {
+        "level": 2,
+        "label": "Empowered Scriptures",
+        "glb": "models/xalveth-forbidden-whispers-l2.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-whispers-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.85,
+          0
+        ],
+        "viewScale": 3.1
+      },
+      {
+        "level": 3,
+        "label": "Accelerated Rituals",
+        "glb": "models/xalveth-forbidden-whispers-l3.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-whispers-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.85,
+          0
+        ],
+        "viewScale": 3.1
+      },
+      {
+        "level": 4,
+        "label": "Efficient Manifestation",
+        "glb": "models/xalveth-forbidden-whispers-l4.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-whispers-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.85,
+          0
+        ],
+        "viewScale": 3.1
+      },
+      {
+        "level": 5,
+        "label": "Dual Invocation",
+        "glb": "models/xalveth-forbidden-whispers-l5.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-whispers-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.85,
+          0
+        ],
+        "viewScale": 3.1
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Invoke_Unit": {
+        "center": [
+          0.4,
+          1,
+          0.25
+        ],
+        "scale": 4.5
+      },
+      "Dual_Invocation": {
+        "center": [
+          0,
+          1,
+          0.25
+        ],
+        "scale": 5
+      }
+    }
+  },
+  {
+    "id": "xalveth-forbidden-sanctum",
+    "name": "Forbidden Sanctum",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Onderzoek",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.75,
+    "viewCenter": [
+      0,
+      1.25,
+      0
+    ],
+    "viewScale": 4.3,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Forbidden Ascension",
+    "glb": "models/xalveth-forbidden-sanctum-l1.glb",
+    "glbParts": [
+      "models/xalveth-forbidden-sanctum-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-forbidden-sanctum-l1.jpg",
+    "ref": "previews/xalveth-forbidden-sanctum-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Forbidden Ascension",
+        "glb": "models/xalveth-forbidden-sanctum-l1.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-sanctum-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 4.3
+      },
+      {
+        "level": 2,
+        "label": "Sanctum Protection",
+        "glb": "models/xalveth-forbidden-sanctum-l2.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-sanctum-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 4.3
+      },
+      {
+        "level": 3,
+        "label": "Arcane Archives",
+        "glb": "models/xalveth-forbidden-sanctum-l3.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-sanctum-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 4.3
+      },
+      {
+        "level": 4,
+        "label": "Knowledge Resonance",
+        "glb": "models/xalveth-forbidden-sanctum-l4.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-sanctum-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 4.3
+      },
+      {
+        "level": 5,
+        "label": "Eternal Knowledge",
+        "glb": "models/xalveth-forbidden-sanctum-l5.glb",
+        "glbParts": [
+          "models/xalveth-forbidden-sanctum-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 4.3
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {}
+  },
+  {
+    "id": "xalveth-void-rift",
+    "name": "Void Rift",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Inkomsten en Herald-productie",
+    "category": "Commandocentra & economie",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.4,
+    "viewCenter": [
+      0,
+      0.6,
+      0
+    ],
+    "viewScale": 5.6,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Abyssal Extraction – 1 Herald",
+    "glb": "models/xalveth-void-rift-l1.glb",
+    "glbParts": [
+      "models/xalveth-void-rift-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-void-rift-l1.jpg",
+    "ref": "previews/xalveth-void-rift-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Abyssal Extraction – 1 Herald",
+        "glb": "models/xalveth-void-rift-l1.glb",
+        "glbParts": [
+          "models/xalveth-void-rift-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.6,
+          0
+        ],
+        "viewScale": 5.6
+      },
+      {
+        "level": 2,
+        "label": "Rift Expansion I – 2 Heralds",
+        "glb": "models/xalveth-void-rift-l2.glb",
+        "glbParts": [
+          "models/xalveth-void-rift-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.6,
+          0
+        ],
+        "viewScale": 5.6
+      },
+      {
+        "level": 3,
+        "label": "Rift Expansion II – 3 Heralds",
+        "glb": "models/xalveth-void-rift-l3.glb",
+        "glbParts": [
+          "models/xalveth-void-rift-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.6,
+          0
+        ],
+        "viewScale": 5.6
+      },
+      {
+        "level": 4,
+        "label": "Rift Expansion III – 4 Heralds",
+        "glb": "models/xalveth-void-rift-l4.glb",
+        "glbParts": [
+          "models/xalveth-void-rift-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.6,
+          0
+        ],
+        "viewScale": 5.6
+      },
+      {
+        "level": 5,
+        "label": "Infinite Conduit – 5 Heralds",
+        "glb": "models/xalveth-void-rift-l5.glb",
+        "glbParts": [
+          "models/xalveth-void-rift-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.6,
+          0
+        ],
+        "viewScale": 5.6
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {}
+  },
+  {
+    "id": "xalveth-corruption-hive",
+    "name": "Corruption Hive",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Grond- en luchtverdediging",
+    "category": "Verdediging",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.5,
+    "viewCenter": [
+      0,
+      1.1,
+      0
+    ],
+    "viewScale": 4,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Hive Manifestation – 3 bugs",
+    "glb": "models/xalveth-corruption-hive-l1.glb",
+    "glbParts": [
+      "models/xalveth-corruption-hive-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-corruption-hive-l1.jpg",
+    "ref": "previews/xalveth-corruption-hive-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Hive Manifestation – 3 bugs",
+        "glb": "models/xalveth-corruption-hive-l1.glb",
+        "glbParts": [
+          "models/xalveth-corruption-hive-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 4
+      },
+      {
+        "level": 2,
+        "label": "Reinforced Hive",
+        "glb": "models/xalveth-corruption-hive-l2.glb",
+        "glbParts": [
+          "models/xalveth-corruption-hive-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 4
+      },
+      {
+        "level": 3,
+        "label": "Predatory Brood",
+        "glb": "models/xalveth-corruption-hive-l3.glb",
+        "glbParts": [
+          "models/xalveth-corruption-hive-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 4
+      },
+      {
+        "level": 4,
+        "label": "Expanded Brood – 5 bugs",
+        "glb": "models/xalveth-corruption-hive-l4.glb",
+        "glbParts": [
+          "models/xalveth-corruption-hive-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 4
+      },
+      {
+        "level": 5,
+        "label": "Endless Brood – 7 bugs",
+        "glb": "models/xalveth-corruption-hive-l5.glb",
+        "glbParts": [
+          "models/xalveth-corruption-hive-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 4
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Release_Air": {
+        "center": [
+          0,
+          1.45,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Release_Ground": {
+        "center": [
+          0,
+          1,
+          0
+        ],
+        "scale": 6.2
+      },
+      "Return_Bugs": {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "scale": 6.2
+      }
+    }
+  },
+  {
+    "id": "xalveth-void-field",
+    "name": "Void Field / Void Beacon",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Void Beacon · grondgebiedsverdediging",
+    "category": "Verdediging",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.76,
+    "viewCenter": [
+      0,
+      0.75,
+      0
+    ],
+    "viewScale": 2.9,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Void Convergence",
+    "glb": "models/xalveth-void-field-l1.glb",
+    "glbParts": [
+      "models/xalveth-void-field-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-void-field-l1.jpg",
+    "ref": "previews/xalveth-void-field-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Void Convergence",
+        "glb": "models/xalveth-void-field-l1.glb",
+        "glbParts": [
+          "models/xalveth-void-field-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.75,
+          0
+        ],
+        "viewScale": 2.9
+      },
+      {
+        "level": 2,
+        "label": "Stabilized Beacons",
+        "glb": "models/xalveth-void-field-l2.glb",
+        "glbParts": [
+          "models/xalveth-void-field-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.75,
+          0
+        ],
+        "viewScale": 2.9
+      },
+      {
+        "level": 3,
+        "label": "Extended Convergence",
+        "glb": "models/xalveth-void-field-l3.glb",
+        "glbParts": [
+          "models/xalveth-void-field-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.75,
+          0
+        ],
+        "viewScale": 2.9
+      },
+      {
+        "level": 4,
+        "label": "Corrupted Territory",
+        "glb": "models/xalveth-void-field-l4.glb",
+        "glbParts": [
+          "models/xalveth-void-field-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.75,
+          0
+        ],
+        "viewScale": 2.9
+      },
+      {
+        "level": 5,
+        "label": "Dimensional Collapse",
+        "glb": "models/xalveth-void-field-l5.glb",
+        "glbParts": [
+          "models/xalveth-void-field-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          0.75,
+          0
+        ],
+        "viewScale": 2.9
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Connect_Closed_Field": {
+        "center": [
+          1.45,
+          0.65,
+          -1.2
+        ],
+        "scale": 5.7
+      },
+      "Disconnect_Field": {
+        "center": [
+          1.45,
+          0.65,
+          -1.2
+        ],
+        "scale": 5.7
+      },
+      "Dimensional_Collapse": {
+        "center": [
+          1.45,
+          0.65,
+          -1.2
+        ],
+        "scale": 5.7
+      }
+    }
+  },
+  {
+    "id": "xalveth-corruption-chamber",
+    "name": "Corruption Chamber",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Zware grondproductie",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.8,
+    "viewCenter": [
+      0,
+      1.25,
+      0
+    ],
+    "viewScale": 5.5,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Beast Manifestation",
+    "glb": "models/xalveth-corruption-chamber-l1.glb",
+    "glbParts": [
+      "models/xalveth-corruption-chamber-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-corruption-chamber-l1.jpg",
+    "ref": "previews/xalveth-corruption-chamber-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Beast Manifestation",
+        "glb": "models/xalveth-corruption-chamber-l1.glb",
+        "glbParts": [
+          "models/xalveth-corruption-chamber-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 5.5
+      },
+      {
+        "level": 2,
+        "label": "Organic Reinforcement",
+        "glb": "models/xalveth-corruption-chamber-l2.glb",
+        "glbParts": [
+          "models/xalveth-corruption-chamber-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 5.5
+      },
+      {
+        "level": 3,
+        "label": "Accelerated Mutation",
+        "glb": "models/xalveth-corruption-chamber-l3.glb",
+        "glbParts": [
+          "models/xalveth-corruption-chamber-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 5.5
+      },
+      {
+        "level": 4,
+        "label": "Efficient Corruption",
+        "glb": "models/xalveth-corruption-chamber-l4.glb",
+        "glbParts": [
+          "models/xalveth-corruption-chamber-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 5.5
+      },
+      {
+        "level": 5,
+        "label": "Dual Manifestation",
+        "glb": "models/xalveth-corruption-chamber-l5.glb",
+        "glbParts": [
+          "models/xalveth-corruption-chamber-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.25,
+          0
+        ],
+        "viewScale": 5.5
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Dual_Manifestation": {
+        "center": [
+          0,
+          1.3,
+          -0.25
+        ],
+        "scale": 7
+      }
+    }
+  },
+  {
+    "id": "xalveth-abyssal-nest",
+    "name": "Abyssal Nest",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Luchtproductie",
+    "category": "Stationaire gebouwen",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.3,
+    "viewCenter": [
+      0,
+      1.1,
+      0
+    ],
+    "viewScale": 5.4,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Aerial Manifestation",
+    "glb": "models/xalveth-abyssal-nest-l1.glb",
+    "glbParts": [
+      "models/xalveth-abyssal-nest-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-abyssal-nest-l1.jpg",
+    "ref": "previews/xalveth-abyssal-nest-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Aerial Manifestation",
+        "glb": "models/xalveth-abyssal-nest-l1.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-nest-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 5.4
+      },
+      {
+        "level": 2,
+        "label": "Reinforced Nest",
+        "glb": "models/xalveth-abyssal-nest-l2.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-nest-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 5.4
+      },
+      {
+        "level": 3,
+        "label": "Accelerated Hatching",
+        "glb": "models/xalveth-abyssal-nest-l3.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-nest-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 5.4
+      },
+      {
+        "level": 4,
+        "label": "Efficient Brood",
+        "glb": "models/xalveth-abyssal-nest-l4.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-nest-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 5.4
+      },
+      {
+        "level": 5,
+        "label": "Dual Brood",
+        "glb": "models/xalveth-abyssal-nest-l5.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-nest-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          2.3,
+          1.1,
+          0
+        ],
+        "viewScale": 9.5
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Dual_Brood": {
+        "center": [
+          2.3,
+          1.1,
+          0
+        ],
+        "scale": 9.5
+      }
+    }
+  },
+  {
+    "id": "xalveth-rift-weaver",
+    "name": "Rift Weaver",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Worker · bouwen en repareren",
+    "category": "Werkers",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.08,
+    "viewCenter": [
+      0,
+      1.05,
+      0
+    ],
+    "viewScale": 2.8,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Weaver Awakening",
+    "glb": "models/xalveth-rift-weaver-l1.glb",
+    "glbParts": [
+      "models/xalveth-rift-weaver-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-rift-weaver-l1.jpg",
+    "ref": "previews/xalveth-rift-weaver-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Weaver Awakening",
+        "glb": "models/xalveth-rift-weaver-l1.glb",
+        "glbParts": [
+          "models/xalveth-rift-weaver-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.05,
+          0
+        ],
+        "viewScale": 2.8
+      },
+      {
+        "level": 2,
+        "label": "Manifestation Expertise",
+        "glb": "models/xalveth-rift-weaver-l2.glb",
+        "glbParts": [
+          "models/xalveth-rift-weaver-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.05,
+          0
+        ],
+        "viewScale": 2.8
+      },
+      {
+        "level": 3,
+        "label": "Shadow Mobility",
+        "glb": "models/xalveth-rift-weaver-l3.glb",
+        "glbParts": [
+          "models/xalveth-rift-weaver-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.05,
+          0
+        ],
+        "viewScale": 2.8
+      },
+      {
+        "level": 4,
+        "label": "Dimensional Restoration",
+        "glb": "models/xalveth-rift-weaver-l4.glb",
+        "glbParts": [
+          "models/xalveth-rift-weaver-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.05,
+          0
+        ],
+        "viewScale": 2.8
+      },
+      {
+        "level": 5,
+        "label": "Master Weaver",
+        "glb": "models/xalveth-rift-weaver-l5.glb",
+        "glbParts": [
+          "models/xalveth-rift-weaver-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.05,
+          0
+        ],
+        "viewScale": 2.8
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Build_Channel": {
+        "center": [
+          0,
+          1.1,
+          0.4
+        ],
+        "scale": 3.9
+      },
+      "Dimensional_Restoration": {
+        "center": [
+          0,
+          1.1,
+          0.4
+        ],
+        "scale": 3.9
+      }
+    }
+  },
+  {
+    "id": "xalveth-abyss-herald",
+    "name": "Abyss Herald",
+    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "faction": "Xal’Veth",
+    "type": "Gebouwgebonden ritualist · niet bestuurbaar",
+    "category": "Werkers",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.35,
+    "viewCenter": [
+      0,
+      1.1,
+      0
+    ],
+    "viewScale": 3,
+    "viewPitch": 0.49,
+    "level": 1,
+    "label": "Herald Invocation",
+    "glb": "models/xalveth-abyss-herald-l1.glb",
+    "glbParts": [
+      "models/xalveth-abyss-herald-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-abyss-herald-l1.jpg",
+    "ref": "previews/xalveth-abyss-herald-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Herald Invocation",
+        "glb": "models/xalveth-abyss-herald-l1.glb",
+        "glbParts": [
+          "models/xalveth-abyss-herald-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 3
+      },
+      {
+        "level": 2,
+        "label": "Efficient Channeling",
+        "glb": "models/xalveth-abyss-herald-l2.glb",
+        "glbParts": [
+          "models/xalveth-abyss-herald-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 3
+      },
+      {
+        "level": 3,
+        "label": "Stable Conduit",
+        "glb": "models/xalveth-abyss-herald-l3.glb",
+        "glbParts": [
+          "models/xalveth-abyss-herald-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 3
+      },
+      {
+        "level": 4,
+        "label": "Accelerated Invocation",
+        "glb": "models/xalveth-abyss-herald-l4.glb",
+        "glbParts": [
+          "models/xalveth-abyss-herald-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 3
+      },
+      {
+        "level": 5,
+        "label": "Abyssal Communion",
+        "glb": "models/xalveth-abyss-herald-l5.glb",
+        "glbParts": [
+          "models/xalveth-abyss-herald-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip",
+        "viewCenter": [
+          0,
+          1.1,
+          0
+        ],
+        "viewScale": 3
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Ritual_Channel": {
+        "center": [
+          0,
+          1.1,
+          0.4
+        ],
+        "scale": 3.9
+      }
+    }
+  }
+]);
