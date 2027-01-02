@@ -3046,7 +3046,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-acolyte",
     "name": "Void Acolyte",
-    "code": "Xal’Veth · Void Infantry v1.3",
+    "code": "Xal’Veth · Void Infantry v1.4",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
@@ -3123,7 +3123,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-rift-hunter",
     "name": "Rift Hunter",
-    "code": "Xal’Veth · Void Infantry v1.3",
+    "code": "Xal’Veth · Void Infantry v1.4",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
@@ -3200,7 +3200,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-night-piercer",
     "name": "Night Piercer",
-    "code": "Xal’Veth · Void Infantry v1.3",
+    "code": "Xal’Veth · Void Infantry v1.4",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
@@ -3280,7 +3280,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-astra-mind",
     "name": "Astra’Mind",
-    "code": "Xal’Veth · Psychic & Arcane v1.3",
+    "code": "Xal’Veth · Psychic & Arcane v1.4",
     "faction": "Xal’Veth",
     "type": "Psychische aanval",
     "category": "Psychic & Arcane",
@@ -3423,7 +3423,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-voidseer",
     "name": "Voidseer",
-    "code": "Xal’Veth · Psychic & Arcane v1.3",
+    "code": "Xal’Veth · Psychic & Arcane v1.4",
     "faction": "Xal’Veth",
     "type": "Mind control",
     "category": "Psychic & Arcane",
@@ -3566,7 +3566,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-surgeon",
     "name": "Void Surgeon",
-    "code": "Xal’Veth · Psychic & Arcane v1.3",
+    "code": "Xal’Veth · Psychic & Arcane v1.4",
     "faction": "Xal’Veth",
     "type": "Genezer",
     "category": "Psychic & Arcane",
@@ -3712,7 +3712,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-voidstalker",
     "name": "Voidstalker",
-    "code": "Xal’Veth · Void Archery v1.3",
+    "code": "Xal’Veth · Void Archery v1.4",
     "faction": "Xal’Veth",
     "type": "Sniper",
     "category": "Void Archery",
@@ -3847,7 +3847,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-plague-of-echoes",
     "name": "Plague of Echoes",
-    "code": "Xal’Veth · Void Archery v1.3",
+    "code": "Xal’Veth · Void Archery v1.4",
     "faction": "Xal’Veth",
     "type": "Multi-target / artillerie",
     "category": "Void Archery",
@@ -3985,7 +3985,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-leech",
     "name": "Corruption Leech",
-    "code": "Xal’Veth · Corruption Beasts v1.3",
+    "code": "Xal’Veth · Corruption Beasts v1.4",
     "faction": "Xal’Veth",
     "type": "Ondergronds / melee",
     "category": "Corruption Beasts",
@@ -4097,7 +4097,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-devourer",
     "name": "Corruption Devourer",
-    "code": "Xal’Veth · Corruption Beasts v1.0",
+    "code": "Xal’Veth · Corruption Beasts v1.4",
     "faction": "Xal’Veth",
     "type": "Zware grondaanval",
     "category": "Corruption Beasts",
@@ -4193,7 +4193,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyssal-bulwark",
     "name": "Abyssal Bulwark",
-    "code": "Xal’Veth · Corruption Beasts v1.1",
+    "code": "Xal’Veth · Corruption Beasts v1.4",
     "faction": "Xal’Veth",
     "type": "Zware tank",
     "category": "Corruption Beasts",
@@ -4300,7 +4300,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-swarm",
     "name": "Corruption Swarm",
-    "code": "Xal’Veth · Aerial Corruption v1.0",
+    "code": "Xal’Veth · Aerial Corruption v1.4",
     "faction": "Xal’Veth",
     "type": "Luchtzwerm · grond/lucht",
     "category": "Aerial Corruption",
@@ -4367,7 +4367,9 @@ window.VV_CATALOG.push(...[
         "label": "Endless Infestation",
         "glb": "models/xalveth-corruption-swarm-l5.glb",
         "glbParts": [
-          "models/xalveth-corruption-swarm-l5.glb.gz"
+          "models/xalveth-corruption-swarm-l5.glb.gz",
+          "models/xalveth-corruption-swarm-l5.glb.gz.part02",
+          "models/xalveth-corruption-swarm-l5.glb.gz.part03"
         ],
         "glbEncoding": "gzip"
       }
@@ -4411,7 +4413,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyssal-stinger",
     "name": "Abyssal Stinger",
-    "code": "Xal’Veth · Aerial Corruption v1.1",
+    "code": "Xal’Veth · Aerial Corruption v1.4",
     "faction": "Xal’Veth",
     "type": "Zware vliegunit · grond/lucht",
     "category": "Aerial Corruption",
@@ -4594,7 +4596,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyssal-citadel",
     "name": "Abyssal Citadel",
-    "code": "Xal’Veth · Infrastructure & Economy v1.2",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Hoofdgebouw",
     "category": "Commandocentra & economie",
@@ -4719,7 +4721,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-rift-anchor",
     "name": "Rift Anchor",
-    "code": "Xal’Veth · Infrastructure & Economy v1.0",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Uitbreiding bouwgebied",
     "category": "Commandocentra & economie",
@@ -4836,7 +4838,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-forbidden-sanctum",
     "name": "Forbidden Sanctum",
-    "code": "Xal’Veth · Infrastructure & Economy v1.3",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Onderzoek",
     "category": "Stationaire gebouwen",
@@ -4944,7 +4946,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-rift",
     "name": "Void Rift",
-    "code": "Xal’Veth · Infrastructure & Economy v1.3",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Inkomsten en Herald-productie",
     "category": "Commandocentra & economie",
@@ -5141,7 +5143,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-hive",
     "name": "Corruption Hive",
-    "code": "Xal’Veth · Infrastructure & Economy v1.1",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Grond- en luchtverdediging",
     "category": "Verdediging",
@@ -5274,7 +5276,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-field",
     "name": "Void Field / Void Beacon",
-    "code": "Xal’Veth · Infrastructure & Economy v1.1",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Void Beacon · doorlaatbare Void-muur",
     "category": "Verdediging",
@@ -5415,7 +5417,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-chamber",
     "name": "Corruption Chamber",
-    "code": "Xal’Veth · Infrastructure & Economy v1.3",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Productiegebouw · grondunits en humanoids",
     "category": "Stationaire gebouwen",
@@ -5548,7 +5550,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyssal-nest",
     "name": "Abyssal Nest",
-    "code": "Xal’Veth · Infrastructure & Economy v1.3",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Luchtproductie",
     "category": "Stationaire gebouwen",
@@ -5665,7 +5667,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-rift-weaver",
     "name": "Rift Weaver",
-    "code": "Xal’Veth · Infrastructure & Economy v1.3",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Worker · bouwen en repareren",
     "category": "Werkers",
@@ -5790,7 +5792,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyss-herald",
     "name": "Abyss Herald",
-    "code": "Xal’Veth · Infrastructure & Economy v1.3",
+    "code": "Xal’Veth · Infrastructure & Economy v1.4",
     "faction": "Xal’Veth",
     "type": "Gebouwgebonden ritualist · niet bestuurbaar",
     "category": "Werkers",
