@@ -3046,7 +3046,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-acolyte",
     "name": "Void Acolyte",
-    "code": "Xal’Veth · Void Infantry v1.1",
+    "code": "Xal’Veth · Void Infantry v1.2",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
@@ -3200,7 +3200,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-night-piercer",
     "name": "Night Piercer",
-    "code": "Xal’Veth · Void Infantry v1.0",
+    "code": "Xal’Veth · Void Infantry v1.2",
     "faction": "Xal’Veth",
     "type": "Infanterie",
     "category": "Void Infantry",
@@ -3985,7 +3985,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-corruption-leech",
     "name": "Corruption Leech",
-    "code": "Xal’Veth · Corruption Beasts v1.1",
+    "code": "Xal’Veth · Corruption Beasts v1.2",
     "faction": "Xal’Veth",
     "type": "Ondergronds / melee",
     "category": "Corruption Beasts",
@@ -4594,7 +4594,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-abyssal-citadel",
     "name": "Abyssal Citadel",
-    "code": "Xal’Veth · Infrastructure & Economy v1.1",
+    "code": "Xal’Veth · Infrastructure & Economy v1.2",
     "faction": "Xal’Veth",
     "type": "Hoofdgebouw",
     "category": "Commandocentra & economie",
@@ -5069,7 +5069,7 @@ window.VV_CATALOG.push(...[
   {
     "id": "xalveth-void-rift",
     "name": "Void Rift",
-    "code": "Xal’Veth · Infrastructure & Economy v1.1",
+    "code": "Xal’Veth · Infrastructure & Economy v1.2",
     "faction": "Xal’Veth",
     "type": "Inkomsten en Herald-productie",
     "category": "Commandocentra & economie",
@@ -5172,7 +5172,7 @@ window.VV_CATALOG.push(...[
       }
     ],
     "selectedLevel": 1,
-    "clipViews": {}
+    "clipViews": {"Invoke_Herald": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_1": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_2": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_3": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_4": {"center":[0,0.65,0],"scale":5.9}, "Invoke_Herald_5": {"center":[0,0.65,0],"scale":5.9}}
   },
   {
     "id": "xalveth-corruption-hive",
