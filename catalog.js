@@ -3980,3 +3980,318 @@ window.VV_CATALOG.push(...[
     }
   }
 ]);
+
+window.VV_CATALOG.push(...[
+  {
+    "id": "xalveth-corruption-leech",
+    "name": "Corruption Leech",
+    "code": "Xal’Veth · Corruption Beasts v1.0",
+    "faction": "Xal’Veth",
+    "type": "Ondergronds / melee",
+    "category": "Corruption Beasts",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 1.52,
+    "viewCenter": [
+      0,
+      0.55,
+      -0.15
+    ],
+    "viewScale": 4.8,
+    "viewPitch": 0.44,
+    "groundClip": true,
+    "level": 1,
+    "label": "Unlock – Buried Horror",
+    "glb": "models/xalveth-corruption-leech-l1.glb",
+    "glbParts": [
+      "models/xalveth-corruption-leech-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-corruption-leech-l1.jpg",
+    "ref": "previews/xalveth-corruption-leech-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – Buried Horror",
+        "glb": "models/xalveth-corruption-leech-l1.glb",
+        "glbParts": [
+          "models/xalveth-corruption-leech-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Serrated Maw",
+        "glb": "models/xalveth-corruption-leech-l2.glb",
+        "glbParts": [
+          "models/xalveth-corruption-leech-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Subterranean Velocity",
+        "glb": "models/xalveth-corruption-leech-l3.glb",
+        "glbParts": [
+          "models/xalveth-corruption-leech-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Corrupted Saliva",
+        "glb": "models/xalveth-corruption-leech-l4.glb",
+        "glbParts": [
+          "models/xalveth-corruption-leech-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Abyssal Ambush",
+        "glb": "models/xalveth-corruption-leech-l5.glb",
+        "glbParts": [
+          "models/xalveth-corruption-leech-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Burrow_Locomotion": {
+        "center": [
+          0,
+          0.35,
+          -0.12
+        ],
+        "scale": 4.9
+      },
+      "Dive": {
+        "center": [
+          0,
+          0.35,
+          -0.12
+        ],
+        "scale": 4.9
+      },
+      "Emerge": {
+        "center": [
+          0,
+          0.35,
+          -0.12
+        ],
+        "scale": 4.9
+      },
+      "Abyssal_Ambush": {
+        "center": [
+          0,
+          0.65,
+          0.3
+        ],
+        "scale": 5.1
+      }
+    }
+  },
+  {
+    "id": "xalveth-corruption-devourer",
+    "name": "Corruption Devourer",
+    "code": "Xal’Veth · Corruption Beasts v1.0",
+    "faction": "Xal’Veth",
+    "type": "Zware grondaanval",
+    "category": "Corruption Beasts",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 2.79,
+    "viewCenter": [
+      0,
+      1.35,
+      0.1
+    ],
+    "viewScale": 4.2,
+    "viewPitch": 0.44,
+    "groundClip": false,
+    "level": 1,
+    "label": "Unlock – Devourer Manifestation",
+    "glb": "models/xalveth-corruption-devourer-l1.glb",
+    "glbParts": [
+      "models/xalveth-corruption-devourer-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-corruption-devourer-l1.jpg",
+    "ref": "previews/xalveth-corruption-devourer-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – Devourer Manifestation",
+        "glb": "models/xalveth-corruption-devourer-l1.glb",
+        "glbParts": [
+          "models/xalveth-corruption-devourer-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Crushing Force",
+        "glb": "models/xalveth-corruption-devourer-l2.glb",
+        "glbParts": [
+          "models/xalveth-corruption-devourer-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Hardened Mutation",
+        "glb": "models/xalveth-corruption-devourer-l3.glb",
+        "glbParts": [
+          "models/xalveth-corruption-devourer-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Expanding Rupture",
+        "glb": "models/xalveth-corruption-devourer-l4.glb",
+        "glbParts": [
+          "models/xalveth-corruption-devourer-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Cataclysmic Rupture",
+        "glb": "models/xalveth-corruption-devourer-l5.glb",
+        "glbParts": [
+          "models/xalveth-corruption-devourer-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Ground_Slam": {
+        "center": [
+          0,
+          1.2,
+          1.45
+        ],
+        "scale": 6.8
+      },
+      "Cataclysmic_Rupture": {
+        "center": [
+          0,
+          1.2,
+          1.45
+        ],
+        "scale": 6.8
+      }
+    }
+  },
+  {
+    "id": "xalveth-abyssal-bulwark",
+    "name": "Abyssal Bulwark",
+    "code": "Xal’Veth · Corruption Beasts v1.0",
+    "faction": "Xal’Veth",
+    "type": "Zware tank",
+    "category": "Corruption Beasts",
+    "skeletal": true,
+    "rts": true,
+    "heightM": 3.64,
+    "viewCenter": [
+      0,
+      1.65,
+      0.1
+    ],
+    "viewScale": 4.8,
+    "viewPitch": 0.44,
+    "groundClip": false,
+    "level": 1,
+    "label": "Unlock – Abyssal Guardian",
+    "glb": "models/xalveth-abyssal-bulwark-l1.glb",
+    "glbParts": [
+      "models/xalveth-abyssal-bulwark-l1.glb.gz"
+    ],
+    "glbEncoding": "gzip",
+    "blend": "",
+    "privateBlend": true,
+    "preview": "previews/xalveth-abyssal-bulwark-l1.jpg",
+    "ref": "previews/xalveth-abyssal-bulwark-l1.jpg",
+    "levelModels": [
+      {
+        "level": 1,
+        "label": "Unlock – Abyssal Guardian",
+        "glb": "models/xalveth-abyssal-bulwark-l1.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-bulwark-l1.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 2,
+        "label": "Titanic Strength",
+        "glb": "models/xalveth-abyssal-bulwark-l2.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-bulwark-l2.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 3,
+        "label": "Obsidian Carapace",
+        "glb": "models/xalveth-abyssal-bulwark-l3.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-bulwark-l3.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 4,
+        "label": "Unbreakable Bulwark",
+        "glb": "models/xalveth-abyssal-bulwark-l4.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-bulwark-l4.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      },
+      {
+        "level": 5,
+        "label": "Abyssal Bastion",
+        "glb": "models/xalveth-abyssal-bulwark-l5.glb",
+        "glbParts": [
+          "models/xalveth-abyssal-bulwark-l5.glb.gz"
+        ],
+        "glbEncoding": "gzip"
+      }
+    ],
+    "selectedLevel": 1,
+    "clipViews": {
+      "Abyssal_Bastion": {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "scale": 6.4
+      },
+      "Plant_Shield": {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "scale": 6.4
+      },
+      "Retrieve_Shield": {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "scale": 6.4
+      }
+    }
+  }
+]);
